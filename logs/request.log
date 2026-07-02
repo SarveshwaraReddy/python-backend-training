@@ -1,0 +1,6 @@
+[2026-07-02 11:33:48,928] IP: 127.0.0.1 | User: sarveshvara@gmail.com (ADMIN) | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-02 11:33:49,195] IP: 127.0.0.1 | User: sarveshvara@gmail.com (ADMIN) | Method: GET | URL: /favicon.ico | Status: 404 | Time: 0.00ms
+[2026-07-02 11:33:51,957] IP: 127.0.0.1 | User: sarveshvara@gmail.com (ADMIN) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-02 11:33:52,356] IP: 127.0.0.1 | User: sarveshvara@gmail.com (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-02 11:34:40,986] IP: 127.0.0.1 | User: sarveshvara@gmail.com (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-02 11:44:18,779] IP: 127.0.0.1 | User: sarveshvara@gmail.com (ADMIN) | Method: GET | URL: / | Status: 200 | Time: 0.00ms

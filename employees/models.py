@@ -1,5 +1,6 @@
 from django.db import models
 from typing import TYPE_CHECKING
+from .validators import validate_salary_not_negative, validate_joining_date_not_in_future
 
 
 class Skill(models.Model):
@@ -66,8 +67,8 @@ class Employee(models.Model):
     last_name = models.CharField(max_length=100)
     email = models.EmailField(unique=True)
     phone = models.CharField(max_length=15)
-    salary = models.DecimalField(max_digits=10, decimal_places=2)
-    joining_date = models.DateField()
+    salary = models.DecimalField(max_digits=10, decimal_places=2, validators=[validate_salary_not_negative])
+    joining_date = models.DateField(validators=[validate_joining_date_not_in_future])
     designation = models.CharField(max_length=100)
     department = models.ForeignKey(
         'departments.Department',
@@ -96,6 +97,13 @@ class Employee(models.Model):
             raise ValidationError({'salary': 'Salary must be at least 10000.'})
         if self.joining_date and self.joining_date > datetime.date.today():
             raise ValidationError({'joining_date': 'Joining date cannot be in the future.'})
+        if self.pk:
+            try:
+                orig = Employee.objects.get(pk=self.pk)
+                if orig.employee_id != self.employee_id:
+                    raise ValidationError({'employee_id': 'Employee ID cannot be changed after creation.'})
+            except Employee.DoesNotExist:
+                pass
 
     def save(self, *args, **kwargs):
         self.full_clean()
@@ -127,7 +135,24 @@ class EmployeeProfile(models.Model):
     address = models.TextField(blank=True, null=True)
     birth_date = models.DateField(blank=True, null=True)
     emergency_contact = models.CharField(max_length=100, blank=True, null=True)
+    blood_group = models.CharField(max_length=10, blank=True, null=True)
+    photo = models.ImageField(upload_to='employee_profiles/', blank=True, null=True)
+    skills = models.ManyToManyField(Skill, related_name='employee_profiles', blank=True)
+    bio = models.TextField(blank=True, null=True)
 
     def __str__(self):
         return f"{self.employee.first_name}'s Profile"
+
+
+class BlockedIP(models.Model):
+    ip_address = models.GenericIPAddressField(unique=True)
+    reason = models.TextField(blank=True, null=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        verbose_name = "Blocked IP"
+        verbose_name_plural = "Blocked IPs"
+
+    def __str__(self):
+        return f"{self.ip_address} (Reason: {self.reason or 'None'})"
 
