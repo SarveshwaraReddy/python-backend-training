@@ -7,7 +7,7 @@ from django.utils.encoding import force_bytes, force_str
 from django.utils.http import urlsafe_base64_encode, urlsafe_base64_decode
 from django.core.mail import send_mail
 from django.contrib.auth.tokens import default_token_generator
-from django.db.models import Count
+from django.db.models import Count, Avg, Sum
 from django.contrib.auth.views import (
     PasswordResetView, PasswordResetDoneView, 
     PasswordResetConfirmView, PasswordResetCompleteView,
@@ -157,25 +157,40 @@ def dashboard_view(request):
     role = request.user.role
     context = {'role': role}
     
-    if role == 'ADMIN' or request.user.is_superuser:
+    if role in ['ADMIN', 'HR', 'MANAGER'] or request.user.is_superuser:
+        # Core Metrics
         context['total_employees'] = Employee.objects.count()
+        context['active_employees'] = Employee.objects.filter(status='active').count()
+        context['inactive_employees'] = Employee.objects.filter(status='inactive').count()
         context['total_departments'] = Department.objects.count()
+        context['departments'] = Department.objects.all()
         context['active_users'] = User.objects.filter(is_active=True).count()
         context['inactive_users'] = User.objects.filter(is_active=False).count()
+        
+        # Joined stats
+        context['joined_today'] = Employee.objects.filter(joining_date=date.today()).count()
+        context['joined_this_month'] = Employee.objects.filter(
+            joining_date__year=date.today().year, 
+            joining_date__month=date.today().month
+        ).count()
+        
+        # Salary distribution - ranges
+        context['salary_low'] = Employee.objects.filter(salary__lt=30000).count()
+        context['salary_medium'] = Employee.objects.filter(salary__gte=30000, salary__lte=70000).count()
+        context['salary_high'] = Employee.objects.filter(salary__gt=70000).count()
+        
+        # Salary distribution - department averages
+        dept_salaries = Employee.objects.values('department__name').annotate(
+            avg_salary=Avg('salary'),
+            total_salary=Sum('salary')
+        ).order_by('-avg_salary')
+        context['dept_salaries'] = dept_salaries
         
         # User statistics
         role_counts = User.objects.values('role').annotate(count=Count('id'))
         context['role_counts'] = {item['role']: item['count'] for item in role_counts}
         
-    elif role == 'HR':
-        context['total_employees'] = Employee.objects.count()
-        context['active_employees'] = Employee.objects.filter(status='active').count()
-        context['recent_employees'] = Employee.objects.order_by('-created_at')[:5]
-        
-    elif role == 'MANAGER':
-        context['total_employees'] = Employee.objects.count()
-        context['total_departments'] = Department.objects.count()
-        context['departments'] = Department.objects.all()
+        # Recent employees for list display
         context['recent_employees'] = Employee.objects.order_by('-created_at')[:5]
         
     else: # EMPLOYEE

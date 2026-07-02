@@ -30,3 +30,7 @@ urlpatterns = [
 
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+
+handler403 = 'company_portal.views.error_403'
+handler404 = 'company_portal.views.error_404'
+handler500 = 'company_portal.views.error_500'
