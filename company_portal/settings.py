@@ -52,6 +52,7 @@ INSTALLED_APPS = [
 ]
 
 MIDDLEWARE = [
+    'middleware.performance.PerformanceLoggingMiddleware',
     'django.middleware.security.SecurityMiddleware',
     'employees.middleware.IPRestrictionMiddleware',
     'employees.middleware.ResponseTimeMiddleware',
@@ -234,6 +235,18 @@ if 'test' in sys.argv or 'test_coverage' in sys.argv:
 (BASE_DIR / 'logs/archive').mkdir(parents=True, exist_ok=True)
 (BASE_DIR / 'reports').mkdir(parents=True, exist_ok=True)
 
+# Session configurations for performance and security
+SESSION_COOKIE_AGE = 1800  # Auto-expire sessions after 30 minutes (1800 seconds)
+SESSION_SAVE_EVERY_REQUEST = True  # Extend session expiry on every active request
+
+# Caching Configuration using Local Memory Cache for Development
+CACHES = {
+    'default': {
+        'BACKEND': 'django.core.cache.backends.locmem.LocMemCache',
+        'LOCATION': 'hrms-performance-cache',
+    }
+}
+
 # Logging Configuration
 LOGGING = {
     'version': 1,
@@ -281,6 +294,12 @@ LOGGING = {
             'filename': BASE_DIR / 'logs/request.log',
             'formatter': 'request_format',
         },
+        'performance_file': {
+            'level': 'WARNING',
+            'class': 'logging.FileHandler',
+            'filename': BASE_DIR / 'logs/performance.log',
+            'formatter': 'verbose',
+        },
     },
     'loggers': {
         'company_portal': {
@@ -296,6 +315,11 @@ LOGGING = {
         'request_logger': {
             'handlers': ['request_file'],
             'level': 'INFO',
+            'propagate': False,
+        },
+        'performance': {
+            'handlers': ['performance_file', 'console'],
+            'level': 'WARNING',
             'propagate': False,
         },
         'django': {

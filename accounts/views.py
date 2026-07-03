@@ -2,6 +2,8 @@ from django.shortcuts import render, redirect, get_object_or_404
 from django.contrib import messages
 from django.contrib.auth import login, logout, authenticate, update_session_auth_hash
 from django.contrib.auth.decorators import login_required
+from django.views.decorators.cache import cache_page
+from django.views.decorators.vary import vary_on_cookie
 from django.contrib.sites.shortcuts import get_current_site
 from django.utils.encoding import force_bytes, force_str
 from django.utils.http import urlsafe_base64_encode, urlsafe_base64_decode
@@ -20,6 +22,7 @@ from .models import User
 from .forms import UserRegistrationForm, UserLoginForm, UserProfileForm
 from employees.models import Employee
 from departments.models import Department
+from services.dashboard_service import DashboardService
 
 def register_view(request):
     if request.user.is_authenticated:
@@ -109,10 +112,32 @@ def verify_email_view(request, uidb64, token):
             employee.save()
             
         login(request, user)
+        setup_user_session(request, user)
         messages.success(request, "Your account has been successfully verified and logged in!")
         return redirect('accounts:dashboard')
     else:
         return render(request, 'accounts/verify_email_invalid.html')
+
+
+def setup_user_session(request, user):
+    """
+    Sets up session metadata for the logged-in user to prevent N+1 session queries
+    and secure against session fixation.
+    """
+    request.session.cycle_key()
+    request.session['user_email'] = user.email
+    request.session['user_role'] = user.role
+    request.session['dashboard_preferences'] = {'theme': 'dark', 'refresh_rate': 60}
+    
+    # Store user's department ID in session if they have an Employee profile
+    if user.employee_id:
+        employee = Employee.objects.filter(employee_id=user.employee_id).first()
+        if employee and employee.department:
+            request.session['selected_department_id'] = employee.department.id
+        else:
+            request.session['selected_department_id'] = None
+    else:
+        request.session['selected_department_id'] = None
 
 
 def login_view(request):
@@ -129,6 +154,7 @@ def login_view(request):
             if user is not None:
                 if user.is_active:
                     login(request, user)
+                    setup_user_session(request, user)
                     messages.success(request, f"Welcome back, {user.first_name or user.email}!")
                     next_url = request.GET.get('next', '')
                     if next_url:
@@ -148,53 +174,23 @@ def login_view(request):
 @login_required
 def logout_view(request):
     logout(request)
+    request.session.flush()
     messages.info(request, "You have been logged out.")
     return redirect('accounts:login')
 
 
 @login_required
+@cache_page(120)
+@vary_on_cookie
 def dashboard_view(request):
     role = request.user.role
     context = {'role': role}
     
     if role in ['ADMIN', 'HR', 'MANAGER'] or request.user.is_superuser:
-        # Core Metrics
-        context['total_employees'] = Employee.objects.count()
-        context['active_employees'] = Employee.objects.filter(status='active').count()
-        context['inactive_employees'] = Employee.objects.filter(status='inactive').count()
-        context['total_departments'] = Department.objects.count()
-        context['departments'] = Department.objects.all()
-        context['active_users'] = User.objects.filter(is_active=True).count()
-        context['inactive_users'] = User.objects.filter(is_active=False).count()
-        
-        # Joined stats
-        context['joined_today'] = Employee.objects.filter(joining_date=date.today()).count()
-        context['joined_this_month'] = Employee.objects.filter(
-            joining_date__year=date.today().year, 
-            joining_date__month=date.today().month
-        ).count()
-        
-        # Salary distribution - ranges
-        context['salary_low'] = Employee.objects.filter(salary__lt=30000).count()
-        context['salary_medium'] = Employee.objects.filter(salary__gte=30000, salary__lte=70000).count()
-        context['salary_high'] = Employee.objects.filter(salary__gt=70000).count()
-        
-        # Salary distribution - department averages
-        dept_salaries = Employee.objects.values('department__name').annotate(
-            avg_salary=Avg('salary'),
-            total_salary=Sum('salary')
-        ).order_by('-avg_salary')
-        context['dept_salaries'] = dept_salaries
-        
-        # User statistics
-        role_counts = User.objects.values('role').annotate(count=Count('id'))
-        context['role_counts'] = {item['role']: item['count'] for item in role_counts}
-        
-        # Recent employees for list display
-        context['recent_employees'] = Employee.objects.order_by('-created_at')[:5]
-        
-    else: # EMPLOYEE
-        employee = Employee.objects.filter(employee_id=request.user.employee_id).first()
+        stats = DashboardService.get_admin_dashboard_data()
+        context.update(stats)
+    else:  # EMPLOYEE
+        employee = DashboardService.get_employee_dashboard_data(request.user)
         context['employee'] = employee
         
     return render(request, 'accounts/dashboard.html', context)

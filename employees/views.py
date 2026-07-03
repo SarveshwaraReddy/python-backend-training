@@ -5,11 +5,15 @@ from django.urls import reverse_lazy
 from django.views.generic import ListView, DetailView, CreateView, UpdateView, DeleteView
 from django.views.generic.base import TemplateView, RedirectView
 from django.db.models import Q
+from django.utils.decorators import method_decorator
+from django.views.decorators.cache import cache_page
+from django.views.decorators.vary import vary_on_cookie
 
 from departments.models import Department
 from .models import Employee
 from .forms import EmployeeForm
 from accounts.decorators import RoleRequiredMixin
+from services.employee_service import EmployeeService
 
 
 class HomeView(TemplateView):
@@ -25,39 +29,18 @@ class LoginView(RedirectView):
     pattern_name = 'accounts:login'
     permanent = True
 
+
+@method_decorator(cache_page(600), name='dispatch')
+@method_decorator(vary_on_cookie, name='dispatch')
 class EmployeeListView(RoleRequiredMixin, ListView):
     model = Employee
     template_name = 'employees/employee_list.html'
     context_object_name = 'employees'
-    paginate_by = 10
+    paginate_by = 20
     allowed_roles = ['ADMIN', 'HR', 'MANAGER']
 
     def get_queryset(self):
-        queryset = super().get_queryset()
-        
-        search = self.request.GET.get('search', '')
-        department_id = self.request.GET.get('department', '')
-        status = self.request.GET.get('status', '')
-        designation = self.request.GET.get('designation', '')
-
-        if search:
-            queryset = queryset.filter(
-                Q(first_name__icontains=search) |
-                Q(last_name__icontains=search) |
-                Q(employee_id__icontains=search) |
-                Q(email__icontains=search)
-            )
-
-        if department_id:
-            queryset = queryset.filter(department_id=department_id)
-            
-        if status:
-            queryset = queryset.filter(status=status)
-            
-        if designation:
-            queryset = queryset.filter(designation__icontains=designation)
-
-        return queryset.order_by('-created_at')
+        return EmployeeService.get_employee_queryset(self.request.GET)
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
@@ -82,8 +65,15 @@ class EmployeeDetailView(RoleRequiredMixin, DetailView):
     context_object_name = 'employee'
     allowed_roles = ['ADMIN', 'HR', 'MANAGER', 'EMPLOYEE']
 
+    def get_object(self, queryset=None):
+        employee = EmployeeService.get_employee_detail(self.kwargs['pk'])
+        return employee
+
     def get(self, request, *args, **kwargs):
         employee = self.get_object()
+        if not employee:
+            messages.error(request, "Employee not found.")
+            return redirect('accounts:dashboard')
         # Restrict standard employees to only view their own detailed record
         if request.user.role == 'EMPLOYEE' and request.user.employee_id != employee.employee_id:
             messages.error(request, "You are only allowed to view your own profile.")

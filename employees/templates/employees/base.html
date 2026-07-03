@@ -17,6 +17,7 @@
                 {% if user.role == 'ADMIN' or user.role == 'HR' or user.role == 'MANAGER' or user.is_superuser %}
                     <a href="{% url 'departments:department_list' %}">Departments</a>
                     <a href="{% url 'employees:employee_list' %}">Employees</a>
+                    <a href="{% url 'attendance:attendance_list' %}">Attendance</a>
                 {% endif %}
                 {% if user.role == 'ADMIN' or user.is_superuser %}
                     <a href="/admin/">Admin Panel</a>
