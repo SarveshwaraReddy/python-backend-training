@@ -120,6 +120,7 @@ class Employee(models.Model):
             models.Index(fields=['joining_date'], name='idx_employee_joining_date'),
             models.Index(fields=['salary'], name='idx_employee_salary'),
             models.Index(fields=['department', 'salary'], name='idx_department_salary'),
+            models.Index(fields=['status'], name='idx_employee_status'),
         ]
 
     def __str__(self):

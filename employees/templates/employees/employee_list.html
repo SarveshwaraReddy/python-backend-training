@@ -93,21 +93,17 @@
     </div>
     
     {% if is_paginated %}
-    <div class="pagination">
+    <div class="pagination" style="display: flex; gap: 0.5rem; justify-content: center; align-items: center; margin-top: 1.5rem;">
         {% if page_obj.has_previous %}
-        <a href="?page={{ page_obj.previous_page_number }}&{{ query_params }}" class="page-link">&laquo;</a>
+        <a href="?page=1&{{ query_params }}" class="page-link">First</a>
+        <a href="?page={{ page_obj.previous_page_number }}&{{ query_params }}" class="page-link">Previous</a>
         {% endif %}
         
-        {% for num in page_obj.paginator.page_range %}
-            {% if page_obj.number == num %}
-                <span class="page-link active">{{ num }}</span>
-            {% elif num > page_obj.number|add:'-3' and num < page_obj.number|add:'3' %}
-                <a href="?page={{ num }}&{{ query_params }}" class="page-link">{{ num }}</a>
-            {% endif %}
-        {% endfor %}
+        <span class="page-link active">Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}</span>
 
         {% if page_obj.has_next %}
-        <a href="?page={{ page_obj.next_page_number }}&{{ query_params }}" class="page-link">&raquo;</a>
+        <a href="?page={{ page_obj.next_page_number }}&{{ query_params }}" class="page-link">Next</a>
+        <a href="?page={{ page_obj.paginator.num_pages }}&{{ query_params }}" class="page-link">Last</a>
         {% endif %}
     </div>
     {% endif %}

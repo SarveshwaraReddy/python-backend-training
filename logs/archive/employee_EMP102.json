@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP102",
+    "first_name": "HR",
+    "last_name": "User",
+    "email": "testhr@acme.com",
+    "phone": "2345678901",
+    "salary": "80000.00",
+    "joining_date": "2025-02-01",
+    "designation": "HR Manager",
+    "department": "Engineering",
+    "status": "active"
+}
