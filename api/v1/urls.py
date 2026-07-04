@@ -1,13 +1,20 @@
 from django.urls import path, include
 from rest_framework.routers import DefaultRouter
-from api.views.v1.auth import LoginView, LogoutView, RefreshTokenView
-from api.views.v1.employee import EmployeeViewSet
-from api.views.v1.department import DepartmentViewSet
-from api.views.v1.audit_logs import AuditLogViewSet
-from api.views.v1.user import UserViewSet
-from api.views.v1.payroll import PayrollViewSet
-from api.views.v1.attendance import AttendanceViewSet
-from api.views.v1.reports import RawSQLReportsView
+
+from api.v1.views import (
+    LoginView,
+    LogoutView,
+    RefreshTokenView,
+    ChangePasswordView,
+    EmployeeViewSet,
+    DepartmentViewSet,
+    AuditLogViewSet,
+    UserViewSet,
+    PayrollViewSet,
+    AttendanceViewSet,
+    RawSQLReportsView,
+    DashboardStatsView
+)
 
 router = DefaultRouter()
 router.register('employees', EmployeeViewSet, basename='employee-v1')
@@ -21,6 +28,8 @@ urlpatterns = [
     path('auth/login/', LoginView.as_view(), name='login-v1'),
     path('auth/logout/', LogoutView.as_view(), name='logout-v1'),
     path('auth/refresh/', RefreshTokenView.as_view(), name='refresh-v1'),
+    path('auth/change-password/', ChangePasswordView.as_view(), name='change-password-v1'),
+    path('dashboard/stats/', DashboardStatsView.as_view(), name='dashboard-stats-v1'),
     path('reports/<str:report_type>/', RawSQLReportsView.as_view(), name='reports-v1'),
     path('', include(router.urls)),
 ]

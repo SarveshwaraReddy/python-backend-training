@@ -1,7 +1,7 @@
 import logging
 from rest_framework.views import exception_handler
 from rest_framework import status
-from api.responses.custom_response import ErrorResponse
+from api.responses import ErrorResponse
 
 logger = logging.getLogger(__name__)
 
@@ -22,12 +22,10 @@ def custom_exception_handler(exc, context):
                     if isinstance(val, list):
                         formatted_errors[key] = val[0] if val else ""
                     elif isinstance(val, dict):
-                        # Handle nested errors recursively or preserve them
                         formatted_errors[key] = val
                     else:
                         formatted_errors[key] = val
                 errors = formatted_errors
-                
             elif isinstance(errors, list):
                 errors = {"non_field_errors": errors[0] if errors else ""}
         elif response.status_code == status.HTTP_401_UNAUTHORIZED:

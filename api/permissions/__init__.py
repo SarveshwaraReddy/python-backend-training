@@ -1,5 +1,11 @@
 from rest_framework import permissions
 
+# Import the granular permission classes
+from api.permissions.admin_permission import AdminPermission
+from api.permissions.hr_permission import HRPermission
+from api.permissions.employee_permission import EmployeePermission
+
+# Maintain original RBAC classes for backward compatibility
 class EmployeeRBACPermission(permissions.BasePermission):
     """
     Role-Based Access Control for Employee APIs:
