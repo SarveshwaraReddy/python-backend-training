@@ -79,3 +79,4 @@ class DashboardService:
     def get_employee_dashboard_data(user):
         # Retrieve logged-in employee specific profile data optimized
         return Employee.objects.select_related('department').filter(employee_id=user.employee_id).first()
+

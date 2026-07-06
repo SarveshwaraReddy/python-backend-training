@@ -270,3 +270,721 @@ INFO 2026-07-02 16:43:53,180 signals 16748 3304 Archived employee EMP2097 data t
 INFO 2026-07-02 16:43:53,186 signals 16748 3304 Archived employee EMP2098 data to C:\Users\DELL\Backend-training\Django-projects\company_portal\logs\archive\employee_EMP2098.json
 INFO 2026-07-02 16:43:53,190 signals 16748 3304 Archived employee EMP2099 data to C:\Users\DELL\Backend-training\Django-projects\company_portal\logs\archive\employee_EMP2099.json
 WARNING 2026-07-03 10:37:08,503 middleware 16548 7920 Slow Response: POST /accounts/login/ processed in 1146.64ms (Threshold: 500ms)
+INFO 2026-07-04 09:15:41,999 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:15:42,033 email_tasks 2356 7100 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 09:15:42,064 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:15:42,075 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 09:15:42,078 email_tasks 2356 7100 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 09:15:42,081 signals 2356 7100 Queued welcome email for employee: EMP002
+INFO 2026-07-04 09:15:42,093 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 09:15:42,096 email_tasks 2356 7100 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 09:15:42,099 signals 2356 7100 Queued welcome email for employee: EMP003
+INFO 2026-07-04 09:15:43,297 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:15:43,300 email_tasks 2356 7100 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 09:15:43,304 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:15:43,315 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 09:15:43,320 email_tasks 2356 7100 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 09:15:43,323 signals 2356 7100 Queued welcome email for employee: EMP002
+INFO 2026-07-04 09:15:43,332 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 09:15:43,336 email_tasks 2356 7100 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 09:15:43,340 signals 2356 7100 Queued welcome email for employee: EMP003
+INFO 2026-07-04 09:15:44,563 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:15:44,566 email_tasks 2356 7100 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 09:15:44,571 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:15:44,581 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 09:15:44,583 email_tasks 2356 7100 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 09:15:44,590 signals 2356 7100 Queued welcome email for employee: EMP002
+INFO 2026-07-04 09:15:44,600 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 09:15:44,616 email_tasks 2356 7100 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 09:15:44,624 signals 2356 7100 Queued welcome email for employee: EMP003
+INFO 2026-07-04 09:15:45,726 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:15:45,729 email_tasks 2356 7100 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 09:15:45,736 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:15:45,750 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 09:15:45,757 email_tasks 2356 7100 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 09:15:45,760 signals 2356 7100 Queued welcome email for employee: EMP002
+INFO 2026-07-04 09:15:45,774 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 09:15:45,777 email_tasks 2356 7100 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 09:15:45,780 signals 2356 7100 Queued welcome email for employee: EMP003
+INFO 2026-07-04 09:15:46,926 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:15:46,928 email_tasks 2356 7100 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 09:15:46,931 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:15:46,942 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 09:15:46,946 email_tasks 2356 7100 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 09:15:46,949 signals 2356 7100 Queued welcome email for employee: EMP002
+INFO 2026-07-04 09:15:46,962 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 09:15:46,965 email_tasks 2356 7100 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 09:15:46,971 signals 2356 7100 Queued welcome email for employee: EMP003
+INFO 2026-07-04 09:15:46,989 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP010
+INFO 2026-07-04 09:15:46,991 email_tasks 2356 7100 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 09:15:46,994 signals 2356 7100 Queued welcome email for employee: EMP010
+INFO 2026-07-04 09:15:48,043 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:15:48,047 email_tasks 2356 7100 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 09:15:48,061 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:15:48,095 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 09:15:48,100 email_tasks 2356 7100 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 09:15:48,107 signals 2356 7100 Queued welcome email for employee: EMP002
+INFO 2026-07-04 09:15:48,123 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 09:15:48,126 email_tasks 2356 7100 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 09:15:48,128 signals 2356 7100 Queued welcome email for employee: EMP003
+INFO 2026-07-04 09:15:49,116 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:15:49,123 email_tasks 2356 7100 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 09:15:49,125 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:15:49,140 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 09:15:49,143 email_tasks 2356 7100 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 09:15:49,146 signals 2356 7100 Queued welcome email for employee: EMP002
+INFO 2026-07-04 09:15:49,160 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 09:15:49,162 email_tasks 2356 7100 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 09:15:49,165 signals 2356 7100 Queued welcome email for employee: EMP003
+INFO 2026-07-04 09:15:51,146 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:15:51,150 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:15:51,160 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:15:53,060 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:15:53,063 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:15:53,066 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:15:53,075 report_tasks 2356 7100 Generating attendance report for month 2026-06
+INFO 2026-07-04 09:15:53,091 report_tasks 2356 7100 Attendance report PDF generated successfully: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\attendance_report_2026-06_9a886c34-64db-4672-8af2-0773c67e002d.pdf
+INFO 2026-07-04 09:15:53,097 report_tasks 2356 7100 Generating department summary report
+INFO 2026-07-04 09:15:53,107 report_tasks 2356 7100 Department report PDF generated successfully: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\department_report_60de4a88-e605-427b-80db-6e62b5274735.pdf
+INFO 2026-07-04 09:15:55,337 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:15:55,342 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:15:55,345 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:15:57,054 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:15:57,057 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:15:57,060 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:15:57,065 payroll_tasks 2356 7100 Starting bulk employee import task for file: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\temp\import_employees.csv
+INFO 2026-07-04 09:15:57,095 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-04 09:15:57,098 email_tasks 2356 7100 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 09:15:57,103 signals 2356 7100 Queued welcome email for employee: EMP501
+INFO 2026-07-04 09:15:58,081 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-04 09:15:58,087 email_tasks 2356 7100 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 09:15:58,109 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-04 09:15:58,112 email_tasks 2356 7100 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 09:15:58,115 signals 2356 7100 Queued welcome email for employee: EMP502
+INFO 2026-07-04 09:15:59,029 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-04 09:15:59,032 email_tasks 2356 7100 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 09:15:59,040 payroll_tasks 2356 7100 Bulk employee import finished. Report saved at C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\import_report_276a6774-0795-43de-8800-10d780430495.txt
+INFO 2026-07-04 09:15:59,041 notification_tasks 2356 7100 HR Notification triggered: BULK_IMPORT - Bulk employee import completed. Total: 2, Success: 2, Failed: 0. Report: import_report_276a6774-0795-43de-8800-10d780430495.txt
+INFO 2026-07-04 09:15:59,043 notification_tasks 2356 7100 HR Notification successfully sent to hr@company.local
+WARNING 2026-07-04 09:15:59,049 middleware 2356 7100 Slow Response: POST /api/v1/employees/import_bulk/ processed in 1987.52ms (Threshold: 500ms)
+INFO 2026-07-04 09:16:01,634 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:16:01,638 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:16:01,641 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:16:03,826 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:16:03,830 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:16:03,837 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:16:05,985 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:16:05,989 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:16:05,992 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:16:08,487 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:16:08,490 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:16:08,493 signals 2356 7100 Queued welcome email for employee: EMP001
+WARNING 2026-07-04 09:16:09,490 middleware 2356 7100 Slow Response: POST /api/v1/auth/login/ processed in 995.12ms (Threshold: 500ms)
+INFO 2026-07-04 09:16:11,440 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:16:11,442 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:16:11,446 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:16:13,376 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:16:13,378 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:16:13,382 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:16:13,395 payroll_tasks 2356 7100 Generating salary slip PDF for payroll ID: 1
+INFO 2026-07-04 09:16:13,407 payroll_tasks 2356 7100 Salary slip PDF generated successfully at C:\Users\DELL\Backend-training\Django-projects\company_portal\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-04 09:16:13,408 email_tasks 2356 7100 Sending salary email for employee ID: EMP001, payroll ID: 1
+INFO 2026-07-04 09:16:13,522 email_tasks 2356 7100 Attached generated PDF from C:\Users\DELL\Backend-training\Django-projects\company_portal\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-04 09:16:13,525 email_tasks 2356 7100 Salary email sent to emp@company.local for month 2026-07
+INFO 2026-07-04 09:16:16,080 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:16:16,084 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:16:16,089 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:16:18,026 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:16:18,029 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:16:18,034 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:16:20,080 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:16:20,085 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:16:20,089 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:16:20,108 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP102
+INFO 2026-07-04 09:16:20,111 email_tasks 2356 7100 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 09:16:20,114 signals 2356 7100 Queued welcome email for employee: EMP102
+INFO 2026-07-04 09:16:20,114 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP102
+INFO 2026-07-04 09:16:20,118 email_tasks 2356 7100 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 09:16:22,062 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:16:22,066 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:16:22,069 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:16:23,985 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 09:16:23,988 email_tasks 2356 7100 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 09:16:23,992 signals 2356 7100 Queued welcome email for employee: EMP001
+INFO 2026-07-04 09:16:24,011 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP888
+INFO 2026-07-04 09:16:24,014 email_tasks 2356 7100 Welcome email successfully sent to testwelcome@company.local
+INFO 2026-07-04 09:16:24,019 signals 2356 7100 Queued welcome email for employee: EMP888
+INFO 2026-07-04 09:16:24,020 email_tasks 2356 7100 Starting welcome email task for employee ID: EMP888
+INFO 2026-07-04 09:16:24,022 email_tasks 2356 7100 Welcome email successfully sent to testwelcome@company.local
+INFO 2026-07-04 10:44:15,780 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:15,827 email_tasks 13012 18412 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:44:15,865 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:15,877 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:44:15,882 email_tasks 13012 18412 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:44:15,886 signals 13012 18412 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:44:15,921 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:44:15,929 email_tasks 13012 18412 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:44:15,933 signals 13012 18412 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:44:17,368 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:17,371 email_tasks 13012 18412 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:44:17,378 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:17,397 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:44:17,399 email_tasks 13012 18412 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:44:17,402 signals 13012 18412 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:44:17,419 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:44:17,422 email_tasks 13012 18412 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:44:17,433 signals 13012 18412 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:44:18,616 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:18,620 email_tasks 13012 18412 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:44:18,624 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:18,637 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:44:18,639 email_tasks 13012 18412 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:44:18,645 signals 13012 18412 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:44:18,711 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:44:18,716 email_tasks 13012 18412 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:44:18,719 signals 13012 18412 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:44:19,918 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:19,921 email_tasks 13012 18412 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:44:19,929 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:19,938 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:44:19,942 email_tasks 13012 18412 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:44:19,949 signals 13012 18412 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:44:19,963 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:44:19,966 email_tasks 13012 18412 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:44:19,969 signals 13012 18412 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:44:21,013 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:21,017 email_tasks 13012 18412 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:44:21,020 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:21,035 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:44:21,037 email_tasks 13012 18412 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:44:21,044 signals 13012 18412 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:44:21,053 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:44:21,058 email_tasks 13012 18412 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:44:21,064 signals 13012 18412 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:44:21,089 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP010
+INFO 2026-07-04 10:44:21,094 email_tasks 13012 18412 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 10:44:21,099 signals 13012 18412 Queued welcome email for employee: EMP010
+INFO 2026-07-04 10:44:22,153 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:22,159 email_tasks 13012 18412 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:44:22,164 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:22,171 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:44:22,178 email_tasks 13012 18412 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:44:22,181 signals 13012 18412 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:44:22,189 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:44:22,196 email_tasks 13012 18412 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:44:22,199 signals 13012 18412 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:44:23,221 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:23,227 email_tasks 13012 18412 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:44:23,231 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:23,241 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:44:23,245 email_tasks 13012 18412 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:44:23,249 signals 13012 18412 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:44:23,262 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:44:23,265 email_tasks 13012 18412 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:44:23,268 signals 13012 18412 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:44:25,398 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:25,401 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:25,414 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:27,637 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:27,643 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:27,647 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:27,652 report_tasks 13012 18412 Generating attendance report for month 2026-06
+INFO 2026-07-04 10:44:27,668 report_tasks 13012 18412 Attendance report PDF generated successfully: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\attendance_report_2026-06_1bbb6e8a-edd1-475e-8aaf-7585dada3eec.pdf
+INFO 2026-07-04 10:44:27,679 report_tasks 13012 18412 Generating department summary report
+INFO 2026-07-04 10:44:27,685 report_tasks 13012 18412 Department report PDF generated successfully: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\department_report_625611aa-587c-4f13-954b-5fe39549e734.pdf
+INFO 2026-07-04 10:44:29,980 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:29,983 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:29,985 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:32,235 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:32,238 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:32,246 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:32,251 payroll_tasks 13012 18412 Starting bulk employee import task for file: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\temp\import_employees.csv
+INFO 2026-07-04 10:44:32,283 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-04 10:44:32,285 email_tasks 13012 18412 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 10:44:32,287 signals 13012 18412 Queued welcome email for employee: EMP501
+INFO 2026-07-04 10:44:33,269 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-04 10:44:33,271 email_tasks 13012 18412 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 10:44:33,298 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-04 10:44:33,300 email_tasks 13012 18412 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:44:33,303 signals 13012 18412 Queued welcome email for employee: EMP502
+INFO 2026-07-04 10:44:34,282 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-04 10:44:34,285 email_tasks 13012 18412 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:44:34,290 payroll_tasks 13012 18412 Bulk employee import finished. Report saved at C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\import_report_5a01a981-ccb7-4313-b337-f5da0bc308c4.txt
+INFO 2026-07-04 10:44:34,291 notification_tasks 13012 18412 HR Notification triggered: BULK_IMPORT - Bulk employee import completed. Total: 2, Success: 2, Failed: 0. Report: import_report_5a01a981-ccb7-4313-b337-f5da0bc308c4.txt
+INFO 2026-07-04 10:44:34,292 notification_tasks 13012 18412 HR Notification successfully sent to hr@company.local
+WARNING 2026-07-04 10:44:34,299 middleware 13012 18412 Slow Response: POST /api/v1/employees/import_bulk/ processed in 2051.01ms (Threshold: 500ms)
+INFO 2026-07-04 10:44:36,594 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:36,597 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:36,600 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:38,699 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:38,701 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:38,704 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:40,971 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:40,980 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:40,982 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:43,053 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:43,059 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:43,063 signals 13012 18412 Queued welcome email for employee: EMP001
+WARNING 2026-07-04 10:44:44,261 middleware 13012 18412 Slow Response: POST /api/v1/auth/login/ processed in 1195.72ms (Threshold: 500ms)
+INFO 2026-07-04 10:44:46,611 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:46,614 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:46,617 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:48,637 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:48,644 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:48,649 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:48,664 payroll_tasks 13012 18412 Generating salary slip PDF for payroll ID: 1
+INFO 2026-07-04 10:44:48,675 payroll_tasks 13012 18412 Salary slip PDF generated successfully at C:\Users\DELL\Backend-training\Django-projects\company_portal\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-04 10:44:48,675 email_tasks 13012 18412 Sending salary email for employee ID: EMP001, payroll ID: 1
+INFO 2026-07-04 10:44:48,810 email_tasks 13012 18412 Attached generated PDF from C:\Users\DELL\Backend-training\Django-projects\company_portal\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-04 10:44:48,814 email_tasks 13012 18412 Salary email sent to emp@company.local for month 2026-07
+INFO 2026-07-04 10:44:50,890 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:50,893 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:50,895 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:53,211 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:53,214 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:53,217 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:55,482 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:55,484 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:55,487 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:44:55,512 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP102
+INFO 2026-07-04 10:44:55,515 email_tasks 13012 18412 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:44:55,518 signals 13012 18412 Queued welcome email for employee: EMP102
+INFO 2026-07-04 10:44:55,535 signals 13012 18412 Archived employee EMP102 data to C:\Users\DELL\Backend-training\Django-projects\company_portal\logs\archive\employee_EMP102.json
+INFO 2026-07-04 10:44:57,733 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:44:57,736 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:44:57,742 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:45:00,886 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:45:00,896 email_tasks 13012 18412 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:45:00,901 signals 13012 18412 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:45:00,921 email_tasks 13012 18412 Starting welcome email task for employee ID: EMP888
+INFO 2026-07-04 10:45:00,929 email_tasks 13012 18412 Welcome email successfully sent to testwelcome@company.local
+INFO 2026-07-04 10:45:00,932 signals 13012 18412 Queued welcome email for employee: EMP888
+INFO 2026-07-04 10:46:53,812 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:46:53,840 email_tasks 14016 15196 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:46:53,864 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:46:53,876 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:46:53,879 email_tasks 14016 15196 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:46:53,883 signals 14016 15196 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:46:53,896 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:46:53,901 email_tasks 14016 15196 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:46:53,905 signals 14016 15196 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:46:55,102 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:46:55,106 email_tasks 14016 15196 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:46:55,109 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:46:55,121 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:46:55,124 email_tasks 14016 15196 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:46:55,126 signals 14016 15196 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:46:55,137 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:46:55,141 email_tasks 14016 15196 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:46:55,144 signals 14016 15196 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:46:56,334 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:46:56,338 email_tasks 14016 15196 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:46:56,340 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:46:56,348 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:46:56,352 email_tasks 14016 15196 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:46:56,355 signals 14016 15196 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:46:56,369 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:46:56,373 email_tasks 14016 15196 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:46:56,375 signals 14016 15196 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:46:57,407 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:46:57,411 email_tasks 14016 15196 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:46:57,414 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:46:57,427 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:46:57,430 email_tasks 14016 15196 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:46:57,437 signals 14016 15196 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:46:57,446 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:46:57,450 email_tasks 14016 15196 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:46:57,455 signals 14016 15196 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:46:58,585 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:46:58,589 email_tasks 14016 15196 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:46:58,592 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:46:58,603 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:46:58,605 email_tasks 14016 15196 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:46:58,608 signals 14016 15196 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:46:58,624 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:46:58,626 email_tasks 14016 15196 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:46:58,629 signals 14016 15196 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:46:58,647 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP010
+INFO 2026-07-04 10:46:58,653 email_tasks 14016 15196 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 10:46:58,656 signals 14016 15196 Queued welcome email for employee: EMP010
+INFO 2026-07-04 10:46:59,785 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:46:59,790 email_tasks 14016 15196 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:46:59,793 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:46:59,805 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:46:59,808 email_tasks 14016 15196 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:46:59,812 signals 14016 15196 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:46:59,825 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:46:59,827 email_tasks 14016 15196 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:46:59,830 signals 14016 15196 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:47:00,948 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:00,951 email_tasks 14016 15196 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:47:00,955 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:00,964 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:47:00,969 email_tasks 14016 15196 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:47:00,972 signals 14016 15196 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:47:00,980 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:47:00,983 email_tasks 14016 15196 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:47:00,986 signals 14016 15196 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:47:03,189 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:03,191 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:03,203 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:05,158 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:05,160 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:05,167 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:05,174 report_tasks 14016 15196 Generating attendance report for month 2026-06
+INFO 2026-07-04 10:47:05,192 report_tasks 14016 15196 Attendance report PDF generated successfully: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\attendance_report_2026-06_7921dac0-9d15-4b2a-a7fc-005186fd80cd.pdf
+INFO 2026-07-04 10:47:05,198 report_tasks 14016 15196 Generating department summary report
+INFO 2026-07-04 10:47:05,208 report_tasks 14016 15196 Department report PDF generated successfully: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\department_report_f193e8cc-257b-45d5-8c46-6ffb501f50fa.pdf
+INFO 2026-07-04 10:47:08,068 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:08,071 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:08,074 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:09,987 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:09,990 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:09,992 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:09,997 payroll_tasks 14016 15196 Starting bulk employee import task for file: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\temp\import_employees.csv
+INFO 2026-07-04 10:47:10,028 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-04 10:47:10,030 email_tasks 14016 15196 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 10:47:10,034 signals 14016 15196 Queued welcome email for employee: EMP501
+INFO 2026-07-04 10:47:10,894 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-04 10:47:10,897 email_tasks 14016 15196 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 10:47:10,913 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-04 10:47:10,918 email_tasks 14016 15196 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:47:10,921 signals 14016 15196 Queued welcome email for employee: EMP502
+INFO 2026-07-04 10:47:11,791 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-04 10:47:11,794 email_tasks 14016 15196 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:47:11,797 payroll_tasks 14016 15196 Bulk employee import finished. Report saved at C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\import_report_93435f0d-b0dc-4379-b5fa-469d332a72b0.txt
+INFO 2026-07-04 10:47:11,799 notification_tasks 14016 15196 HR Notification triggered: BULK_IMPORT - Bulk employee import completed. Total: 2, Success: 2, Failed: 0. Report: import_report_93435f0d-b0dc-4379-b5fa-469d332a72b0.txt
+INFO 2026-07-04 10:47:11,803 notification_tasks 14016 15196 HR Notification successfully sent to hr@company.local
+WARNING 2026-07-04 10:47:11,808 middleware 14016 15196 Slow Response: POST /api/v1/employees/import_bulk/ processed in 1813.40ms (Threshold: 500ms)
+INFO 2026-07-04 10:47:13,844 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:13,847 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:13,852 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:15,662 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:15,665 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:15,668 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:17,316 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:17,318 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:17,321 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:19,084 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:19,087 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:19,089 signals 14016 15196 Queued welcome email for employee: EMP001
+WARNING 2026-07-04 10:47:19,948 middleware 14016 15196 Slow Response: POST /api/v1/auth/login/ processed in 856.89ms (Threshold: 500ms)
+INFO 2026-07-04 10:47:21,508 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:21,511 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:21,513 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:23,134 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:23,136 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:23,139 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:23,148 payroll_tasks 14016 15196 Generating salary slip PDF for payroll ID: 1
+INFO 2026-07-04 10:47:23,156 payroll_tasks 14016 15196 Salary slip PDF generated successfully at C:\Users\DELL\Backend-training\Django-projects\company_portal\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-04 10:47:23,157 email_tasks 14016 15196 Sending salary email for employee ID: EMP001, payroll ID: 1
+INFO 2026-07-04 10:47:23,235 email_tasks 14016 15196 Attached generated PDF from C:\Users\DELL\Backend-training\Django-projects\company_portal\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-04 10:47:23,238 email_tasks 14016 15196 Salary email sent to emp@company.local for month 2026-07
+INFO 2026-07-04 10:47:24,834 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:24,836 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:24,839 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:26,635 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:26,637 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:26,639 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:28,267 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:28,269 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:28,272 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:28,285 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP102
+INFO 2026-07-04 10:47:28,287 email_tasks 14016 15196 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:47:28,290 signals 14016 15196 Queued welcome email for employee: EMP102
+INFO 2026-07-04 10:47:28,305 signals 14016 15196 Archived employee EMP102 data to C:\Users\DELL\Backend-training\Django-projects\company_portal\logs\archive\employee_EMP102.json
+INFO 2026-07-04 10:47:29,918 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:29,920 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:29,923 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:31,535 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:47:31,537 email_tasks 14016 15196 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:47:31,540 signals 14016 15196 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:47:31,553 email_tasks 14016 15196 Starting welcome email task for employee ID: EMP888
+INFO 2026-07-04 10:47:31,556 email_tasks 14016 15196 Welcome email successfully sent to testwelcome@company.local
+INFO 2026-07-04 10:47:31,558 signals 14016 15196 Queued welcome email for employee: EMP888
+INFO 2026-07-04 10:48:10,666 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:10,683 email_tasks 7808 12116 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:48:10,710 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:10,722 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:48:10,724 email_tasks 7808 12116 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:48:10,727 signals 7808 12116 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:48:10,737 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:48:10,739 email_tasks 7808 12116 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:48:10,742 signals 7808 12116 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:48:12,533 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:12,535 email_tasks 7808 12116 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:48:12,538 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:12,549 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:48:12,551 email_tasks 7808 12116 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:48:12,554 signals 7808 12116 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:48:12,564 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:48:12,567 email_tasks 7808 12116 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:48:12,570 signals 7808 12116 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:48:13,420 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:13,422 email_tasks 7808 12116 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:48:13,425 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:13,436 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:48:13,438 email_tasks 7808 12116 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:48:13,441 signals 7808 12116 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:48:13,450 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:48:13,453 email_tasks 7808 12116 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:48:13,455 signals 7808 12116 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:48:14,269 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:14,272 email_tasks 7808 12116 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:48:14,275 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:14,286 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:48:14,288 email_tasks 7808 12116 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:48:14,292 signals 7808 12116 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:48:14,303 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:48:14,305 email_tasks 7808 12116 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:48:14,309 signals 7808 12116 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:48:15,273 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:15,276 email_tasks 7808 12116 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:48:15,280 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:15,289 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:48:15,291 email_tasks 7808 12116 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:48:15,294 signals 7808 12116 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:48:15,303 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:48:15,306 email_tasks 7808 12116 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:48:15,309 signals 7808 12116 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:48:15,325 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP010
+INFO 2026-07-04 10:48:15,327 email_tasks 7808 12116 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 10:48:15,331 signals 7808 12116 Queued welcome email for employee: EMP010
+INFO 2026-07-04 10:48:16,176 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:16,180 email_tasks 7808 12116 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:48:16,183 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:16,190 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:48:16,192 email_tasks 7808 12116 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:48:16,196 signals 7808 12116 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:48:16,203 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:48:16,205 email_tasks 7808 12116 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:48:16,208 signals 7808 12116 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:48:17,520 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:17,522 email_tasks 7808 12116 Welcome email successfully sent to john@company.local
+INFO 2026-07-04 10:48:17,525 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:17,535 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-04 10:48:17,537 email_tasks 7808 12116 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:48:17,540 signals 7808 12116 Queued welcome email for employee: EMP002
+INFO 2026-07-04 10:48:17,549 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-04 10:48:17,551 email_tasks 7808 12116 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:48:17,554 signals 7808 12116 Queued welcome email for employee: EMP003
+INFO 2026-07-04 10:48:19,546 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:19,548 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:19,557 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:21,413 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:21,416 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:21,419 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:21,424 report_tasks 7808 12116 Generating attendance report for month 2026-06
+INFO 2026-07-04 10:48:21,436 report_tasks 7808 12116 Attendance report PDF generated successfully: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\attendance_report_2026-06_5b06c2aa-eedc-4d0f-a68a-e03ae1283390.pdf
+INFO 2026-07-04 10:48:21,441 report_tasks 7808 12116 Generating department summary report
+INFO 2026-07-04 10:48:21,449 report_tasks 7808 12116 Department report PDF generated successfully: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\department_report_c0ecdadc-ac5d-4c7c-88a1-0e2104e1fc90.pdf
+INFO 2026-07-04 10:48:23,347 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:23,350 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:23,352 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:24,983 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:24,985 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:24,988 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:24,992 payroll_tasks 7808 12116 Starting bulk employee import task for file: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\temp\import_employees.csv
+INFO 2026-07-04 10:48:25,016 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-04 10:48:25,019 email_tasks 7808 12116 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 10:48:25,022 signals 7808 12116 Queued welcome email for employee: EMP501
+INFO 2026-07-04 10:48:25,788 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-04 10:48:25,790 email_tasks 7808 12116 Welcome email successfully sent to alice@company.local
+INFO 2026-07-04 10:48:25,808 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-04 10:48:25,810 email_tasks 7808 12116 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:48:25,814 signals 7808 12116 Queued welcome email for employee: EMP502
+INFO 2026-07-04 10:48:26,576 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-04 10:48:26,579 email_tasks 7808 12116 Welcome email successfully sent to bob@company.local
+INFO 2026-07-04 10:48:26,583 payroll_tasks 7808 12116 Bulk employee import finished. Report saved at C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\import_report_73081bdf-8714-444e-8270-13dec0b58f76.txt
+INFO 2026-07-04 10:48:26,584 notification_tasks 7808 12116 HR Notification triggered: BULK_IMPORT - Bulk employee import completed. Total: 2, Success: 2, Failed: 0. Report: import_report_73081bdf-8714-444e-8270-13dec0b58f76.txt
+INFO 2026-07-04 10:48:26,585 notification_tasks 7808 12116 HR Notification successfully sent to hr@company.local
+WARNING 2026-07-04 10:48:26,590 middleware 7808 12116 Slow Response: POST /api/v1/employees/import_bulk/ processed in 1600.32ms (Threshold: 500ms)
+INFO 2026-07-04 10:48:28,343 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:28,346 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:28,351 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:30,182 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:30,185 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:30,187 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:32,202 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:32,204 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:32,207 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:34,481 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:34,485 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:34,488 signals 7808 12116 Queued welcome email for employee: EMP001
+WARNING 2026-07-04 10:48:35,533 middleware 7808 12116 Slow Response: POST /api/v1/auth/login/ processed in 1043.40ms (Threshold: 500ms)
+INFO 2026-07-04 10:48:37,436 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:37,438 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:37,441 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:39,653 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:39,656 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:39,659 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:39,674 payroll_tasks 7808 12116 Generating salary slip PDF for payroll ID: 1
+INFO 2026-07-04 10:48:39,687 payroll_tasks 7808 12116 Salary slip PDF generated successfully at C:\Users\DELL\Backend-training\Django-projects\company_portal\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-04 10:48:39,688 email_tasks 7808 12116 Sending salary email for employee ID: EMP001, payroll ID: 1
+INFO 2026-07-04 10:48:39,801 email_tasks 7808 12116 Attached generated PDF from C:\Users\DELL\Backend-training\Django-projects\company_portal\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-04 10:48:39,804 email_tasks 7808 12116 Salary email sent to emp@company.local for month 2026-07
+INFO 2026-07-04 10:48:41,746 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:41,751 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:41,754 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:43,673 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:43,676 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:43,681 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:46,014 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:46,018 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:46,021 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:46,039 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP102
+INFO 2026-07-04 10:48:46,041 email_tasks 7808 12116 Welcome email successfully sent to jane@company.local
+INFO 2026-07-04 10:48:46,046 signals 7808 12116 Queued welcome email for employee: EMP102
+INFO 2026-07-04 10:48:46,062 signals 7808 12116 Archived employee EMP102 data to C:\Users\DELL\Backend-training\Django-projects\company_portal\logs\archive\employee_EMP102.json
+INFO 2026-07-04 10:48:47,975 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:47,978 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:47,984 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:49,591 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-04 10:48:49,597 email_tasks 7808 12116 Welcome email successfully sent to emp@company.local
+INFO 2026-07-04 10:48:49,599 signals 7808 12116 Queued welcome email for employee: EMP001
+INFO 2026-07-04 10:48:49,614 email_tasks 7808 12116 Starting welcome email task for employee ID: EMP888
+INFO 2026-07-04 10:48:49,617 email_tasks 7808 12116 Welcome email successfully sent to testwelcome@company.local
+INFO 2026-07-04 10:48:49,620 signals 7808 12116 Queued welcome email for employee: EMP888
+INFO 2026-07-06 09:05:26,090 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:26,114 email_tasks 10156 14916 Welcome email successfully sent to john@company.local
+INFO 2026-07-06 09:05:26,138 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:26,147 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-06 09:05:26,150 email_tasks 10156 14916 Welcome email successfully sent to jane@company.local
+INFO 2026-07-06 09:05:26,153 signals 10156 14916 Queued welcome email for employee: EMP002
+INFO 2026-07-06 09:05:26,162 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-06 09:05:26,164 email_tasks 10156 14916 Welcome email successfully sent to bob@company.local
+INFO 2026-07-06 09:05:26,168 signals 10156 14916 Queued welcome email for employee: EMP003
+INFO 2026-07-06 09:05:27,259 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:27,263 email_tasks 10156 14916 Welcome email successfully sent to john@company.local
+INFO 2026-07-06 09:05:27,266 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:27,278 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-06 09:05:27,282 email_tasks 10156 14916 Welcome email successfully sent to jane@company.local
+INFO 2026-07-06 09:05:27,285 signals 10156 14916 Queued welcome email for employee: EMP002
+INFO 2026-07-06 09:05:27,296 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-06 09:05:27,299 email_tasks 10156 14916 Welcome email successfully sent to bob@company.local
+INFO 2026-07-06 09:05:27,302 signals 10156 14916 Queued welcome email for employee: EMP003
+INFO 2026-07-06 09:05:28,545 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:28,549 email_tasks 10156 14916 Welcome email successfully sent to john@company.local
+INFO 2026-07-06 09:05:28,553 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:28,565 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-06 09:05:28,568 email_tasks 10156 14916 Welcome email successfully sent to jane@company.local
+INFO 2026-07-06 09:05:28,571 signals 10156 14916 Queued welcome email for employee: EMP002
+INFO 2026-07-06 09:05:28,583 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-06 09:05:28,586 email_tasks 10156 14916 Welcome email successfully sent to bob@company.local
+INFO 2026-07-06 09:05:28,589 signals 10156 14916 Queued welcome email for employee: EMP003
+INFO 2026-07-06 09:05:29,665 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:29,669 email_tasks 10156 14916 Welcome email successfully sent to john@company.local
+INFO 2026-07-06 09:05:29,673 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:29,685 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-06 09:05:29,688 email_tasks 10156 14916 Welcome email successfully sent to jane@company.local
+INFO 2026-07-06 09:05:29,691 signals 10156 14916 Queued welcome email for employee: EMP002
+INFO 2026-07-06 09:05:29,702 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-06 09:05:29,705 email_tasks 10156 14916 Welcome email successfully sent to bob@company.local
+INFO 2026-07-06 09:05:29,709 signals 10156 14916 Queued welcome email for employee: EMP003
+INFO 2026-07-06 09:05:30,903 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:30,907 email_tasks 10156 14916 Welcome email successfully sent to john@company.local
+INFO 2026-07-06 09:05:30,912 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:30,922 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-06 09:05:30,925 email_tasks 10156 14916 Welcome email successfully sent to jane@company.local
+INFO 2026-07-06 09:05:30,929 signals 10156 14916 Queued welcome email for employee: EMP002
+INFO 2026-07-06 09:05:30,938 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-06 09:05:30,941 email_tasks 10156 14916 Welcome email successfully sent to bob@company.local
+INFO 2026-07-06 09:05:30,946 signals 10156 14916 Queued welcome email for employee: EMP003
+INFO 2026-07-06 09:05:30,964 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP010
+INFO 2026-07-06 09:05:30,967 email_tasks 10156 14916 Welcome email successfully sent to alice@company.local
+INFO 2026-07-06 09:05:30,970 signals 10156 14916 Queued welcome email for employee: EMP010
+INFO 2026-07-06 09:05:32,091 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:32,097 email_tasks 10156 14916 Welcome email successfully sent to john@company.local
+INFO 2026-07-06 09:05:32,100 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:32,111 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-06 09:05:32,113 email_tasks 10156 14916 Welcome email successfully sent to jane@company.local
+INFO 2026-07-06 09:05:32,116 signals 10156 14916 Queued welcome email for employee: EMP002
+INFO 2026-07-06 09:05:32,125 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-06 09:05:32,128 email_tasks 10156 14916 Welcome email successfully sent to bob@company.local
+INFO 2026-07-06 09:05:32,131 signals 10156 14916 Queued welcome email for employee: EMP003
+INFO 2026-07-06 09:05:33,206 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:33,212 email_tasks 10156 14916 Welcome email successfully sent to john@company.local
+INFO 2026-07-06 09:05:33,216 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:33,229 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-06 09:05:33,232 email_tasks 10156 14916 Welcome email successfully sent to jane@company.local
+INFO 2026-07-06 09:05:33,235 signals 10156 14916 Queued welcome email for employee: EMP002
+INFO 2026-07-06 09:05:33,245 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-06 09:05:33,248 email_tasks 10156 14916 Welcome email successfully sent to bob@company.local
+INFO 2026-07-06 09:05:33,251 signals 10156 14916 Queued welcome email for employee: EMP003
+INFO 2026-07-06 09:05:35,602 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:35,606 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:05:35,620 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:37,778 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:37,781 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:05:37,784 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:37,790 report_tasks 10156 14916 Generating attendance report for month 2026-06
+INFO 2026-07-06 09:05:37,806 report_tasks 10156 14916 Attendance report PDF generated successfully: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\attendance_report_2026-06_8579d5b2-9cd2-49e8-ac8f-f5b2ee666702.pdf
+INFO 2026-07-06 09:05:37,816 report_tasks 10156 14916 Generating department summary report
+INFO 2026-07-06 09:05:37,823 report_tasks 10156 14916 Department report PDF generated successfully: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\department_report_6d097f8c-c3e4-43b3-9c13-5bf3dec3f2f6.pdf
+INFO 2026-07-06 09:05:40,357 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:40,362 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:05:40,365 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:42,585 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:42,587 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:05:42,590 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:42,598 payroll_tasks 10156 14916 Starting bulk employee import task for file: C:\Users\DELL\Backend-training\Django-projects\company_portal\media\temp\import_employees.csv
+INFO 2026-07-06 09:05:42,630 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-06 09:05:42,633 email_tasks 10156 14916 Welcome email successfully sent to alice@company.local
+INFO 2026-07-06 09:05:42,636 signals 10156 14916 Queued welcome email for employee: EMP501
+INFO 2026-07-06 09:05:43,618 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-06 09:05:43,620 email_tasks 10156 14916 Welcome email successfully sent to alice@company.local
+INFO 2026-07-06 09:05:43,637 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-06 09:05:43,640 email_tasks 10156 14916 Welcome email successfully sent to bob@company.local
+INFO 2026-07-06 09:05:43,644 signals 10156 14916 Queued welcome email for employee: EMP502
+INFO 2026-07-06 09:05:44,718 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-06 09:05:44,721 email_tasks 10156 14916 Welcome email successfully sent to bob@company.local
+INFO 2026-07-06 09:05:44,725 payroll_tasks 10156 14916 Bulk employee import finished. Report saved at C:\Users\DELL\Backend-training\Django-projects\company_portal\media\reports\import_report_5cb60bbc-3fc3-4eaa-ae66-455f8cdfc97d.txt
+INFO 2026-07-06 09:05:44,725 notification_tasks 10156 14916 HR Notification triggered: BULK_IMPORT - Bulk employee import completed. Total: 2, Success: 2, Failed: 0. Report: import_report_5cb60bbc-3fc3-4eaa-ae66-455f8cdfc97d.txt
+INFO 2026-07-06 09:05:44,727 notification_tasks 10156 14916 HR Notification successfully sent to hr@company.local
+WARNING 2026-07-06 09:05:44,733 middleware 10156 14916 Slow Response: POST /api/v1/employees/import_bulk/ processed in 2138.05ms (Threshold: 500ms)
+INFO 2026-07-06 09:05:46,703 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:46,705 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:05:46,709 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:48,763 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:48,767 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:05:48,771 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:51,437 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:51,439 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:05:51,443 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:05:54,221 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:05:54,225 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:05:54,228 signals 10156 14916 Queued welcome email for employee: EMP001
+WARNING 2026-07-06 09:05:56,348 middleware 10156 14916 Slow Response: POST /api/v1/auth/login/ processed in 2118.50ms (Threshold: 500ms)
+INFO 2026-07-06 09:06:00,605 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:06:00,611 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:06:00,615 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:06:03,377 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:06:03,381 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:06:03,387 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:06:03,403 payroll_tasks 10156 14916 Generating salary slip PDF for payroll ID: 1
+INFO 2026-07-06 09:06:03,421 payroll_tasks 10156 14916 Salary slip PDF generated successfully at C:\Users\DELL\Backend-training\Django-projects\company_portal\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-06 09:06:03,421 email_tasks 10156 14916 Sending salary email for employee ID: EMP001, payroll ID: 1
+INFO 2026-07-06 09:06:03,527 email_tasks 10156 14916 Attached generated PDF from C:\Users\DELL\Backend-training\Django-projects\company_portal\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-06 09:06:03,531 email_tasks 10156 14916 Salary email sent to emp@company.local for month 2026-07
+INFO 2026-07-06 09:06:06,322 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:06:06,326 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:06:06,331 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:06:09,259 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:06:09,264 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:06:09,268 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:06:11,569 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:06:11,572 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:06:11,577 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:06:11,597 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP102
+INFO 2026-07-06 09:06:11,600 email_tasks 10156 14916 Welcome email successfully sent to jane@company.local
+INFO 2026-07-06 09:06:11,603 signals 10156 14916 Queued welcome email for employee: EMP102
+INFO 2026-07-06 09:06:11,619 signals 10156 14916 Archived employee EMP102 data to C:\Users\DELL\Backend-training\Django-projects\company_portal\logs\archive\employee_EMP102.json
+INFO 2026-07-06 09:06:14,202 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:06:14,208 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:06:14,213 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:06:17,535 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-06 09:06:17,540 email_tasks 10156 14916 Welcome email successfully sent to emp@company.local
+INFO 2026-07-06 09:06:17,544 signals 10156 14916 Queued welcome email for employee: EMP001
+INFO 2026-07-06 09:06:17,568 email_tasks 10156 14916 Starting welcome email task for employee ID: EMP888
+INFO 2026-07-06 09:06:17,573 email_tasks 10156 14916 Welcome email successfully sent to testwelcome@company.local
+INFO 2026-07-06 09:06:17,579 signals 10156 14916 Queued welcome email for employee: EMP888

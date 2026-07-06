@@ -47,7 +47,7 @@
                             <span style="font-weight: 600; color: #F8FAFC;">{{ salary_low }} employees</span>
                         </div>
                         <div style="height: 6px; background: #334155; border-radius: 3px;">
-                            <div style="height: 100%; background: #EF4444; border-radius: 3px; width: {% if total_employees > 0 %}{% widthratio salary_low total_employees 100 %}{% else %}0{% endif %}%"></div>
+                            <div class="salary-low-bar" style="height: 100%; background: #EF4444; border-radius: 3px; width: 0%;"></div>
                         </div>
                     </div>
                     <div>
@@ -56,7 +56,7 @@
                             <span style="font-weight: 600; color: #F8FAFC;">{{ salary_medium }} employees</span>
                         </div>
                         <div style="height: 6px; background: #334155; border-radius: 3px;">
-                            <div style="height: 100%; background: #F59E0B; border-radius: 3px; width: {% if total_employees > 0 %}{% widthratio salary_medium total_employees 100 %}{% else %}0{% endif %}%"></div>
+                            <div class="salary-medium-bar" style="height: 100%; background: #F59E0B; border-radius: 3px; width: 0%;"></div>
                         </div>
                     </div>
                     <div>
@@ -65,7 +65,7 @@
                             <span style="font-weight: 600; color: #F8FAFC;">{{ salary_high }} employees</span>
                         </div>
                         <div style="height: 6px; background: #334155; border-radius: 3px;">
-                            <div style="height: 100%; background: #10B981; border-radius: 3px; width: {% if total_employees > 0 %}{% widthratio salary_high total_employees 100 %}{% else %}0{% endif %}%"></div>
+                            <div class="salary-high-bar" style="height: 100%; background: #10B981; border-radius: 3px; width: 0%;"></div>
                         </div>
                     </div>
                 </div>
@@ -382,5 +382,21 @@
         {% endif %}
     {% endif %}
 
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const salaryLow = "{% if total_employees > 0 %}{% widthratio salary_low total_employees 100 %}{% else %}0{% endif %}%";
+            const salaryMedium = "{% if total_employees > 0 %}{% widthratio salary_medium total_employees 100 %}{% else %}0{% endif %}%";
+            const salaryHigh = "{% if total_employees > 0 %}{% widthratio salary_high total_employees 100 %}{% else %}0{% endif %}%";
+            
+            const lowBar = document.querySelector(".salary-low-bar");
+            if (lowBar) lowBar.style.width = salaryLow;
+            
+            const mediumBar = document.querySelector(".salary-medium-bar");
+            if (mediumBar) mediumBar.style.width = salaryMedium;
+            
+            const highBar = document.querySelector(".salary-high-bar");
+            if (highBar) highBar.style.width = salaryHigh;
+        });
+    </script>
 </div>
 {% endblock %}

@@ -1,1 +1,11 @@
 WARNING 2026-07-03 10:37:08,503 performance 16548 7920 SLOW RESPONSE: POST /accounts/login/ | User: sarveshvara@gmail.com | Queries: 74 | Execution Time: 1211.76ms
+WARNING 2026-07-04 09:15:59,051 performance 2356 7100 SLOW RESPONSE: POST /api/v1/employees/import_bulk/ | User: admin@company.local | Queries: 0 | Execution Time: 1989.92ms
+WARNING 2026-07-04 09:16:09,490 performance 2356 7100 SLOW RESPONSE: POST /api/v1/auth/login/ | User: Anonymous | Queries: 0 | Execution Time: 996.08ms
+WARNING 2026-07-04 10:44:34,300 performance 13012 18412 SLOW RESPONSE: POST /api/v1/employees/import_bulk/ | User: admin@company.local | Queries: 0 | Execution Time: 2052.11ms
+WARNING 2026-07-04 10:44:44,261 performance 13012 18412 SLOW RESPONSE: POST /api/v1/auth/login/ | User: Anonymous | Queries: 0 | Execution Time: 1196.79ms
+WARNING 2026-07-04 10:47:11,808 performance 14016 15196 SLOW RESPONSE: POST /api/v1/employees/import_bulk/ | User: admin@company.local | Queries: 0 | Execution Time: 1814.45ms
+WARNING 2026-07-04 10:47:19,948 performance 14016 15196 SLOW RESPONSE: POST /api/v1/auth/login/ | User: Anonymous | Queries: 0 | Execution Time: 858.07ms
+WARNING 2026-07-04 10:48:26,590 performance 7808 12116 SLOW RESPONSE: POST /api/v1/employees/import_bulk/ | User: admin@company.local | Queries: 0 | Execution Time: 1601.24ms
+WARNING 2026-07-04 10:48:35,533 performance 7808 12116 SLOW RESPONSE: POST /api/v1/auth/login/ | User: Anonymous | Queries: 0 | Execution Time: 1044.30ms
+WARNING 2026-07-06 09:05:44,733 performance 10156 14916 SLOW RESPONSE: POST /api/v1/employees/import_bulk/ | User: admin@company.local | Queries: 0 | Execution Time: 2140.02ms
+WARNING 2026-07-06 09:05:56,348 performance 10156 14916 SLOW RESPONSE: POST /api/v1/auth/login/ | User: Anonymous | Queries: 0 | Execution Time: 2119.65ms

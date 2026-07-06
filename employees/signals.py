@@ -38,7 +38,7 @@ def handle_employee_post_save(sender, instance, created, **kwargs):
         EmployeeProfile.objects.get_or_create(employee=instance)
         
         # Log Creation
-        details = f"Employee {instance.first_name} {instance.last_name} created. Joining Date: {instance.joining_date}."
+        details = f"Employee {instance.first_name} {instance.last_name} ({instance.employee_id}) created. Joining Date: {instance.joining_date}."
         AuditLog.objects.create(
             user=user,
             action="CREATE",
