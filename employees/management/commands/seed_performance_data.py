@@ -96,7 +96,7 @@ class Command(BaseCommand):
                 employee_id=emp_id,
                 first_name=first,
                 last_name=last,
-                role=User.EMPLOYEE,
+                role='EMPLOYEE',
                 is_active=(emp.status == 'active'),
                 phone=emp.phone
             )

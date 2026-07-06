@@ -6,7 +6,7 @@ from payroll.models import Payroll
 class ReportService:
     @staticmethod
     def get_department_stats():
-        cache_key = 'department_stats'
+        cache_key = 'department_stats'      
         cached_data = cache.get(cache_key)
         if cached_data is not None:
             return cached_data

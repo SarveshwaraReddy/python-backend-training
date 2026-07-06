@@ -32,3 +32,134 @@
 [2026-07-03 10:36:54,132] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
 [2026-07-03 10:37:08,502] IP: 127.0.0.1 | User: sarveshvara@gmail.com (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
 [2026-07-03 10:37:08,653] IP: 127.0.0.1 | User: sarveshvara@gmail.com (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-03 11:45:37,855] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /employees/ | Status: 302 | Time: 0.00ms
+[2026-07-03 11:45:37,942] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/?next=/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-03 14:11:53,808] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/dashboard/ | Status: 302 | Time: 0.00ms
+[2026-07-03 14:11:54,042] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/?next=/accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-03 15:32:32,630] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:42,175] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?department_name=Engineering&min_salary=60000 | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:42,189] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?exclude_department=Sales | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:44,629] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/dashboard-stats/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:45,792] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/departments/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:47,173] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/ | Status: 500 | Time: 0.00ms
+[2026-07-04 09:15:48,132] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/increment-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:49,174] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/top-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:49,179] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/department-summary/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:49,182] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/joined-this-month/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:51,169] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:51,184] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:53,095] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/attendance-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-04 09:15:53,112] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/department-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-04 09:15:55,348] IP: 127.0.0.1 | User: emp@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/audit-logs/ | Status: 403 | Time: 0.00ms
+[2026-07-04 09:15:55,357] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/audit-logs/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:15:59,049] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/import_bulk/ | Status: 202 | Time: 0.00ms
+[2026-07-04 09:16:01,649] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:16:03,844] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 400 | Time: 0.00ms
+[2026-07-04 09:16:09,490] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:16:11,454] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:16:13,537] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/payroll/ | Status: 201 | Time: 0.00ms
+[2026-07-04 09:16:20,123] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-04 09:16:22,074] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/tasks/dummy-task-id-123/ | Status: 200 | Time: 0.00ms
+[2026-07-04 09:16:24,026] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:44:16,059] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?department_name=Engineering&min_salary=60000 | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:16,083] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?exclude_department=Sales | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:18,728] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/dashboard-stats/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:19,983] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/departments/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:21,121] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:44:22,203] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/increment-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:23,271] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/top-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:23,280] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/department-summary/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:23,283] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/joined-this-month/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:25,422] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:25,447] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:27,671] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/attendance-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-04 10:44:27,695] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/department-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-04 10:44:30,116] IP: 127.0.0.1 | User: emp@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/audit-logs/ | Status: 500 | Time: 0.00ms
+[2026-07-04 10:44:34,299] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/import_bulk/ | Status: 202 | Time: 0.00ms
+[2026-07-04 10:44:36,612] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:38,715] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 500 | Time: 0.00ms
+[2026-07-04 10:44:44,261] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 500 | Time: 0.00ms
+[2026-07-04 10:44:46,628] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:48,820] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/payroll/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:44:55,519] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:44:55,545] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: DELETE | URL: /api/v1/employees/38/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:44:57,747] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/tasks/dummy-task-id-123/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:45:00,933] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:46:53,981] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?department_name=Engineering&min_salary=60000 | Status: 200 | Time: 0.00ms
+[2026-07-04 10:46:53,998] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?exclude_department=Sales | Status: 200 | Time: 0.00ms
+[2026-07-04 10:46:56,381] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/dashboard-stats/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:46:57,464] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/departments/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:46:58,676] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:46:59,836] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/increment-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:47:00,989] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/top-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:47:00,993] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/department-summary/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:47:00,996] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/joined-this-month/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:47:03,212] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:47:03,231] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:47:05,195] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/attendance-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-04 10:47:05,211] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/department-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-04 10:47:08,078] IP: 127.0.0.1 | User: emp@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/audit-logs/ | Status: 403 | Time: 0.00ms
+[2026-07-04 10:47:08,088] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/audit-logs/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:47:11,807] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/import_bulk/ | Status: 202 | Time: 0.00ms
+[2026-07-04 10:47:13,859] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:47:15,671] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 400 | Time: 0.00ms
+[2026-07-04 10:47:19,948] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 500 | Time: 0.00ms
+[2026-07-04 10:47:21,520] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:47:23,244] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/payroll/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:47:28,291] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:47:28,310] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: DELETE | URL: /api/v1/employees/38/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:47:29,927] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/tasks/dummy-task-id-123/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:47:31,560] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:48:10,810] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?department_name=Engineering&min_salary=60000 | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:10,823] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?exclude_department=Sales | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:13,460] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/dashboard-stats/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:14,319] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/departments/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:15,344] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:48:16,213] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/increment-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:17,557] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/top-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:17,562] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/department-summary/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:17,566] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/joined-this-month/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:19,568] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:19,585] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:21,439] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/attendance-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-04 10:48:21,452] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/department-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-04 10:48:23,355] IP: 127.0.0.1 | User: emp@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/audit-logs/ | Status: 403 | Time: 0.00ms
+[2026-07-04 10:48:23,363] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/audit-logs/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:26,590] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/import_bulk/ | Status: 202 | Time: 0.00ms
+[2026-07-04 10:48:28,358] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:30,191] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 400 | Time: 0.00ms
+[2026-07-04 10:48:35,533] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:37,451] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:39,815] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/payroll/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:48:46,049] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-04 10:48:46,071] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: DELETE | URL: /api/v1/employees/38/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:47,989] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/tasks/dummy-task-id-123/ | Status: 200 | Time: 0.00ms
+[2026-07-04 10:48:49,621] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-06 09:05:26,230] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?department_name=Engineering&min_salary=60000 | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:26,241] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?exclude_department=Sales | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:28,595] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/dashboard-stats/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:29,720] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/departments/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:30,987] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-06 09:05:32,135] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/increment-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:33,255] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/top-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:33,262] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/department-summary/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:33,266] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/joined-this-month/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:35,631] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:35,648] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:37,813] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/attendance-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-06 09:05:37,829] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/department-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-06 09:05:40,370] IP: 127.0.0.1 | User: emp@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/audit-logs/ | Status: 403 | Time: 0.00ms
+[2026-07-06 09:05:40,381] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/audit-logs/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:44,733] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/import_bulk/ | Status: 202 | Time: 0.00ms
+[2026-07-06 09:05:46,717] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:05:48,777] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 400 | Time: 0.00ms
+[2026-07-06 09:05:56,348] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:06:00,628] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:06:03,539] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/payroll/ | Status: 201 | Time: 0.00ms
+[2026-07-06 09:06:11,604] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-06 09:06:11,630] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: DELETE | URL: /api/v1/employees/38/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:06:14,220] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/tasks/dummy-task-id-123/ | Status: 200 | Time: 0.00ms
+[2026-07-06 09:06:17,581] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-06 09:09:55,408] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-06 09:09:55,719] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /favicon.ico | Status: 404 | Time: 0.00ms
+[2026-07-06 09:09:59,519] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
