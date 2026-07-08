@@ -12,7 +12,7 @@ from django.contrib.auth.tokens import default_token_generator
 from django.db.models import Count, Avg, Sum
 from django.contrib.auth.views import (
     PasswordResetView, PasswordResetDoneView, 
-    PasswordResetConfirmView, PasswordResetCompleteView,
+    PasswordResetConfirmView, PasswordResetCompleteView, 
     PasswordChangeView
 )
 from django.urls import reverse_lazy
@@ -155,7 +155,7 @@ def login_view(request):
                 if user.is_active:
                     login(request, user)
                     setup_user_session(request, user)
-                    messages.success(request, f"Welcome back, {user.first_name or user.email}!")
+                    messages.success(request, f"Welcome back, {user.first_name or user.email}!")  # type: ignore
                     next_url = request.GET.get('next', '')
                     if next_url:
                         return redirect(next_url)
@@ -249,3 +249,309 @@ class CustomPasswordResetConfirmView(PasswordResetConfirmView):
 
 class CustomPasswordResetCompleteView(PasswordResetCompleteView):
     template_name = 'accounts/password_reset_complete.html'
+
+
+# ================= REST API VIEWS & THROTTLES =================
+
+from rest_framework.views import APIView
+from rest_framework.response import Response
+from rest_framework import status, permissions
+from rest_framework.throttling import SimpleRateThrottle
+from rest_framework_simplejwt.tokens import RefreshToken
+from api.responses import SuccessResponse
+from django.core.mail import send_mail
+from django.contrib.auth.signals import user_logged_in, user_logged_out
+
+from .security import log_security_event, get_client_ip
+from .serializers import (
+    APILoginSerializer,
+    APIChangePasswordSerializer,
+    APIForgotPasswordSerializer,
+    APIResetPasswordSerializer,
+    UserProfileSerializer
+)
+from .services import (
+    blacklist_user_tokens,
+    generate_forgot_password_token,
+    verify_and_consume_reset_token
+)
+from .permissions import IsSelfOrAdminOrHR
+
+
+class LoginThrottle(SimpleRateThrottle):
+    scope = 'login'
+    def get_cache_key(self, request, view):
+        if request.user and request.user.is_authenticated:
+            ident = request.user.pk
+        else:
+            ident = self.get_ident(request)
+        return self.cache_format % {'scope': self.scope, 'ident': ident}
+
+
+class EmployeeThrottle(SimpleRateThrottle):
+    scope = 'employee'
+    def get_cache_key(self, request, view):
+        if request.user and request.user.is_authenticated:
+            ident = request.user.pk
+        else:
+            ident = self.get_ident(request)
+        return self.cache_format % {'scope': self.scope, 'ident': ident}
+
+
+class ReportThrottle(SimpleRateThrottle):
+    scope = 'report'
+    def get_cache_key(self, request, view):
+        if request.user and request.user.is_authenticated:
+            ident = request.user.pk
+        else:
+            ident = self.get_ident(request)
+        return self.cache_format % {'scope': self.scope, 'ident': ident}
+
+
+class APILoginView(APIView):
+    permission_classes = [permissions.AllowAny]
+    throttle_classes = [LoginThrottle]
+
+    def post(self, request):
+        serializer = APILoginSerializer(data=request.data)
+        ip = get_client_ip(request)
+        
+        if not serializer.is_valid():
+            log_security_event(None, ip, "Login Failure", "Failure", "Invalid payload format.")
+            return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+
+        email = serializer.validated_data['email']
+        password = serializer.validated_data['password']
+        
+        user = authenticate(request, username=email, password=password)
+        if user is None:
+            # Check if user exists to log correctly
+            matching_user = User.objects.filter(email__iexact=email).first()
+            log_security_event(
+                user=matching_user,
+                ip_address=ip,
+                action="Login Failure",
+                status="Failure",
+                details="Invalid credentials provided."
+            )
+            return Response({"success": False, "message": "Invalid email or password."}, status=status.HTTP_401_UNAUTHORIZED)
+
+        if not user.is_active:
+            log_security_event(
+                user=user,
+                ip_address=ip,
+                action="Login Failure",
+                status="Failure",
+                details="User account is inactive."
+            )
+            return Response({"success": False, "message": "User account is inactive."}, status=status.HTTP_403_FORBIDDEN)
+
+        # Success path
+        refresh = RefreshToken.for_user(user)
+        user_logged_in.send(sender=user.__class__, request=request, user=user)
+        log_security_event(
+            user=user,
+            ip_address=ip,
+            action="Login Success",
+            status="Success",
+            details="User logged in successfully via JWT."
+        )
+        
+        data = {
+            "refresh": str(refresh),
+            "access": str(refresh.access_token),
+            "user": UserProfileSerializer(user).data
+        }
+        return SuccessResponse(data=data, message="Login successful.")
+
+
+class APIRefreshTokenView(APIView):
+    permission_classes = [permissions.AllowAny]
+    throttle_classes = [LoginThrottle]
+
+    def post(self, request):
+        refresh_token = request.data.get("refresh")
+        ip = get_client_ip(request)
+        if not refresh_token:
+            log_security_event(None, ip, "Token Refresh Failure", "Failure", "Refresh token not provided.")
+            return Response({"success": False, "message": "Refresh token is required."}, status=status.HTTP_400_BAD_REQUEST)
+
+        try:
+            refresh = RefreshToken(refresh_token)
+            data = {
+                "access": str(refresh.access_token)
+            }
+            return SuccessResponse(data=data, message="Token refreshed successfully.")
+        except Exception as e:
+            log_security_event(None, ip, "Token Refresh Failure", "Failure", f"Exception: {str(e)}")
+            return Response({"success": False, "message": "Invalid or blacklisted refresh token."}, status=status.HTTP_401_UNAUTHORIZED)
+
+
+class APILogoutView(APIView):
+    permission_classes = [permissions.IsAuthenticated]
+
+    def post(self, request):
+        refresh_token = request.data.get("refresh")
+        ip = get_client_ip(request)
+        if not refresh_token:
+            log_security_event(request.user, ip, "Token Blacklist Failure", "Failure", "Logout attempt without refresh token.")
+            return Response({"success": False, "message": "Refresh token is required."}, status=status.HTTP_400_BAD_REQUEST)
+
+        try:
+            token = RefreshToken(refresh_token)
+            token.blacklist()
+            user_logged_out.send(sender=request.user.__class__, request=request, user=request.user)
+            log_security_event(
+                user=request.user,
+                ip_address=ip,
+                action="Token Blacklisted",
+                status="Success",
+                details="Refresh token blacklisted successfully during logout."
+            )
+            return SuccessResponse(message="Logged out successfully.")
+        except Exception as e:
+            log_security_event(
+                user=request.user,
+                ip_address=ip,
+                action="Token Blacklist Failure",
+                status="Failure",
+                details=f"Logout blacklist failed: {str(e)}"
+            )
+            return Response({"success": False, "message": "Invalid or expired token."}, status=status.HTTP_400_BAD_REQUEST)
+
+
+class APIChangePasswordView(APIView):
+    permission_classes = [permissions.IsAuthenticated]
+
+    def post(self, request):
+        serializer = APIChangePasswordSerializer(data=request.data, context={'request': request})
+        ip = get_client_ip(request)
+        if not serializer.is_valid():
+            log_security_event(request.user, ip, "Password Change", "Failure", "Validation failed for changing password.")
+            return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+
+        user = request.user
+        user.set_password(serializer.validated_data['new_password'])
+        user.save()
+        
+        # Revoke outstanding tokens
+        blacklist_user_tokens(user)
+        
+        log_security_event(
+            user=user,
+            ip_address=ip,
+            action="Password Change",
+            status="Success",
+            details="Password changed successfully, all outstanding sessions revoked."
+        )
+        return SuccessResponse(message="Password changed successfully. Please log in again.")
+
+
+class APIForgotPasswordView(APIView):
+    permission_classes = [permissions.AllowAny]
+    throttle_classes = [LoginThrottle]
+
+    def post(self, request):
+        serializer = APIForgotPasswordSerializer(data=request.data)
+        ip = get_client_ip(request)
+        if not serializer.is_valid():
+            log_security_event(None, ip, "Password Reset Request", "Failure", "ForgotPassword validation failed.")
+            return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+
+        email = serializer.validated_data['email']
+        user = User.objects.get(email__iexact=email)
+        
+        token = generate_forgot_password_token(user)
+        
+        # Send Reset Token via Email
+        subject = "HRMS Password Reset Code"
+        message = f"Hello {user.first_name or user.email},\n\nYou requested a password reset. Use the following code to reset your password:\n\n{token}\n\nThis code will expire in 15 minutes."
+        
+        try:
+            send_mail(
+                subject,
+                message,
+                'security@company.local',
+                [user.email],
+                fail_silently=False
+            )
+            log_security_event(
+                user=user,
+                ip_address=ip,
+                action="Password Reset Request",
+                status="Success",
+                details="Secure password reset token generated and sent to user email."
+            )
+            return SuccessResponse(message="Password reset code sent to your email.")
+        except Exception as e:
+            log_security_event(
+                user=user,
+                ip_address=ip,
+                action="Password Reset Request",
+                status="Failure",
+                details=f"Failed to send email: {str(e)}"
+            )
+            return Response({"success": False, "message": "Failed to send reset code email."}, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+
+
+class APIResetPasswordView(APIView):
+    permission_classes = [permissions.AllowAny]
+    throttle_classes = [LoginThrottle]
+
+    def post(self, request):
+        serializer = APIResetPasswordSerializer(data=request.data)
+        ip = get_client_ip(request)
+        if not serializer.is_valid():
+            log_security_event(None, ip, "Password Reset", "Failure", "ResetPassword validation failed.")
+            return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+
+        token = serializer.validated_data['token']
+        new_password = serializer.validated_data['new_password']
+        
+        user = verify_and_consume_reset_token(token)
+        if not user:
+            log_security_event(None, ip, "Password Reset", "Failure", "Invalid or expired password reset token.")
+            return Response({"success": False, "message": "Invalid or expired reset token."}, status=status.HTTP_400_BAD_REQUEST)
+
+        user.set_password(new_password)
+        user.save()
+        
+        # Revoke outstanding tokens
+        blacklist_user_tokens(user)
+        
+        log_security_event(
+            user=user,
+            ip_address=ip,
+            action="Password Reset",
+            status="Success",
+            details="Password reset successful using secure token."
+        )
+        return SuccessResponse(message="Password reset successful. You can now log in with your new password.")
+
+
+class ProfileView(APIView):
+    permission_classes = [permissions.IsAuthenticated, IsSelfOrAdminOrHR]
+    throttle_classes = [EmployeeThrottle]
+
+    def get(self, request):
+        serializer = UserProfileSerializer(request.user)
+        return SuccessResponse(data=serializer.data, message="User profile retrieved successfully.")
+
+    def put(self, request):
+        serializer = UserProfileSerializer(request.user, data=request.data, partial=True)
+        if not serializer.is_valid():
+            return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+        
+        serializer.save()
+        
+        # Sync changes to Employee record
+        employee = Employee.objects.filter(employee_id=request.user.employee_id).first()
+        if employee:
+            employee.first_name = request.user.first_name
+            employee.last_name = request.user.last_name
+            employee.phone = request.user.phone or employee.phone
+            if request.user.profile_image:
+                employee.profile_image = request.user.profile_image
+            employee.save()
+
+        return SuccessResponse(data=serializer.data, message="Profile updated successfully.")

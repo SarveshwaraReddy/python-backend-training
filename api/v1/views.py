@@ -41,6 +41,8 @@ from api.permissions import (
     AttendanceRBACPermission,
     AdminPermission
 )
+from accounts.permissions import IsAdmin, IsHR, IsManager
+from accounts.views import EmployeeThrottle, ReportThrottle
 from api.pagination import EmployeePagination, DepartmentPagination, AuditLogPagination
 from api.filters import EmployeeFilter
 from api.responses import SuccessResponse, ErrorResponse
@@ -109,6 +111,7 @@ class ChangePasswordView(APIView):
 class EmployeeViewSet(viewsets.ModelViewSet):
     serializer_class = EmployeeSerializer
     permission_classes = [EmployeeRBACPermission]
+    throttle_classes = [EmployeeThrottle]
     pagination_class = EmployeePagination
     filter_backends = [DjangoFilterBackend, filters.SearchFilter, filters.OrderingFilter]
     filterset_class = EmployeeFilter
@@ -705,11 +708,10 @@ class AttendanceViewSet(viewsets.ModelViewSet):
 # ================= REPORTS VIEWS =================
 
 class RawSQLReportsView(APIView):
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = [IsAdmin]
+    throttle_classes = [ReportThrottle]
 
     def get(self, request, report_type=None):
-        if request.user.role not in ['ADMIN', 'HR']:
-            return Response({"success": False, "message": "Permission Denied"}, status=403)
 
         if report_type == 'top-salaries':
             query = """
@@ -763,8 +765,6 @@ class RawSQLReportsView(APIView):
             }, status=400)
 
     def post(self, request, report_type=None):
-        if request.user.role not in ['ADMIN', 'HR']:
-            return Response({"success": False, "message": "Permission Denied"}, status=403)
             
         from company_portal.tasks.report_tasks import generate_attendance_report, generate_department_report
         
@@ -823,11 +823,9 @@ class TaskStatusView(APIView):
 # ================= DASHBOARD STATISTICS VIEW =================
 
 class DashboardStatsView(APIView):
-    permission_classes = [permissions.IsAuthenticated]
+    permission_classes = [IsAdmin | IsHR | IsManager]
 
     def get(self, request):
-        if request.user.role not in ['ADMIN', 'HR']:
-            return Response({"success": False, "message": "Permission Denied"}, status=403)
             
         stats = DashboardService.get_admin_dashboard_data()
         avg_salary = Employee.objects.filter(status='active').aggregate(avg_salary=Avg('salary'))['avg_salary'] or 0.0

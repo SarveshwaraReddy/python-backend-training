@@ -49,6 +49,7 @@ INSTALLED_APPS = [
     'audit_logs',
     'django_celery_results',
     'django_celery_beat',
+    'rest_framework_simplejwt.token_blacklist',
 ]
 
 MIDDLEWARE = [
@@ -124,7 +125,7 @@ AUTHENTICATION_BACKENDS = [
 
 REST_FRAMEWORK = {
     'DEFAULT_AUTHENTICATION_CLASSES': (
-        'rest_framework_simplejwt.authentication.JWTAuthentication',
+        'accounts.authentication.CustomJWTAuthentication',
     ),
     'DEFAULT_PERMISSION_CLASSES': (
         'rest_framework.permissions.IsAuthenticated',
@@ -144,6 +145,8 @@ REST_FRAMEWORK = {
         'user': '100/min',
         'anon': '10/min',
         'login': '5/min',
+        'employee': '100/min',
+        'report': '20/min',
     }
 }
 

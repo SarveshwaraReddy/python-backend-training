@@ -1,4 +1,5 @@
 from rest_framework import permissions
+from accounts.security import log_security_event, get_client_ip
 
 # Import the granular permission classes
 from api.permissions.admin_permission import AdminPermission
@@ -11,7 +12,8 @@ class EmployeeRBACPermission(permissions.BasePermission):
     Role-Based Access Control for Employee APIs:
     - ADMIN: Full CRUD access.
     - HR: Create, Read, and Update access (no DELETE).
-    - EMPLOYEE / MANAGER: Read access to their own record only.
+    - MANAGER: Read access to their own record only.
+    - EMPLOYEE: Denied access (must use /api/v1/profile/).
     """
     def has_permission(self, request, view):
         if not (request.user and request.user.is_authenticated):
@@ -24,13 +26,41 @@ class EmployeeRBACPermission(permissions.BasePermission):
         # HR has access to all actions except DELETE
         if request.user.role == 'HR':
             if request.method == 'DELETE':
+                ip = get_client_ip(request)
+                log_security_event(
+                    user=request.user,
+                    ip_address=ip,
+                    action="Permission Denied",
+                    status="Failure",
+                    details="HR role attempted to delete an employee record."
+                )
                 return False
             return True
             
-        # Employees and Managers can only perform read actions (GET)
-        if request.user.role in ['EMPLOYEE', 'MANAGER']:
+        # Employees are forbidden from EmployeeViewSet (they only access profile API)
+        if request.user.role == 'EMPLOYEE':
+            ip = get_client_ip(request)
+            log_security_event(
+                user=request.user,
+                ip_address=ip,
+                action="Permission Denied",
+                status="Failure",
+                details="Employee role attempted to access Employee list/detail views."
+            )
+            return False
+
+        # Managers can only perform read actions (GET)
+        if request.user.role == 'MANAGER':
             if request.method in permissions.SAFE_METHODS:
                 return True
+            ip = get_client_ip(request)
+            log_security_event(
+                user=request.user,
+                ip_address=ip,
+                action="Permission Denied",
+                status="Failure",
+                details=f"Manager role attempted non-safe method {request.method} on employee record."
+            )
             return False
             
         return False
@@ -40,9 +70,19 @@ class EmployeeRBACPermission(permissions.BasePermission):
         if request.user.role in ['ADMIN', 'HR']:
             return True
             
-        # Employees and Managers can only access their own profile
-        if request.user.role in ['EMPLOYEE', 'MANAGER']:
-            return obj.employee_id == request.user.employee_id
+        # Managers can only access their own profile
+        if request.user.role == 'MANAGER':
+            has_perm = (obj.employee_id == request.user.employee_id)
+            if not has_perm:
+                ip = get_client_ip(request)
+                log_security_event(
+                    user=request.user,
+                    ip_address=ip,
+                    action="Permission Denied",
+                    status="Failure",
+                    details=f"Manager attempted to access another employee's record: {obj.employee_id}"
+                )
+            return has_perm
             
         return False
 
