@@ -1,5 +1,7 @@
 from django.contrib.auth.models import AbstractUser, UserManager as DjangoUserManager
 from django.db import models
+from django.conf import settings
+from .validators import validate_profile_image_file
 
 class UserManager(DjangoUserManager):
     def create_user(self, email, password=None, **extra_fields):  # type: ignore
@@ -42,7 +44,7 @@ class User(AbstractUser):
     employee_id = models.CharField(max_length=20, unique=True)
     phone = models.CharField(max_length=15, blank=True, null=True)
     role = models.CharField(max_length=20, choices=ROLE_CHOICES, default=EMPLOYEE)
-    profile_image = models.ImageField(upload_to='profile_images/', blank=True, null=True)
+    profile_image = models.ImageField(upload_to='profile_images/', blank=True, null=True, validators=[validate_profile_image_file])
 
     objects = UserManager()
 
@@ -140,3 +142,25 @@ class User(AbstractUser):
 
     def __str__(self):
         return f"{self.email} ({self.role})"
+
+
+class SecurityLog(models.Model):
+    user = models.ForeignKey(
+        settings.AUTH_USER_MODEL,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name='security_logs'
+    )
+    ip_address = models.GenericIPAddressField(null=True, blank=True)
+    timestamp = models.DateTimeField(auto_now_add=True)
+    action = models.CharField(max_length=100)
+    status = models.CharField(max_length=50)
+    details = models.TextField(null=True, blank=True)
+
+    class Meta:
+        ordering = ['-timestamp']
+
+    def __str__(self):
+        user_str = self.user.email if self.user else "Anonymous"
+        return f"{user_str} - {self.action} ({self.status}) at {self.timestamp}"

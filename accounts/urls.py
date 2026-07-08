@@ -20,3 +20,13 @@ urlpatterns = [
     path('reset-password/<str:uidb64>/<str:token>/', views.CustomPasswordResetConfirmView.as_view(), name='password_reset_confirm'),
     path('reset-password/done/', views.CustomPasswordResetCompleteView.as_view(), name='password_reset_complete'),
 ]
+
+# REST API Auth endpoints
+api_urlpatterns = [
+    path('login/', views.APILoginView.as_view(), name='api_login'),
+    path('refresh/', views.APIRefreshTokenView.as_view(), name='api_refresh'),
+    path('logout/', views.APILogoutView.as_view(), name='api_logout'),
+    path('change-password/', views.APIChangePasswordView.as_view(), name='api_change_password'),
+    path('forgot-password/', views.APIForgotPasswordView.as_view(), name='api_forgot_password'),
+    path('reset-password/', views.APIResetPasswordView.as_view(), name='api_reset_password'),
+]

@@ -1,6 +1,7 @@
 from django.db import models
 from typing import TYPE_CHECKING
 from .validators import validate_salary_not_negative, validate_joining_date_not_in_future
+from accounts.validators import validate_profile_image_file
 
 
 class Skill(models.Model):
@@ -75,7 +76,7 @@ class Employee(models.Model):
         on_delete=models.CASCADE
     )
     status = models.CharField(max_length=20, choices=STATUS_CHOICES, default='active')
-    profile_image = models.ImageField(upload_to='employees/', null=True, blank=True)
+    profile_image = models.ImageField(upload_to='employees/', null=True, blank=True, validators=[validate_profile_image_file])
     skills = models.ManyToManyField(Skill, related_name='employees', blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
@@ -137,7 +138,7 @@ class EmployeeProfile(models.Model):
     birth_date = models.DateField(blank=True, null=True)
     emergency_contact = models.CharField(max_length=100, blank=True, null=True)
     blood_group = models.CharField(max_length=10, blank=True, null=True)
-    photo = models.ImageField(upload_to='employee_profiles/', blank=True, null=True)
+    photo = models.ImageField(upload_to='employee_profiles/', blank=True, null=True, validators=[validate_profile_image_file])
     skills = models.ManyToManyField(Skill, related_name='employee_profiles', blank=True)
     bio = models.TextField(blank=True, null=True)
 
