@@ -50,6 +50,8 @@ INSTALLED_APPS = [
     'django_celery_results',
     'django_celery_beat',
     'rest_framework_simplejwt.token_blacklist',
+    'documents',
+    'reports',
 ]
 
 MIDDLEWARE = [
@@ -178,6 +180,18 @@ LOGIN_URL = 'accounts:login'
 
 # Email backend for password reset & verification (logs to standard output)
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+
+# Token lifetime for email verification & password reset links (3 minutes = 180 seconds)
+# Django's default_token_generator (used in verify_email_view and PasswordResetView)
+# rejects tokens older than this value.
+PASSWORD_RESET_TIMEOUT = 180
+
+# JWT Token Lifetimes (DEV MODE: extended for easier Postman/Swagger testing)
+from datetime import timedelta
+SIMPLE_JWT = {
+    'ACCESS_TOKEN_LIFETIME': timedelta(days=1),
+    'REFRESH_TOKEN_LIFETIME': timedelta(days=7),
+}
 
 # Celery Broker and Result Backend Configuration
 CELERY_BROKER_URL = 'redis://127.0.0.1:6379/0'

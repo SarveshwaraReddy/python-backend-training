@@ -23,17 +23,26 @@ def validate_profile_image_file(file):
         raise ValidationError(f"Files with extension '{ext}' are rejected for security reasons.")
 
     # 3. MIME Type Check
-    allowed_content_types = ['image/jpeg', 'image/png']
-    if file.content_type not in allowed_content_types:
-        raise ValidationError("Invalid MIME type. Only JPEG and PNG images are allowed.")
+    content_type = getattr(file, 'content_type', None)
+    if not content_type and hasattr(file, 'file'):
+        content_type = getattr(file.file, 'content_type', None)
+
+    if content_type:
+        allowed_content_types = ['image/jpeg', 'image/png']
+        if content_type not in allowed_content_types:
+            raise ValidationError("Invalid MIME type. Only JPEG and PNG images are allowed.")
 
     # 4. Content Verification (using Pillow)
     try:
+        if hasattr(file, 'seek'):
+            file.seek(0)
         # Open and check image structure to ensure it's not a renamed malicious payload
         img = Image.open(file)
         img.verify()
         if img.format not in ['JPEG', 'PNG']:
             raise ValidationError("Unsupported image format. Image content must be JPEG or PNG.")
+        if hasattr(file, 'seek'):
+            file.seek(0)
     except Exception:
         raise ValidationError("Invalid image file or file content is corrupted/malicious.")
 

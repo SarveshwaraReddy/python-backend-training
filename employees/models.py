@@ -1,6 +1,11 @@
 from django.db import models
 from typing import TYPE_CHECKING
-from .validators import validate_salary_not_negative, validate_joining_date_not_in_future
+from .validators import (
+    validate_salary_not_negative, 
+    validate_joining_date_not_in_future,
+    validate_image_5mb,
+    validate_pdf_5mb
+)
 from accounts.validators import validate_profile_image_file
 
 
@@ -77,6 +82,10 @@ class Employee(models.Model):
     )
     status = models.CharField(max_length=20, choices=STATUS_CHOICES, default='active')
     profile_image = models.ImageField(upload_to='employees/', null=True, blank=True, validators=[validate_profile_image_file])
+    profile_photo = models.ImageField(upload_to='employees/', null=True, blank=True, validators=[validate_image_5mb])
+    resume = models.FileField(upload_to='documents/', null=True, blank=True, validators=[validate_pdf_5mb])
+    aadhaar_document = models.FileField(upload_to='documents/', null=True, blank=True, validators=[validate_pdf_5mb])
+    pan_document = models.FileField(upload_to='documents/', null=True, blank=True, validators=[validate_pdf_5mb])
     skills = models.ManyToManyField(Skill, related_name='employees', blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)

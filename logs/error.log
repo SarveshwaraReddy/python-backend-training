@@ -126,3 +126,175 @@ Traceback (most recent call last):
     raise ImportError(msg)
 ImportError: Could not import 'api.exceptions.custom_exception_handler.custom_exception_handler' for API setting 'EXCEPTION_HANDLER'. ModuleNotFoundError: No module named 'api.exceptions.custom_exception_handler'; 'api.exceptions' is not a package.
 ERROR 2026-07-04 10:47:19,948 log 14016 15196 Internal Server Error: /api/v1/auth/login/
+ERROR 2026-07-09 11:59:07,143 log 5064 3816 Internal Server Error: /api/v1/reports/attendance-summary/
+ERROR 2026-07-09 11:59:10,921 log 5064 3816 Internal Server Error: /api/v1/employees/import_bulk/
+ERROR 2026-07-09 11:59:22,479 log 5064 3816 Internal Server Error: /api/v1/payroll/
+ERROR 2026-07-09 13:17:21,618 log 11304 7308 Internal Server Error: /accounts/register/
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\accounts\views.py", line 33, in register_view
+    if form.is_valid():
+       ~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\forms\forms.py", line 339, in full_clean
+    self._post_clean()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\forms\models.py", line 503, in _post_clean
+    self.instance.full_clean(
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+        exclude=exclude, validate_unique=False, validate_constraints=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\db\models\base.py", line 1680, in full_clean
+    self.clean_fields(exclude=exclude)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\db\models\base.py", line 1735, in clean_fields
+    setattr(self, f.attname, f.clean(raw_value, self))
+                             ~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\db\models\fields\__init__.py", line 837, in clean
+    self.run_validators(value)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\db\models\fields\__init__.py", line 789, in run_validators
+    v(value)
+    ~^^^^^^^
+  File "C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\accounts\validators.py", line 27, in validate_profile_image_file
+    if file.content_type not in allowed_content_types:
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'ImageFieldFile' object has no attribute 'content_type'
+ERROR 2026-07-09 13:17:21,632 log 11304 7308 "POST /accounts/register/ HTTP/1.1" 500 116889
+ERROR 2026-07-09 13:38:27,352 log 4812 2616 Internal Server Error: /accounts/register/
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\accounts\views.py", line 33, in register_view
+    if form.is_valid():
+       ~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\forms\forms.py", line 339, in full_clean
+    self._post_clean()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\forms\models.py", line 503, in _post_clean
+    self.instance.full_clean(
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+        exclude=exclude, validate_unique=False, validate_constraints=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\db\models\base.py", line 1680, in full_clean
+    self.clean_fields(exclude=exclude)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\db\models\base.py", line 1735, in clean_fields
+    setattr(self, f.attname, f.clean(raw_value, self))
+                             ~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 837, in clean
+    self.run_validators(value)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 789, in run_validators
+    v(value)
+    ~^^^^^^^
+  File "C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\accounts\validators.py", line 27, in validate_profile_image_file
+    if file.content_type not in allowed_content_types:
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'ImageFieldFile' object has no attribute 'content_type'
+ERROR 2026-07-09 13:38:27,365 log 4812 2616 "POST /accounts/register/ HTTP/1.1" 500 117970
+ERROR 2026-07-09 14:49:13,185 log 16972 3296 Internal Server Error: /accounts/register/
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\accounts\views.py", line 33, in register_view
+    if form.is_valid():
+       ~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\forms\forms.py", line 339, in full_clean
+    self._post_clean()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\forms\models.py", line 503, in _post_clean
+    self.instance.full_clean(
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+        exclude=exclude, validate_unique=False, validate_constraints=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\db\models\base.py", line 1680, in full_clean
+    self.clean_fields(exclude=exclude)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\db\models\base.py", line 1735, in clean_fields
+    setattr(self, f.attname, f.clean(raw_value, self))
+                             ~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 837, in clean
+    self.run_validators(value)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\DELL\Documents\Django\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 789, in run_validators
+    v(value)
+    ~^^^^^^^
+  File "C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\accounts\validators.py", line 27, in validate_profile_image_file
+    if file.content_type not in allowed_content_types:
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'ImageFieldFile' object has no attribute 'content_type'
+ERROR 2026-07-09 14:49:13,196 log 16972 3296 "POST /accounts/register/ HTTP/1.1" 500 117970
+ERROR 2026-07-09 14:53:35,054 log 3112 13148 Internal Server Error: /accounts/profile/
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\accounts\views.py", line 203, in profile_view
+    if form.is_valid():
+       ~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\forms\forms.py", line 339, in full_clean
+    self._post_clean()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\forms\models.py", line 503, in _post_clean
+    self.instance.full_clean(
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+        exclude=exclude, validate_unique=False, validate_constraints=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\db\models\base.py", line 1680, in full_clean
+    self.clean_fields(exclude=exclude)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\db\models\base.py", line 1735, in clean_fields
+    setattr(self, f.attname, f.clean(raw_value, self))
+                             ~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\db\models\fields\__init__.py", line 837, in clean
+    self.run_validators(value)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\db\models\fields\__init__.py", line 789, in run_validators
+    v(value)
+    ~^^^^^^^
+  File "C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\accounts\validators.py", line 27, in validate_profile_image_file
+    if file.content_type not in allowed_content_types:
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'ImageFieldFile' object has no attribute 'content_type'

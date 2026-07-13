@@ -5,3 +5,9 @@ djangorestframework
 djangorestframework-simplejwt
 django-filter
 drf-yasg
+django_celery_beat
+django_celery_results
+reportlab
+openpyxl
+qrcode
+redis

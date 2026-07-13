@@ -411,3 +411,789 @@
 [2026-07-08 09:36:50,691] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
 [2026-07-08 09:37:03,571] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
 [2026-07-08 09:37:17,836] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:23:37,103] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 11:23:40,316] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:24:06,456] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:24:10,382] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:24:11,518] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:24:12,367] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /attendance/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:24:24,457] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /admin/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:36,554] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:36,782] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 400 | Time: 0.00ms
+[2026-07-09 11:58:36,843] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:39,007] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/forgot-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:40,075] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/reset-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:40,964] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:43,821] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-09 11:58:46,603] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:49,401] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:49,416] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /api/v1/auth/logout/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:49,420] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/refresh/ | Status: 401 | Time: 0.00ms
+[2026-07-09 11:58:52,601] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:52,606] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:55,270] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:55,279] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/reports/top-salaries/ | Status: 403 | Time: 0.00ms
+[2026-07-09 11:58:55,283] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/employees/ | Status: 403 | Time: 0.00ms
+[2026-07-09 11:58:56,427] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?department_name=Engineering&min_salary=60000 | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:56,443] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?exclude_department=Sales | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:58,917] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/dashboard-stats/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:58:59,921] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:01,117] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 11:59:02,137] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/increment-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:03,319] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/top-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:03,323] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/department-summary/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:03,328] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/joined-this-month/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:05,247] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:05,264] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:07,143] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/attendance-summary/ | Status: 500 | Time: 0.00ms
+[2026-07-09 11:59:08,969] IP: 127.0.0.1 | User: emp@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/audit-logs/ | Status: 403 | Time: 0.00ms
+[2026-07-09 11:59:08,975] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/audit-logs/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:10,921] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/import_bulk/ | Status: 500 | Time: 0.00ms
+[2026-07-09 11:59:12,841] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:14,646] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 400 | Time: 0.00ms
+[2026-07-09 11:59:18,902] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:20,685] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:22,479] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/payroll/ | Status: 500 | Time: 0.00ms
+[2026-07-09 11:59:27,902] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 11:59:27,926] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: DELETE | URL: /api/v1/employees/36/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:29,655] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/tasks/dummy-task-id-123/ | Status: 200 | Time: 0.00ms
+[2026-07-09 11:59:31,439] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 12:04:04,971] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:05,087] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 400 | Time: 0.00ms
+[2026-07-09 12:04:05,129] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:11,162] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/forgot-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:12,570] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/reset-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:13,481] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:16,200] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-09 12:04:18,641] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:21,118] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:21,133] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /api/v1/auth/logout/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:21,138] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/refresh/ | Status: 401 | Time: 0.00ms
+[2026-07-09 12:04:23,764] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:23,770] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:27,183] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:27,189] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/reports/top-salaries/ | Status: 403 | Time: 0.00ms
+[2026-07-09 12:04:27,198] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/employees/ | Status: 403 | Time: 0.00ms
+[2026-07-09 12:04:28,522] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?department_name=Engineering&min_salary=60000 | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:28,535] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?exclude_department=Sales | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:31,152] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/dashboard-stats/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:32,134] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:33,142] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 12:04:34,343] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/increment-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:35,340] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/top-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:35,345] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/department-summary/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:35,349] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/joined-this-month/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:37,247] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:37,267] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:39,108] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/attendance-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-09 12:04:39,123] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/department-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-09 12:04:41,100] IP: 127.0.0.1 | User: emp@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/audit-logs/ | Status: 403 | Time: 0.00ms
+[2026-07-09 12:04:41,109] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/audit-logs/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:44,898] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/import_bulk/ | Status: 202 | Time: 0.00ms
+[2026-07-09 12:04:46,909] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:48,804] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 400 | Time: 0.00ms
+[2026-07-09 12:04:53,747] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:55,587] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:04:57,524] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/payroll/ | Status: 201 | Time: 0.00ms
+[2026-07-09 12:05:04,084] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 12:05:04,125] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: DELETE | URL: /api/v1/employees/38/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:05:06,127] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/tasks/dummy-task-id-123/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:05:08,040] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 12:29:26,628] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 12:29:28,798] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:29:30,164] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /attendance/ | Status: 302 | Time: 0.00ms
+[2026-07-09 12:29:30,275] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/?next=/attendance/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:29:32,578] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:29:37,247] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 12:29:37,775] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:30:01,752] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /admin/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:30:06,370] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 403 | Time: 0.00ms
+[2026-07-09 12:30:09,607] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 403 | Time: 0.00ms
+[2026-07-09 12:30:10,792] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 12:30:10,894] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:30:18,382] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:30:22,204] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-09 12:30:22,328] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:30:24,284] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:30:27,043] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 12:30:31,155] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /attendance/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:08:53,365] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /attendance/?search=&status= | Status: 302 | Time: 0.00ms
+[2026-07-09 13:08:53,451] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/?next=/attendance/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:09:05,589] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/?next=/attendance/ | Status: 302 | Time: 0.00ms
+[2026-07-09 13:09:05,789] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /attendance/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:09:07,456] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-09 13:09:07,520] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:09:09,215] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:14:00,071] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:17:21,631] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 500 | Time: 0.00ms
+[2026-07-09 13:35:01,281] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:37:32,663] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 13:37:32,927] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /favicon.ico | Status: 404 | Time: 0.00ms
+[2026-07-09 13:37:34,709] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:38:27,364] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 500 | Time: 0.00ms
+[2026-07-09 13:55:07,098] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:07,185] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 400 | Time: 0.00ms
+[2026-07-09 13:55:07,217] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:08,807] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/forgot-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:09,558] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/reset-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:10,292] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:12,840] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-09 13:55:15,120] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:17,476] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:17,489] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /api/v1/auth/logout/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:17,494] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/refresh/ | Status: 401 | Time: 0.00ms
+[2026-07-09 13:55:19,605] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:19,609] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:21,955] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:21,962] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/reports/top-salaries/ | Status: 403 | Time: 0.00ms
+[2026-07-09 13:55:21,965] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/employees/ | Status: 403 | Time: 0.00ms
+[2026-07-09 13:55:23,030] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?department_name=Engineering&min_salary=60000 | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:23,042] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?exclude_department=Sales | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:24,556] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/dashboard-stats/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:25,308] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:26,091] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 13:55:26,846] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/increment-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:27,586] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/top-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:27,590] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/department-summary/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:27,593] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/joined-this-month/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:29,157] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:29,170] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:30,598] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/attendance-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-09 13:55:30,608] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/department-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-09 13:55:32,073] IP: 127.0.0.1 | User: emp@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/audit-logs/ | Status: 403 | Time: 0.00ms
+[2026-07-09 13:55:32,079] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/audit-logs/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:34,939] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/import_bulk/ | Status: 202 | Time: 0.00ms
+[2026-07-09 13:55:36,389] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:37,956] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 400 | Time: 0.00ms
+[2026-07-09 13:55:41,753] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:43,397] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:44,978] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/payroll/ | Status: 201 | Time: 0.00ms
+[2026-07-09 13:55:49,797] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 13:55:49,817] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: DELETE | URL: /api/v1/employees/38/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:51,376] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/tasks/dummy-task-id-123/ | Status: 200 | Time: 0.00ms
+[2026-07-09 13:55:53,040] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 14:16:09,667] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:09,744] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 400 | Time: 0.00ms
+[2026-07-09 14:16:09,774] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:12,252] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/forgot-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:13,047] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/reset-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:13,859] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:16,286] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-09 14:16:18,663] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:20,991] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:21,003] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /api/v1/auth/logout/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:21,008] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/refresh/ | Status: 401 | Time: 0.00ms
+[2026-07-09 14:16:23,390] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:23,394] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:25,589] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:25,595] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/reports/top-salaries/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:16:25,598] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/employees/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:16:26,631] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?department_name=Engineering&min_salary=60000 | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:26,642] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?exclude_department=Sales | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:28,186] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/dashboard-stats/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:28,971] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:29,783] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 14:16:30,611] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/increment-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:31,397] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/top-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:31,401] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/department-summary/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:31,404] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/joined-this-month/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:32,974] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:32,987] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:34,474] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/attendance-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-09 14:16:34,486] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/department-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-09 14:16:36,011] IP: 127.0.0.1 | User: emp@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/audit-logs/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:16:36,018] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/audit-logs/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:39,014] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/import_bulk/ | Status: 202 | Time: 0.00ms
+[2026-07-09 14:16:40,489] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:42,156] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 400 | Time: 0.00ms
+[2026-07-09 14:16:46,082] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:47,554] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:49,061] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/payroll/ | Status: 201 | Time: 0.00ms
+[2026-07-09 14:16:53,542] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 14:16:53,561] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: DELETE | URL: /api/v1/employees/38/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:55,027] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/tasks/dummy-task-id-123/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:16:56,577] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 14:49:13,195] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 500 | Time: 0.00ms
+[2026-07-09 14:51:56,299] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:51:56,368] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 400 | Time: 0.00ms
+[2026-07-09 14:51:56,408] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:51:58,064] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/forgot-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:51:58,800] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/reset-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:51:59,613] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:52:01,840] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-09 14:52:03,986] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:52:06,104] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:52:06,116] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /api/v1/auth/logout/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:52:06,120] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/refresh/ | Status: 401 | Time: 0.00ms
+[2026-07-09 14:52:08,243] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:52:08,246] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:52:10,377] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:52:10,384] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/reports/top-salaries/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:52:10,388] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/employees/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:53:35,079] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /accounts/profile/ | Status: 500 | Time: 0.00ms
+[2026-07-09 14:53:37,596] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:53:37,603] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 400 | Time: 0.00ms
+[2026-07-09 14:53:37,636] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:53:39,453] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/forgot-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:53:40,196] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/reset-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:53:40,936] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:53:43,143] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-09 14:53:45,376] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:53:47,588] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:53:47,601] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /api/v1/auth/logout/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:53:47,606] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/refresh/ | Status: 401 | Time: 0.00ms
+[2026-07-09 14:53:49,817] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:53:49,821] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:53:52,025] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:53:52,031] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/reports/top-salaries/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:53:52,036] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/employees/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:57:27,648] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-09 14:57:30,147] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:57:30,152] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 400 | Time: 0.00ms
+[2026-07-09 14:57:30,183] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:57:31,781] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/forgot-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:57:32,493] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/reset-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:57:33,214] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:57:35,433] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-09 14:57:37,560] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:57:39,697] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:57:39,710] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /api/v1/auth/logout/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:57:39,714] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/refresh/ | Status: 401 | Time: 0.00ms
+[2026-07-09 14:57:41,850] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:57:41,854] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:57:43,979] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:57:43,985] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/reports/top-salaries/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:57:43,989] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/employees/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:58:08,827] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-09 14:58:11,361] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:11,367] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 400 | Time: 0.00ms
+[2026-07-09 14:58:11,400] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:13,162] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/forgot-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:14,050] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/reset-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:14,777] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:16,938] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-09 14:58:19,058] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:21,153] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:21,165] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /api/v1/auth/logout/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:21,170] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/refresh/ | Status: 401 | Time: 0.00ms
+[2026-07-09 14:58:23,261] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:23,265] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:25,384] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:25,390] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/reports/top-salaries/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:58:25,395] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/employees/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:58:26,397] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?department_name=Engineering&min_salary=60000 | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:26,408] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?exclude_department=Sales | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:27,919] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/dashboard-stats/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:28,679] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:29,463] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 14:58:30,205] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/increment-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:30,955] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/top-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:30,958] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/department-summary/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:30,961] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/joined-this-month/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:32,471] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:32,484] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:33,904] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/attendance-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-09 14:58:33,915] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/department-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-09 14:58:35,392] IP: 127.0.0.1 | User: emp@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/audit-logs/ | Status: 403 | Time: 0.00ms
+[2026-07-09 14:58:35,399] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/audit-logs/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:38,289] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/import_bulk/ | Status: 202 | Time: 0.00ms
+[2026-07-09 14:58:39,731] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:41,190] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 400 | Time: 0.00ms
+[2026-07-09 14:58:45,011] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:46,694] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:48,394] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/payroll/ | Status: 201 | Time: 0.00ms
+[2026-07-09 14:58:53,174] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 14:58:53,193] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: DELETE | URL: /api/v1/employees/38/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:54,666] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/tasks/dummy-task-id-123/ | Status: 200 | Time: 0.00ms
+[2026-07-09 14:58:56,201] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 14:59:19,735] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:00:05,426] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:02:41,072] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:02:46,129] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:02:51,849] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:02:51,909] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:02:57,639] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:02:57,701] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:04:49,679] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:05:28,316] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:05:28,373] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:05:36,959] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:05:42,927] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:05:47,610] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:05:47,753] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:05:49,735] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:05:49,861] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/profile_images/user.png | Status: 200 | Time: 0.00ms
+[2026-07-09 15:05:54,924] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/update/5154/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:06:16,462] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/update/5154/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:06:16,679] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:06:16,807] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/profile_images/user.png | Status: 304 | Time: 0.00ms
+[2026-07-09 15:06:20,135] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:06:20,193] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:06:26,336] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:06:26,395] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:06:29,305] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:06:35,456] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:06:35,512] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:06:42,145] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:06:42,211] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:06:50,091] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:06:50,205] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/profile_images/user.png | Status: 304 | Time: 0.00ms
+[2026-07-09 15:06:57,882] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/update/5154/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:07:28,404] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/update/5154/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:07:28,526] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:07:28,650] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/profile_images/user.png | Status: 304 | Time: 0.00ms
+[2026-07-09 15:07:52,000] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:07:53,698] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:08:04,071] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:08:04,172] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:08:07,944] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/update/5154/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:08:10,294] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/register/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:08:17,635] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:08:17,699] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:08:37,932] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:08:37,987] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:08:55,301] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:08:55,369] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:08:57,262] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:08:57,377] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/profile_images/user.png | Status: 304 | Time: 0.00ms
+[2026-07-09 15:08:59,030] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/delete/5154/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:09:00,197] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/delete/5154/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:09:00,292] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:09:04,024] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:09:04,081] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:09:05,182] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:10:26,138] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:11:25,181] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzMQ/dbgfhe-4a05461fd8200339337%3D | Status: 301 | Time: 0.00ms
+[2026-07-09 15:11:25,282] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzMQ/dbgfhe-4a05461fd8200339337%3D/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:11:48,674] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzMQ/dbgfhe-4a05461fd8200339337%3D/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:11:50,310] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:11:53,596] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:12:21,862] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:12:21,932] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:12:29,644] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:12:52,105] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:13:00,221] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 15:13:01,526] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:13:10,502] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:13:16,634] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:13:16,692] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:13:22,270] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:13:22,381] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:13:27,198] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:13:27,299] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/profile_images/user_Y8AMpmF.png | Status: 200 | Time: 0.00ms
+[2026-07-09 15:13:29,814] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/delete/5155/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:13:31,142] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/delete/5155/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:13:31,272] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:13:38,691] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:13:38,751] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:13:41,258] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:14:24,098] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:14:29,365] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:14:34,395] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:14:34,467] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:14:36,259] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:14:57,640] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/?search=sarveshwarareddy%40gmail.com&department=&status=&designation= | Status: 200 | Time: 0.00ms
+[2026-07-09 15:15:09,652] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/?search=sarveshwarareddy9%40gmail.com&department=&status=&designation= | Status: 200 | Time: 0.00ms
+[2026-07-09 15:15:49,629] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/?search=sarveshvara%40blackroth.in&department=&status=&designation= | Status: 200 | Time: 0.00ms
+[2026-07-09 15:15:53,102] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:16:04,068] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /departments/edit/17/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:16:06,045] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /departments/edit/17/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:16:06,239] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:16:10,757] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /attendance/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:16:27,164] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:16:29,140] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:16:42,580] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:16:42,650] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:16:49,291] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:16:49,399] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/profile.webp | Status: 404 | Time: 0.00ms
+[2026-07-09 15:16:54,738] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:16:54,855] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/sai.png | Status: 404 | Time: 0.00ms
+[2026-07-09 15:17:00,513] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:17:00,586] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:17:00,704] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/profile_images/user_RqlGpYb.png | Status: 200 | Time: 0.00ms
+[2026-07-09 15:17:06,788] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:17:06,873] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:17:07,001] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/profile_images/user_RqlGpYb.png | Status: 304 | Time: 0.00ms
+[2026-07-09 15:17:10,307] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 15:17:21,541] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:17:21,601] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:17:23,140] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:17:24,594] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:19:13,879] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:19:24,499] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzMg/dbgfw1-4e40b22bf1d8806d164%3D | Status: 301 | Time: 0.00ms
+[2026-07-09 15:19:24,561] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzMg/dbgfw1-4e40b22bf1d8806d164%3D/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:19:28,507] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:19:37,247] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:19:42,435] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:19:42,499] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:19:57,967] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzMg/dbgfw1-4e40b22bf1d8806d164%3D9fd290e1f6345/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:24,521] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:25:27,156] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:27,162] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 400 | Time: 0.00ms
+[2026-07-09 15:25:27,191] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:28,637] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/forgot-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:29,340] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/reset-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:30,055] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:32,234] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-09 15:25:34,340] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:36,418] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:36,430] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /api/v1/auth/logout/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:36,434] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/refresh/ | Status: 401 | Time: 0.00ms
+[2026-07-09 15:25:38,520] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:38,525] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:40,662] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:25:40,668] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/reports/top-salaries/ | Status: 403 | Time: 0.00ms
+[2026-07-09 15:25:40,672] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/employees/ | Status: 403 | Time: 0.00ms
+[2026-07-09 15:25:42,843] IP: 127.0.0.1 | User: verify_test@company.local (EMPLOYEE) | Method: GET | URL: /accounts/verify-email/MTk/dbgg6u-af2015eca4eec85500d447478d48b62f/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:25:42,849] IP: 127.0.0.1 | User: verify_test@company.local (EMPLOYEE) | Method: GET | URL: /accounts/verify-email/MTk/dbgg6u-af2015eca4eec85500d447478d48b62f/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:26:34,886] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:26:37,360] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:37,366] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 400 | Time: 0.00ms
+[2026-07-09 15:26:37,398] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: PUT | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:38,935] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/forgot-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:39,851] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/reset-password/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:40,588] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:42,747] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-09 15:26:44,873] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:46,994] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:47,007] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: POST | URL: /api/v1/auth/logout/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:47,011] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/refresh/ | Status: 401 | Time: 0.00ms
+[2026-07-09 15:26:49,086] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:49,090] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:51,173] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:51,179] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/reports/top-salaries/ | Status: 403 | Time: 0.00ms
+[2026-07-09 15:26:51,183] IP: 127.0.0.1 | User: employee@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/employees/ | Status: 403 | Time: 0.00ms
+[2026-07-09 15:26:53,297] IP: 127.0.0.1 | User: verify_test@company.local (EMPLOYEE) | Method: GET | URL: /accounts/verify-email/MTk/dbgg8t-bc531a7aad135755b1183acddedd461e/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:26:53,302] IP: 127.0.0.1 | User: verify_test@company.local (EMPLOYEE) | Method: GET | URL: /accounts/verify-email/MTk/dbgg8t-bc531a7aad135755b1183acddedd461e/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:26:54,310] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?department_name=Engineering&min_salary=60000 | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:54,322] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/?exclude_department=Sales | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:55,859] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/dashboard-stats/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:56,621] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/departments/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:57,411] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 15:26:58,158] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v2/employees/increment-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:58,909] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/top-salaries/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:58,912] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/department-summary/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:26:58,916] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/reports/joined-this-month/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:27:00,422] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:27:00,435] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v2/employees/23/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:27:01,879] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/attendance-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-09 15:27:01,890] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/reports/department-summary/ | Status: 202 | Time: 0.00ms
+[2026-07-09 15:27:03,339] IP: 127.0.0.1 | User: emp@company.local (EMPLOYEE) | Method: GET | URL: /api/v1/audit-logs/ | Status: 403 | Time: 0.00ms
+[2026-07-09 15:27:03,345] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/audit-logs/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:27:06,392] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/import_bulk/ | Status: 202 | Time: 0.00ms
+[2026-07-09 15:27:07,815] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:27:09,352] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 400 | Time: 0.00ms
+[2026-07-09 15:27:12,892] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:27:14,317] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/v1/employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:27:15,793] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/payroll/ | Status: 201 | Time: 0.00ms
+[2026-07-09 15:27:20,185] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 15:27:20,204] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: DELETE | URL: /api/v1/employees/38/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:27:21,620] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: GET | URL: /api/tasks/dummy-task-id-123/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:27:23,122] IP: 127.0.0.1 | User: admin@company.local (ADMIN) | Method: POST | URL: /api/v1/employees/ | Status: 201 | Time: 0.00ms
+[2026-07-09 15:27:59,667] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:28:04,508] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:28:04,638] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:28:19,169] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:28:19,369] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/profile_images/user_RqPwUyO.png | Status: 200 | Time: 0.00ms
+[2026-07-09 15:28:26,280] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/delete/5156/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:28:27,600] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/delete/5156/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:28:27,702] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:28:34,564] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/update/5153/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:28:48,528] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 15:28:50,932] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:28:50,990] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:28:56,656] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:28:58,780] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:29:36,600] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:29:58,403] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:30:15,002] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzNQ/dbggdy-0c1be8c8dee96258515%3D0d32242a75dd9/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:30:19,027] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:30:25,290] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:30:25,354] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:34:57,755] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 15:35:14,076] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 15:35:17,040] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:35:24,018] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:35:37,404] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 15:35:39,757] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:35:59,226] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:36:10,335] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:36:10,519] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:36:25,712] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:36:28,951] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/delete/5157/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:36:31,108] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/delete/5157/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:36:31,233] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:36:38,907] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 15:36:41,902] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:36:41,963] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:36:46,117] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:38:31,407] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:38:59,833] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:39:32,925] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:39:38,383] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzNg/dbggtw-b42768589d7c7a45077%3D | Status: 301 | Time: 0.00ms
+[2026-07-09 15:39:38,465] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzNg/dbggtw-b42768589d7c7a45077%3D/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:39:40,782] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:39:43,198] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzNg/dbggtw-b42768589d7c7a45077%3D/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:39:45,161] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:40:05,270] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzNg/dbggtw-b42768589d7c7a45077%3D/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:40:07,699] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:40:09,153] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:40:20,821] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:40:32,341] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:40:32,490] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:40:34,318] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:40:38,070] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/update/5158/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:41:17,411] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:41:17,475] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:48:44,871] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-09 15:48:45,045] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:48:49,753] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:59:25,359] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 15:59:38,436] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 15:59:42,770] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 15:59:44,479] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:01:54,499] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:02:22,941] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:02:25,415] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:03:14,981] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:04:08,041] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:04:30,513] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:05:02,677] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzOA/dbghzi-7dc3fb856caa6c93d6e%3D | Status: 301 | Time: 0.00ms
+[2026-07-09 16:05:02,749] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTEzOA/dbghzi-7dc3fb856caa6c93d6e%3D/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:05:05,270] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:05:44,249] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 16:05:45,987] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:05:50,543] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:01,197] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:01,393] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /favicon.ico | Status: 404 | Time: 0.00ms
+[2026-07-09 16:06:03,507] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:07,483] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 16:06:07,704] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:09,820] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:20,846] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/delete/5160/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:22,233] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/delete/5160/ | Status: 302 | Time: 0.00ms
+[2026-07-09 16:06:22,392] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:24,120] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/delete/5159/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:25,209] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/delete/5159/ | Status: 302 | Time: 0.00ms
+[2026-07-09 16:06:25,351] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:26,733] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/delete/5158/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:27,756] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/delete/5158/ | Status: 302 | Time: 0.00ms
+[2026-07-09 16:06:27,902] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:31,185] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/delete/5153/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:32,099] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/delete/5153/ | Status: 302 | Time: 0.00ms
+[2026-07-09 16:06:32,249] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:42,747] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-09 16:06:42,811] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:50,617] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 16:06:50,703] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:53,297] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:06:54,305] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/create/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:08:55,950] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/create/ | Status: 302 | Time: 0.00ms
+[2026-07-09 16:08:56,071] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:08:56,207] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/employees/user.png | Status: 200 | Time: 0.00ms
+[2026-07-09 16:09:23,337] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/?search=&department=&status=&designation=Frontend+Developer | Status: 200 | Time: 0.00ms
+[2026-07-09 16:09:23,548] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/employees/user.png | Status: 304 | Time: 0.00ms
+[2026-07-09 16:09:42,292] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/?search=&department=&status=&designation=EMPLOYEE | Status: 200 | Time: 0.00ms
+[2026-07-09 16:09:42,403] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/employees/user.png | Status: 304 | Time: 0.00ms
+[2026-07-09 16:10:06,395] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/?search=EMP20027&department=&status=&designation= | Status: 200 | Time: 0.00ms
+[2026-07-09 16:10:06,515] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/employees/user.png | Status: 304 | Time: 0.00ms
+[2026-07-09 16:10:09,773] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:10:22,837] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/?search=&department=&status=active&designation= | Status: 200 | Time: 0.00ms
+[2026-07-09 16:10:22,949] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/employees/user.png | Status: 304 | Time: 0.00ms
+[2026-07-09 16:10:38,384] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/employees/user.png | Status: 304 | Time: 0.00ms
+[2026-07-09 16:10:42,017] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/update/5161/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:55:14,310] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /employees/update/5161/ | Status: 302 | Time: 0.00ms
+[2026-07-09 16:55:14,316] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /employees/?search=EMP20027&department=&status=&designation= | Status: 302 | Time: 0.00ms
+[2026-07-09 16:55:14,410] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/?next=/employees/%3Fsearch%3DEMP20027%26department%3D%26status%3D%26designation%3D | Status: 200 | Time: 0.00ms
+[2026-07-09 16:55:19,375] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:55:24,356] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:55:30,574] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 16:55:30,737] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:55:41,724] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-09 16:55:41,865] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-09 16:56:18,652] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /.well-known/appspecific/com.chrome.devtools.json | Status: 404 | Time: 0.00ms
+[2026-07-10 09:46:34,869] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-10 09:46:35,084] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /favicon.ico | Status: 404 | Time: 0.00ms
+[2026-07-10 09:46:36,906] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:46:43,687] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-10 09:46:55,751] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-10 09:46:55,944] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /favicon.ico | Status: 404 | Time: 0.00ms
+[2026-07-10 09:46:57,613] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:47:03,164] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:47:03,234] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:50:35,106] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:50:42,793] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:50:42,953] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:50:53,124] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /attendance/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:50:57,172] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:50:57,304] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /media/employees/user.png | Status: 200 | Time: 0.00ms
+[2026-07-10 09:50:59,387] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /departments/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:51:01,857] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:51:04,240] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:51:16,772] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:51:23,533] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/token_blacklist/blacklistedtoken/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:51:23,733] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/jsi18n/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:51:26,394] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:51:38,704] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/accounts/user/add/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:51:38,821] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/jsi18n/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:52:54,196] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: POST | URL: /admin/accounts/user/add/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:52:54,407] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/accounts/user/5139/change/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:52:54,548] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/jsi18n/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:53:49,959] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: POST | URL: /admin/accounts/user/5139/change/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:53:50,163] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/accounts/user/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:53:50,282] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/jsi18n/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:00,712] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:01,846] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/accounts/user/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:02,640] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/accounts/user/5139/change/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:02,880] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/accounts/user/add/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:03,433] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: /admin/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:10,098] IP: 127.0.0.1 | User: vamshik080@gmail.com (ADMIN) | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:12,388] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:54:12,551] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:14,800] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:28,834] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:54:28,922] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:39,433] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:45,861] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: POST | URL: /accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:54:45,934] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:54:50,205] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:55:05,161] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:55:05,224] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:55:07,036] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:55:13,323] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:55:13,429] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:55:18,608] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:55:18,731] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/employees/user.png | Status: 200 | Time: 0.00ms
+[2026-07-10 09:55:37,112] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/?search=allencarry2002%40abc.in&department=&status=&designation= | Status: 200 | Time: 0.00ms
+[2026-07-10 09:55:45,463] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:55:46,793] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:55:46,913] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/profile_images/user_RqlGpYb.png | Status: 200 | Time: 0.00ms
+[2026-07-10 09:55:57,324] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /attendance/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:56:08,332] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /admin/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:56:29,431] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:56:30,644] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:56:30,714] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:56:37,099] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:56:37,187] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:56:43,522] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:56:49,916] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:56:59,334] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:58:21,745] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:58:35,752] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-10 09:58:40,133] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-10 09:58:40,303] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 09:58:42,794] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:00:21,242] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:00:27,796] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:01:56,227] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:02:04,369] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTE0MA/dbhvv8-7688244ec3855df5453%3D | Status: 301 | Time: 0.00ms
+[2026-07-10 10:02:04,459] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTE0MA/dbhvv8-7688244ec3855df5453%3D/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:02:06,174] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/register/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:02:30,472] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/verify-email/NTE0MA/dbhvv8-7688244ec3855df5453%3D0916f915761ac/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:02:37,058] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:02:42,533] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 10:02:42,666] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:02:46,231] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:02:46,355] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/employees/user.png | Status: 200 | Time: 0.00ms
+[2026-07-10 10:02:49,764] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/update/5162/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:02:59,874] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /employees/update/5162/ | Status: 302 | Time: 0.00ms
+[2026-07-10 10:03:00,108] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:03:35,798] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-10 10:03:43,041] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-10 10:03:43,219] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:03:44,980] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:03:54,920] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 10:03:55,338] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 10:03:55,405] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:07:09,343] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 10:07:09,469] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:12:19,758] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 10:12:19,859] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:12:39,891] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-10 10:12:41,971] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-10 10:12:44,337] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-10 10:12:44,412] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:12:50,412] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 10:12:50,489] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:12:57,034] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 10:12:57,152] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:13:13,275] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:13:15,449] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:14:35,670] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:15:40,040] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-10 10:15:45,016] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:20:07,418] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /api/swagger/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:20:08,258] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /api/swagger/?format=openapi | Status: 200 | Time: 0.00ms
+[2026-07-10 10:21:17,054] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-10 10:21:17,118] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:22:15,698] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /api/swagger/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:22:16,193] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /api/swagger/?format=openapi | Status: 200 | Time: 0.00ms
+[2026-07-10 10:24:14,794] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /api/swagger/ | Status: 200 | Time: 0.00ms
+[2026-07-10 10:24:15,226] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /api/swagger/?format=openapi | Status: 200 | Time: 0.00ms
+[2026-07-10 10:43:53,820] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-10 10:44:19,700] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:03:36,768] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-10 11:03:36,863] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/?next=/accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:03:38,620] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:03:43,044] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 11:03:43,145] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:03:53,802] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:03:57,653] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:05:22,637] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 400 | Time: 0.00ms
+[2026-07-10 11:05:26,694] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 400 | Time: 0.00ms
+[2026-07-10 11:05:31,093] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 400 | Time: 0.00ms
+[2026-07-10 11:05:35,910] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 400 | Time: 0.00ms
+[2026-07-10 11:05:42,426] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 400 | Time: 0.00ms
+[2026-07-10 11:05:48,286] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 429 | Time: 0.00ms
+[2026-07-10 11:06:20,009] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 11:06:20,206] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:06:54,886] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:07:04,939] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 400 | Time: 0.00ms
+[2026-07-10 11:50:49,823] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-10 11:50:49,935] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/?next=/accounts/profile/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:51:48,996] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 403 | Time: 0.00ms
+[2026-07-10 11:52:06,321] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /accounts/login/?next=/accounts/profile/ | Status: 302 | Time: 0.00ms
+[2026-07-10 11:52:06,383] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:52:14,878] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 11:52:14,978] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:52:16,060] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/logout/ | Status: 302 | Time: 0.00ms
+[2026-07-10 11:52:16,130] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /accounts/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:52:36,944] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 11:59:39,482] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/reports/ | Status: 401 | Time: 0.00ms
+[2026-07-10 11:59:54,824] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/reports/ | Status: 401 | Time: 0.00ms
+[2026-07-10 12:01:09,190] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-10 12:01:21,392] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 12:03:54,616] IP: 127.0.0.1 | User: allencarry2002@abc.in (EMPLOYEE) | Method: POST | URL: /api/v1/reports/ | Status: 403 | Time: 0.00ms
+[2026-07-10 12:06:31,058] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /accounts/login/ | Status: 302 | Time: 0.00ms
+[2026-07-10 12:06:31,240] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /accounts/dashboard/ | Status: 200 | Time: 0.00ms
+[2026-07-10 12:12:47,182] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-10 12:13:32,310] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 401 | Time: 0.00ms
+[2026-07-10 12:15:21,406] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 12:16:41,003] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /api/v1/reports/ | Status: 201 | Time: 0.00ms
+[2026-07-10 12:18:17,893] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /api/v1/reports/1/download/%0A | Status: 404 | Time: 0.00ms
+[2026-07-10 12:18:43,925] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /api/v1/reports/1/download/%0A | Status: 404 | Time: 0.00ms
+[2026-07-10 12:20:09,797] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /media/reports/report_employee_20260710_121626_c0S2A1m.pdf | Status: 200 | Time: 0.00ms
+[2026-07-10 12:23:28,559] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /employees/ | Status: 200 | Time: 0.00ms
+[2026-07-10 12:23:28,684] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /media/employees/user.png | Status: 200 | Time: 0.00ms
+[2026-07-10 12:26:42,984] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /api/v1/reports/1/download/ | Status: 200 | Time: 0.00ms
+[2026-07-10 12:28:32,347] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /api/v1/reports/1/download/ | Status: 200 | Time: 0.00ms
+[2026-07-10 12:29:47,109] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /api/v1/employees/?search=Allen | Status: 200 | Time: 0.00ms
+[2026-07-10 12:30:45,421] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /api/v1/employees/165/profile-pdf/ | Status: 200 | Time: 0.00ms
+[2026-07-10 12:44:15,793] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/auth/login/ | Status: 200 | Time: 0.00ms
+[2026-07-10 12:47:13,814] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /api/v1/reports/ | Status: 201 | Time: 0.00ms
+[2026-07-10 12:47:52,087] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /api/v1/employees/?search=carry | Status: 400 | Time: 0.00ms
+[2026-07-10 12:48:10,841] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /api/v1/employees/?search=carry | Status: 400 | Time: 0.00ms
+[2026-07-10 12:48:28,778] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /api/v1/employees/?search=Allen | Status: 400 | Time: 0.00ms
+[2026-07-10 12:48:55,536] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /api/v1/employees/?search | Status: 400 | Time: 0.00ms
+[2026-07-10 12:49:25,974] IP: 127.0.0.1 | User: Anonymous | Method: POST | URL: /api/v1/employees/?search=carry | Status: 401 | Time: 0.00ms
+[2026-07-10 12:49:42,452] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /api/v1/employees/?search=carry | Status: 400 | Time: 0.00ms
+[2026-07-10 12:49:51,774] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /api/v1/employees/?search=carry | Status: 400 | Time: 0.00ms
+[2026-07-10 12:50:00,125] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: POST | URL: /api/v1/employees/?search=A | Status: 400 | Time: 0.00ms
+[2026-07-10 12:50:06,232] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /api/v1/employees/?search=Allen | Status: 200 | Time: 0.00ms
+[2026-07-10 12:50:14,972] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /api/v1/employees/?search=carry | Status: 200 | Time: 0.00ms
+[2026-07-10 12:51:32,009] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /api/v1/employees/5163/profile-pdf/ | Status: 401 | Time: 0.00ms
+[2026-07-10 12:52:30,297] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /api/v1/employees/5163/profile-pdf/ | Status: 401 | Time: 0.00ms
+[2026-07-10 12:52:44,712] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /api/v1/employees/5163/profile-pdf/ | Status: 200 | Time: 0.00ms
+[2026-07-10 12:53:56,219] IP: 127.0.0.1 | User: sarveshvara@blackroth.in (ADMIN) | Method: GET | URL: /api/v1/employees/5163/salary-slip-pdf/?month=June_2026 | Status: 200 | Time: 0.00ms
+[2026-07-13 12:41:30,370] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: / | Status: 200 | Time: 0.00ms
+[2026-07-13 12:41:30,824] IP: 127.0.0.1 | User: Anonymous | Method: GET | URL: /favicon.ico | Status: 404 | Time: 0.00ms
