@@ -1617,3 +1617,918 @@ INFO 2026-07-08 09:35:05,450 email_tasks 12620 16668 Starting welcome email task
 INFO 2026-07-08 09:35:05,453 email_tasks 12620 16668 Welcome email successfully sent to testwelcome@company.local
 INFO 2026-07-08 09:35:05,456 signals 12620 16668 Queued welcome email for employee: EMP888
 WARNING 2026-07-08 09:37:17,836 middleware 3420 17560 Slow Response: POST /accounts/login/ processed in 905.53ms (Threshold: 500ms)
+WARNING 2026-07-09 11:58:36,555 middleware 5064 3816 Slow Response: POST /api/v1/auth/login/ processed in 1213.54ms (Threshold: 500ms)
+WARNING 2026-07-09 11:58:40,075 middleware 5064 3816 Slow Response: POST /api/v1/auth/reset-password/ processed in 1064.92ms (Threshold: 500ms)
+WARNING 2026-07-09 11:58:40,964 middleware 5064 3816 Slow Response: POST /api/v1/auth/login/ processed in 887.26ms (Threshold: 500ms)
+WARNING 2026-07-09 11:58:43,822 middleware 5064 3816 Slow Response: POST /api/v1/auth/login/ processed in 868.77ms (Threshold: 500ms)
+WARNING 2026-07-09 11:58:46,603 middleware 5064 3816 Slow Response: POST /api/v1/auth/login/ processed in 827.13ms (Threshold: 500ms)
+WARNING 2026-07-09 11:58:49,402 middleware 5064 3816 Slow Response: POST /api/v1/auth/login/ processed in 875.12ms (Threshold: 500ms)
+WARNING 2026-07-09 11:58:52,602 middleware 5064 3816 Slow Response: POST /api/v1/auth/login/ processed in 938.23ms (Threshold: 500ms)
+WARNING 2026-07-09 11:58:55,270 middleware 5064 3816 Slow Response: POST /api/v1/auth/login/ processed in 916.42ms (Threshold: 500ms)
+ERROR 2026-07-09 11:58:56,356 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:58:56,372 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:58:56,387 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:58:57,674 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:58:57,686 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:58:57,698 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:58:58,886 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:58:58,898 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:58:58,910 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:58:59,872 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:58:59,890 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:58:59,905 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:01,046 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:01,060 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:01,075 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:01,099 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:02,107 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:02,120 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:02,133 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:03,276 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:03,296 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:03,315 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:05,236 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:07,083 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:08,966 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:10,907 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:12,834 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:14,642 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:16,313 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:18,021 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+WARNING 2026-07-09 11:59:18,902 middleware 5064 3816 Slow Response: POST /api/v1/auth/login/ processed in 879.72ms (Threshold: 500ms)
+ERROR 2026-07-09 11:59:20,675 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:22,462 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:24,252 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:25,962 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:27,883 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:27,901 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+INFO 2026-07-09 11:59:27,916 signals 5064 3816 Archived employee EMP102 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP102.json
+ERROR 2026-07-09 11:59:29,627 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:31,419 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+ERROR 2026-07-09 11:59:31,438 signals 5064 3816 Failed to queue welcome email: 'NoneType' object has no attribute 'Redis'
+WARNING 2026-07-09 12:04:04,971 middleware 8188 3284 Slow Response: POST /api/v1/auth/login/ processed in 1072.69ms (Threshold: 500ms)
+WARNING 2026-07-09 12:04:12,570 middleware 8188 3284 Slow Response: POST /api/v1/auth/reset-password/ processed in 1405.14ms (Threshold: 500ms)
+WARNING 2026-07-09 12:04:13,481 middleware 8188 3284 Slow Response: POST /api/v1/auth/login/ processed in 909.24ms (Threshold: 500ms)
+WARNING 2026-07-09 12:04:16,200 middleware 8188 3284 Slow Response: POST /api/v1/auth/login/ processed in 882.43ms (Threshold: 500ms)
+WARNING 2026-07-09 12:04:18,641 middleware 8188 3284 Slow Response: POST /api/v1/auth/login/ processed in 785.96ms (Threshold: 500ms)
+WARNING 2026-07-09 12:04:21,118 middleware 8188 3284 Slow Response: POST /api/v1/auth/login/ processed in 876.34ms (Threshold: 500ms)
+WARNING 2026-07-09 12:04:23,765 middleware 8188 3284 Slow Response: POST /api/v1/auth/login/ processed in 893.11ms (Threshold: 500ms)
+WARNING 2026-07-09 12:04:27,183 middleware 8188 3284 Slow Response: POST /api/v1/auth/login/ processed in 855.49ms (Threshold: 500ms)
+INFO 2026-07-09 12:04:28,393 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:28,397 email_tasks 8188 3284 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 12:04:28,430 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:28,442 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 12:04:28,447 email_tasks 8188 3284 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 12:04:28,451 signals 8188 3284 Queued welcome email for employee: EMP002
+INFO 2026-07-09 12:04:28,460 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 12:04:28,463 email_tasks 8188 3284 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 12:04:28,466 signals 8188 3284 Queued welcome email for employee: EMP003
+INFO 2026-07-09 12:04:29,889 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:29,892 email_tasks 8188 3284 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 12:04:29,899 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:29,909 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 12:04:29,912 email_tasks 8188 3284 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 12:04:29,915 signals 8188 3284 Queued welcome email for employee: EMP002
+INFO 2026-07-09 12:04:29,926 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 12:04:29,930 email_tasks 8188 3284 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 12:04:29,941 signals 8188 3284 Queued welcome email for employee: EMP003
+INFO 2026-07-09 12:04:31,083 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:31,086 email_tasks 8188 3284 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 12:04:31,089 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:31,107 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 12:04:31,109 email_tasks 8188 3284 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 12:04:31,113 signals 8188 3284 Queued welcome email for employee: EMP002
+INFO 2026-07-09 12:04:31,126 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 12:04:31,131 email_tasks 8188 3284 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 12:04:31,145 signals 8188 3284 Queued welcome email for employee: EMP003
+INFO 2026-07-09 12:04:32,070 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:32,073 email_tasks 8188 3284 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 12:04:32,077 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:32,088 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 12:04:32,096 email_tasks 8188 3284 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 12:04:32,101 signals 8188 3284 Queued welcome email for employee: EMP002
+INFO 2026-07-09 12:04:32,116 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 12:04:32,119 email_tasks 8188 3284 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 12:04:32,123 signals 8188 3284 Queued welcome email for employee: EMP003
+INFO 2026-07-09 12:04:33,056 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:33,058 email_tasks 8188 3284 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 12:04:33,061 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:33,069 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 12:04:33,072 email_tasks 8188 3284 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 12:04:33,075 signals 8188 3284 Queued welcome email for employee: EMP002
+INFO 2026-07-09 12:04:33,084 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 12:04:33,087 email_tasks 8188 3284 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 12:04:33,089 signals 8188 3284 Queued welcome email for employee: EMP003
+INFO 2026-07-09 12:04:33,111 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP010
+INFO 2026-07-09 12:04:33,116 email_tasks 8188 3284 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 12:04:33,118 signals 8188 3284 Queued welcome email for employee: EMP010
+INFO 2026-07-09 12:04:34,291 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:34,299 email_tasks 8188 3284 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 12:04:34,302 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:34,311 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 12:04:34,316 email_tasks 8188 3284 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 12:04:34,319 signals 8188 3284 Queued welcome email for employee: EMP002
+INFO 2026-07-09 12:04:34,332 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 12:04:34,335 email_tasks 8188 3284 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 12:04:34,339 signals 8188 3284 Queued welcome email for employee: EMP003
+INFO 2026-07-09 12:04:35,287 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:35,293 email_tasks 8188 3284 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 12:04:35,297 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:35,307 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 12:04:35,312 email_tasks 8188 3284 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 12:04:35,315 signals 8188 3284 Queued welcome email for employee: EMP002
+INFO 2026-07-09 12:04:35,326 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 12:04:35,332 email_tasks 8188 3284 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 12:04:35,335 signals 8188 3284 Queued welcome email for employee: EMP003
+INFO 2026-07-09 12:04:37,226 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:37,228 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:04:37,237 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:39,075 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:39,078 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:04:39,081 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:39,086 report_tasks 8188 3284 Generating attendance report for month 2026-06
+INFO 2026-07-09 12:04:39,104 report_tasks 8188 3284 Attendance report PDF generated successfully: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\attendance_report_2026-06_31f49c4f-f90f-46b5-afa7-1eac6b97c179.pdf
+INFO 2026-07-09 12:04:39,111 report_tasks 8188 3284 Generating department summary report
+INFO 2026-07-09 12:04:39,119 report_tasks 8188 3284 Department report PDF generated successfully: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\department_report_4be74200-375c-4850-a7c2-ade3826769ee.pdf
+INFO 2026-07-09 12:04:41,088 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:41,091 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:04:41,097 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:42,952 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:42,955 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:04:42,958 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:42,963 payroll_tasks 8188 3284 Starting bulk employee import task for file: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\temp\import_employees.csv
+INFO 2026-07-09 12:04:42,983 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-09 12:04:42,985 email_tasks 8188 3284 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 12:04:42,987 signals 8188 3284 Queued welcome email for employee: EMP501
+INFO 2026-07-09 12:04:43,905 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-09 12:04:43,907 email_tasks 8188 3284 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 12:04:43,926 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-09 12:04:43,932 email_tasks 8188 3284 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 12:04:43,936 signals 8188 3284 Queued welcome email for employee: EMP502
+INFO 2026-07-09 12:04:44,875 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-09 12:04:44,879 email_tasks 8188 3284 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 12:04:44,884 payroll_tasks 8188 3284 Bulk employee import finished. Report saved at C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\import_report_b36f6474-c727-4578-81ad-e9842229f60f.txt
+INFO 2026-07-09 12:04:44,884 notification_tasks 8188 3284 HR Notification triggered: BULK_IMPORT - Bulk employee import completed. Total: 2, Success: 2, Failed: 0. Report: import_report_b36f6474-c727-4578-81ad-e9842229f60f.txt
+INFO 2026-07-09 12:04:44,886 notification_tasks 8188 3284 HR Notification successfully sent to hr@company.local
+WARNING 2026-07-09 12:04:44,898 middleware 8188 3284 Slow Response: POST /api/v1/employees/import_bulk/ processed in 1937.61ms (Threshold: 500ms)
+INFO 2026-07-09 12:04:46,894 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:46,897 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:04:46,901 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:48,792 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:48,796 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:04:48,799 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:50,689 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:50,692 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:04:50,700 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:52,790 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:52,793 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:04:52,798 signals 8188 3284 Queued welcome email for employee: EMP001
+WARNING 2026-07-09 12:04:53,747 middleware 8188 3284 Slow Response: POST /api/v1/auth/login/ processed in 946.43ms (Threshold: 500ms)
+INFO 2026-07-09 12:04:55,562 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:55,565 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:04:55,574 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:57,457 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:57,460 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:04:57,467 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:04:57,478 payroll_tasks 8188 3284 Generating salary slip PDF for payroll ID: 1
+INFO 2026-07-09 12:04:57,492 payroll_tasks 8188 3284 Salary slip PDF generated successfully at C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-09 12:04:57,495 email_tasks 8188 3284 Sending salary email for employee ID: EMP001, payroll ID: 1
+INFO 2026-07-09 12:04:57,514 email_tasks 8188 3284 Attached generated PDF from C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-09 12:04:57,516 email_tasks 8188 3284 Salary email sent to emp@company.local for month 2026-07
+INFO 2026-07-09 12:04:59,871 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:04:59,874 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:04:59,878 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:05:02,176 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:05:02,179 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:05:02,183 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:05:04,056 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:05:04,059 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:05:04,062 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:05:04,077 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP102
+INFO 2026-07-09 12:05:04,080 email_tasks 8188 3284 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 12:05:04,083 signals 8188 3284 Queued welcome email for employee: EMP102
+INFO 2026-07-09 12:05:04,114 signals 8188 3284 Archived employee EMP102 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP102.json
+INFO 2026-07-09 12:05:06,116 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:05:06,119 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:05:06,122 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:05:08,003 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 12:05:08,009 email_tasks 8188 3284 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 12:05:08,016 signals 8188 3284 Queued welcome email for employee: EMP001
+INFO 2026-07-09 12:05:08,031 email_tasks 8188 3284 Starting welcome email task for employee ID: EMP888
+INFO 2026-07-09 12:05:08,034 email_tasks 8188 3284 Welcome email successfully sent to testwelcome@company.local
+INFO 2026-07-09 12:05:08,038 signals 8188 3284 Queued welcome email for employee: EMP888
+WARNING 2026-07-09 12:29:37,247 middleware 11304 18872 Slow Response: POST /accounts/login/ processed in 1282.75ms (Threshold: 500ms)
+WARNING 2026-07-09 13:09:05,589 middleware 11304 11924 Slow Response: POST /accounts/login/?next=/attendance/ processed in 883.50ms (Threshold: 500ms)
+WARNING 2026-07-09 13:55:07,098 middleware 2664 12848 Slow Response: POST /api/v1/auth/login/ processed in 810.47ms (Threshold: 500ms)
+WARNING 2026-07-09 13:55:09,558 middleware 2664 12848 Slow Response: POST /api/v1/auth/reset-password/ processed in 748.92ms (Threshold: 500ms)
+WARNING 2026-07-09 13:55:10,292 middleware 2664 12848 Slow Response: POST /api/v1/auth/login/ processed in 732.38ms (Threshold: 500ms)
+WARNING 2026-07-09 13:55:12,840 middleware 2664 12848 Slow Response: POST /api/v1/auth/login/ processed in 1079.56ms (Threshold: 500ms)
+WARNING 2026-07-09 13:55:15,120 middleware 2664 12848 Slow Response: POST /api/v1/auth/login/ processed in 750.61ms (Threshold: 500ms)
+WARNING 2026-07-09 13:55:17,476 middleware 2664 12848 Slow Response: POST /api/v1/auth/login/ processed in 726.28ms (Threshold: 500ms)
+WARNING 2026-07-09 13:55:19,605 middleware 2664 12848 Slow Response: POST /api/v1/auth/login/ processed in 705.80ms (Threshold: 500ms)
+WARNING 2026-07-09 13:55:21,955 middleware 2664 12848 Slow Response: POST /api/v1/auth/login/ processed in 818.65ms (Threshold: 500ms)
+INFO 2026-07-09 13:55:22,955 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:22,958 email_tasks 2664 12848 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 13:55:22,981 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:22,990 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 13:55:22,992 email_tasks 2664 12848 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 13:55:22,995 signals 2664 12848 Queued welcome email for employee: EMP002
+INFO 2026-07-09 13:55:23,003 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 13:55:23,006 email_tasks 2664 12848 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 13:55:23,009 signals 2664 12848 Queued welcome email for employee: EMP003
+INFO 2026-07-09 13:55:23,764 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:23,767 email_tasks 2664 12848 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 13:55:23,769 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:23,777 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 13:55:23,780 email_tasks 2664 12848 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 13:55:23,783 signals 2664 12848 Queued welcome email for employee: EMP002
+INFO 2026-07-09 13:55:23,790 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 13:55:23,793 email_tasks 2664 12848 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 13:55:23,796 signals 2664 12848 Queued welcome email for employee: EMP003
+INFO 2026-07-09 13:55:24,518 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:24,521 email_tasks 2664 12848 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 13:55:24,524 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:24,532 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 13:55:24,534 email_tasks 2664 12848 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 13:55:24,537 signals 2664 12848 Queued welcome email for employee: EMP002
+INFO 2026-07-09 13:55:24,545 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 13:55:24,548 email_tasks 2664 12848 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 13:55:24,551 signals 2664 12848 Queued welcome email for employee: EMP003
+INFO 2026-07-09 13:55:25,268 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:25,270 email_tasks 2664 12848 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 13:55:25,273 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:25,281 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 13:55:25,284 email_tasks 2664 12848 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 13:55:25,286 signals 2664 12848 Queued welcome email for employee: EMP002
+INFO 2026-07-09 13:55:25,294 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 13:55:25,297 email_tasks 2664 12848 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 13:55:25,299 signals 2664 12848 Queued welcome email for employee: EMP003
+INFO 2026-07-09 13:55:26,016 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:26,018 email_tasks 2664 12848 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 13:55:26,021 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:26,029 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 13:55:26,032 email_tasks 2664 12848 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 13:55:26,035 signals 2664 12848 Queued welcome email for employee: EMP002
+INFO 2026-07-09 13:55:26,043 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 13:55:26,045 email_tasks 2664 12848 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 13:55:26,048 signals 2664 12848 Queued welcome email for employee: EMP003
+INFO 2026-07-09 13:55:26,068 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP010
+INFO 2026-07-09 13:55:26,070 email_tasks 2664 12848 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 13:55:26,072 signals 2664 12848 Queued welcome email for employee: EMP010
+INFO 2026-07-09 13:55:26,811 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:26,813 email_tasks 2664 12848 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 13:55:26,816 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:26,825 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 13:55:26,827 email_tasks 2664 12848 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 13:55:26,830 signals 2664 12848 Queued welcome email for employee: EMP002
+INFO 2026-07-09 13:55:26,838 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 13:55:26,840 email_tasks 2664 12848 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 13:55:26,842 signals 2664 12848 Queued welcome email for employee: EMP003
+INFO 2026-07-09 13:55:27,551 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:27,554 email_tasks 2664 12848 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 13:55:27,556 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:27,564 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 13:55:27,567 email_tasks 2664 12848 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 13:55:27,570 signals 2664 12848 Queued welcome email for employee: EMP002
+INFO 2026-07-09 13:55:27,578 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 13:55:27,580 email_tasks 2664 12848 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 13:55:27,583 signals 2664 12848 Queued welcome email for employee: EMP003
+INFO 2026-07-09 13:55:29,138 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:29,141 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:29,148 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:30,576 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:30,578 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:30,580 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:30,585 report_tasks 2664 12848 Generating attendance report for month 2026-06
+INFO 2026-07-09 13:55:30,595 report_tasks 2664 12848 Attendance report PDF generated successfully: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\attendance_report_2026-06_66bdbd4a-ba78-4ba2-882b-8d3c66fe73c5.pdf
+INFO 2026-07-09 13:55:30,600 report_tasks 2664 12848 Generating department summary report
+INFO 2026-07-09 13:55:30,605 report_tasks 2664 12848 Department report PDF generated successfully: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\department_report_20bcb2e7-68cc-4797-b95c-84da25e48482.pdf
+INFO 2026-07-09 13:55:32,065 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:32,067 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:32,070 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:33,478 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:33,481 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:33,484 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:33,488 payroll_tasks 2664 12848 Starting bulk employee import task for file: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\temp\import_employees.csv
+INFO 2026-07-09 13:55:33,509 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-09 13:55:33,511 email_tasks 2664 12848 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 13:55:33,514 signals 2664 12848 Queued welcome email for employee: EMP501
+INFO 2026-07-09 13:55:34,217 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-09 13:55:34,220 email_tasks 2664 12848 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 13:55:34,234 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-09 13:55:34,237 email_tasks 2664 12848 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 13:55:34,239 signals 2664 12848 Queued welcome email for employee: EMP502
+INFO 2026-07-09 13:55:34,927 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-09 13:55:34,929 email_tasks 2664 12848 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 13:55:34,932 payroll_tasks 2664 12848 Bulk employee import finished. Report saved at C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\import_report_5ec7bed6-ac8a-4e1e-969f-76ddf57331a3.txt
+INFO 2026-07-09 13:55:34,933 notification_tasks 2664 12848 HR Notification triggered: BULK_IMPORT - Bulk employee import completed. Total: 2, Success: 2, Failed: 0. Report: import_report_5ec7bed6-ac8a-4e1e-969f-76ddf57331a3.txt
+INFO 2026-07-09 13:55:34,934 notification_tasks 2664 12848 HR Notification successfully sent to hr@company.local
+WARNING 2026-07-09 13:55:34,939 middleware 2664 12848 Slow Response: POST /api/v1/employees/import_bulk/ processed in 1453.21ms (Threshold: 500ms)
+INFO 2026-07-09 13:55:36,374 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:36,377 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:36,380 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:37,948 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:37,951 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:37,953 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:39,499 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:39,502 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:39,504 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:41,005 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:41,008 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:41,011 signals 2664 12848 Queued welcome email for employee: EMP001
+WARNING 2026-07-09 13:55:41,754 middleware 2664 12848 Slow Response: POST /api/v1/auth/login/ processed in 741.23ms (Threshold: 500ms)
+INFO 2026-07-09 13:55:43,386 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:43,388 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:43,391 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:44,927 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:44,930 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:44,935 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:44,944 payroll_tasks 2664 12848 Generating salary slip PDF for payroll ID: 1
+INFO 2026-07-09 13:55:44,953 payroll_tasks 2664 12848 Salary slip PDF generated successfully at C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-09 13:55:44,955 email_tasks 2664 12848 Sending salary email for employee ID: EMP001, payroll ID: 1
+INFO 2026-07-09 13:55:44,969 email_tasks 2664 12848 Attached generated PDF from C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-09 13:55:44,972 email_tasks 2664 12848 Salary email sent to emp@company.local for month 2026-07
+INFO 2026-07-09 13:55:46,524 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:46,526 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:46,528 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:48,051 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:48,053 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:48,055 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:49,768 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:49,772 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:49,774 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:49,790 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP102
+INFO 2026-07-09 13:55:49,792 email_tasks 2664 12848 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 13:55:49,795 signals 2664 12848 Queued welcome email for employee: EMP102
+INFO 2026-07-09 13:55:49,809 signals 2664 12848 Archived employee EMP102 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP102.json
+INFO 2026-07-09 13:55:51,367 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:51,370 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:51,372 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:53,012 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 13:55:53,016 email_tasks 2664 12848 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 13:55:53,019 signals 2664 12848 Queued welcome email for employee: EMP001
+INFO 2026-07-09 13:55:53,033 email_tasks 2664 12848 Starting welcome email task for employee ID: EMP888
+INFO 2026-07-09 13:55:53,036 email_tasks 2664 12848 Welcome email successfully sent to testwelcome@company.local
+INFO 2026-07-09 13:55:53,039 signals 2664 12848 Queued welcome email for employee: EMP888
+WARNING 2026-07-09 14:16:09,668 middleware 15256 17872 Slow Response: POST /api/v1/auth/login/ processed in 1540.61ms (Threshold: 500ms)
+WARNING 2026-07-09 14:16:13,048 middleware 15256 17872 Slow Response: POST /api/v1/auth/reset-password/ processed in 793.75ms (Threshold: 500ms)
+WARNING 2026-07-09 14:16:13,859 middleware 15256 17872 Slow Response: POST /api/v1/auth/login/ processed in 810.00ms (Threshold: 500ms)
+WARNING 2026-07-09 14:16:16,286 middleware 15256 17872 Slow Response: POST /api/v1/auth/login/ processed in 799.08ms (Threshold: 500ms)
+WARNING 2026-07-09 14:16:18,663 middleware 15256 17872 Slow Response: POST /api/v1/auth/login/ processed in 794.16ms (Threshold: 500ms)
+WARNING 2026-07-09 14:16:20,991 middleware 15256 17872 Slow Response: POST /api/v1/auth/login/ processed in 750.20ms (Threshold: 500ms)
+WARNING 2026-07-09 14:16:23,390 middleware 15256 17872 Slow Response: POST /api/v1/auth/login/ processed in 733.14ms (Threshold: 500ms)
+WARNING 2026-07-09 14:16:25,589 middleware 15256 17872 Slow Response: POST /api/v1/auth/login/ processed in 736.50ms (Threshold: 500ms)
+INFO 2026-07-09 14:16:26,554 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:26,556 email_tasks 15256 17872 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:16:26,582 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:26,591 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:16:26,593 email_tasks 15256 17872 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:16:26,596 signals 15256 17872 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:16:26,604 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:16:26,607 email_tasks 15256 17872 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:16:26,610 signals 15256 17872 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:16:27,379 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:27,381 email_tasks 15256 17872 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:16:27,384 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:27,391 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:16:27,394 email_tasks 15256 17872 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:16:27,396 signals 15256 17872 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:16:27,403 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:16:27,407 email_tasks 15256 17872 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:16:27,410 signals 15256 17872 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:16:28,150 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:28,152 email_tasks 15256 17872 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:16:28,155 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:28,163 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:16:28,165 email_tasks 15256 17872 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:16:28,168 signals 15256 17872 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:16:28,177 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:16:28,179 email_tasks 15256 17872 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:16:28,182 signals 15256 17872 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:16:28,928 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:28,931 email_tasks 15256 17872 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:16:28,933 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:28,942 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:16:28,945 email_tasks 15256 17872 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:16:28,947 signals 15256 17872 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:16:28,957 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:16:28,959 email_tasks 15256 17872 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:16:28,962 signals 15256 17872 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:16:29,717 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:29,719 email_tasks 15256 17872 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:16:29,722 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:29,729 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:16:29,732 email_tasks 15256 17872 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:16:29,734 signals 15256 17872 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:16:29,742 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:16:29,744 email_tasks 15256 17872 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:16:29,746 signals 15256 17872 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:16:29,765 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP010
+INFO 2026-07-09 14:16:29,768 email_tasks 15256 17872 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 14:16:29,770 signals 15256 17872 Queued welcome email for employee: EMP010
+INFO 2026-07-09 14:16:30,575 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:30,578 email_tasks 15256 17872 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:16:30,581 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:30,589 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:16:30,591 email_tasks 15256 17872 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:16:30,594 signals 15256 17872 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:16:30,602 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:16:30,605 email_tasks 15256 17872 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:16:30,608 signals 15256 17872 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:16:31,363 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:31,365 email_tasks 15256 17872 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:16:31,368 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:31,376 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:16:31,379 email_tasks 15256 17872 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:16:31,381 signals 15256 17872 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:16:31,389 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:16:31,391 email_tasks 15256 17872 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:16:31,394 signals 15256 17872 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:16:32,953 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:32,956 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:32,964 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:34,449 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:34,452 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:34,455 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:34,460 report_tasks 15256 17872 Generating attendance report for month 2026-06
+INFO 2026-07-09 14:16:34,471 report_tasks 15256 17872 Attendance report PDF generated successfully: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\attendance_report_2026-06_fdcfacf3-375c-4522-aac4-b3338288515d.pdf
+INFO 2026-07-09 14:16:34,476 report_tasks 15256 17872 Generating department summary report
+INFO 2026-07-09 14:16:34,482 report_tasks 15256 17872 Department report PDF generated successfully: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\department_report_7883cb6d-671e-4574-a144-f1fc7cebb324.pdf
+INFO 2026-07-09 14:16:36,003 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:36,006 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:36,008 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:37,468 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:37,470 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:37,473 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:37,477 payroll_tasks 15256 17872 Starting bulk employee import task for file: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\temp\import_employees.csv
+INFO 2026-07-09 14:16:37,490 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-09 14:16:37,492 email_tasks 15256 17872 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 14:16:37,495 signals 15256 17872 Queued welcome email for employee: EMP501
+INFO 2026-07-09 14:16:38,234 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-09 14:16:38,237 email_tasks 15256 17872 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 14:16:38,250 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-09 14:16:38,253 email_tasks 15256 17872 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:16:38,256 signals 15256 17872 Queued welcome email for employee: EMP502
+INFO 2026-07-09 14:16:39,000 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-09 14:16:39,003 email_tasks 15256 17872 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:16:39,007 payroll_tasks 15256 17872 Bulk employee import finished. Report saved at C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\import_report_eb13b202-93c1-4b75-a968-75c5b3265c5d.txt
+INFO 2026-07-09 14:16:39,007 notification_tasks 15256 17872 HR Notification triggered: BULK_IMPORT - Bulk employee import completed. Total: 2, Success: 2, Failed: 0. Report: import_report_eb13b202-93c1-4b75-a968-75c5b3265c5d.txt
+INFO 2026-07-09 14:16:39,009 notification_tasks 15256 17872 HR Notification successfully sent to hr@company.local
+WARNING 2026-07-09 14:16:39,014 middleware 15256 17872 Slow Response: POST /api/v1/employees/import_bulk/ processed in 1539.46ms (Threshold: 500ms)
+INFO 2026-07-09 14:16:40,476 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:40,479 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:40,482 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:42,148 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:42,151 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:42,153 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:43,600 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:43,603 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:43,606 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:45,298 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:45,300 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:45,302 signals 15256 17872 Queued welcome email for employee: EMP001
+WARNING 2026-07-09 14:16:46,082 middleware 15256 17872 Slow Response: POST /api/v1/auth/login/ processed in 778.84ms (Threshold: 500ms)
+INFO 2026-07-09 14:16:47,541 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:47,543 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:47,546 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:49,013 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:49,015 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:49,019 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:49,028 payroll_tasks 15256 17872 Generating salary slip PDF for payroll ID: 1
+INFO 2026-07-09 14:16:49,038 payroll_tasks 15256 17872 Salary slip PDF generated successfully at C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-09 14:16:49,039 email_tasks 15256 17872 Sending salary email for employee ID: EMP001, payroll ID: 1
+INFO 2026-07-09 14:16:49,053 email_tasks 15256 17872 Attached generated PDF from C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-09 14:16:49,055 email_tasks 15256 17872 Salary email sent to emp@company.local for month 2026-07
+INFO 2026-07-09 14:16:50,584 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:50,587 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:50,589 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:52,038 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:52,040 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:52,043 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:53,515 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:53,518 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:53,521 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:53,535 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP102
+INFO 2026-07-09 14:16:53,538 email_tasks 15256 17872 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:16:53,540 signals 15256 17872 Queued welcome email for employee: EMP102
+INFO 2026-07-09 14:16:53,553 signals 15256 17872 Archived employee EMP102 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP102.json
+INFO 2026-07-09 14:16:55,017 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:55,020 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:55,022 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:56,551 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:16:56,554 email_tasks 15256 17872 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:16:56,557 signals 15256 17872 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:16:56,571 email_tasks 15256 17872 Starting welcome email task for employee ID: EMP888
+INFO 2026-07-09 14:16:56,574 email_tasks 15256 17872 Welcome email successfully sent to testwelcome@company.local
+INFO 2026-07-09 14:16:56,576 signals 15256 17872 Queued welcome email for employee: EMP888
+WARNING 2026-07-09 14:51:56,300 middleware 18640 6720 Slow Response: POST /api/v1/auth/login/ processed in 792.56ms (Threshold: 500ms)
+WARNING 2026-07-09 14:51:58,800 middleware 18640 6720 Slow Response: POST /api/v1/auth/reset-password/ processed in 734.85ms (Threshold: 500ms)
+WARNING 2026-07-09 14:51:59,614 middleware 18640 6720 Slow Response: POST /api/v1/auth/login/ processed in 810.89ms (Threshold: 500ms)
+WARNING 2026-07-09 14:52:01,840 middleware 18640 6720 Slow Response: POST /api/v1/auth/login/ processed in 696.09ms (Threshold: 500ms)
+WARNING 2026-07-09 14:52:03,986 middleware 18640 6720 Slow Response: POST /api/v1/auth/login/ processed in 718.78ms (Threshold: 500ms)
+WARNING 2026-07-09 14:52:06,104 middleware 18640 6720 Slow Response: POST /api/v1/auth/login/ processed in 688.92ms (Threshold: 500ms)
+WARNING 2026-07-09 14:52:08,243 middleware 18640 6720 Slow Response: POST /api/v1/auth/login/ processed in 711.62ms (Threshold: 500ms)
+WARNING 2026-07-09 14:52:10,378 middleware 18640 6720 Slow Response: POST /api/v1/auth/login/ processed in 712.56ms (Threshold: 500ms)
+WARNING 2026-07-09 14:53:37,596 middleware 3112 13148 Slow Response: POST /api/v1/auth/login/ processed in 981.75ms (Threshold: 500ms)
+WARNING 2026-07-09 14:53:40,196 middleware 3112 13148 Slow Response: POST /api/v1/auth/reset-password/ processed in 740.97ms (Threshold: 500ms)
+WARNING 2026-07-09 14:53:40,936 middleware 3112 13148 Slow Response: POST /api/v1/auth/login/ processed in 738.13ms (Threshold: 500ms)
+WARNING 2026-07-09 14:53:43,143 middleware 3112 13148 Slow Response: POST /api/v1/auth/login/ processed in 724.72ms (Threshold: 500ms)
+WARNING 2026-07-09 14:53:45,377 middleware 3112 13148 Slow Response: POST /api/v1/auth/login/ processed in 737.23ms (Threshold: 500ms)
+WARNING 2026-07-09 14:53:47,588 middleware 3112 13148 Slow Response: POST /api/v1/auth/login/ processed in 741.38ms (Threshold: 500ms)
+WARNING 2026-07-09 14:53:49,817 middleware 3112 13148 Slow Response: POST /api/v1/auth/login/ processed in 737.52ms (Threshold: 500ms)
+WARNING 2026-07-09 14:53:52,025 middleware 3112 13148 Slow Response: POST /api/v1/auth/login/ processed in 734.88ms (Threshold: 500ms)
+WARNING 2026-07-09 14:57:30,147 middleware 17488 18172 Slow Response: POST /api/v1/auth/login/ processed in 766.88ms (Threshold: 500ms)
+WARNING 2026-07-09 14:57:32,493 middleware 17488 18172 Slow Response: POST /api/v1/auth/reset-password/ processed in 710.46ms (Threshold: 500ms)
+WARNING 2026-07-09 14:57:33,214 middleware 17488 18172 Slow Response: POST /api/v1/auth/login/ processed in 719.55ms (Threshold: 500ms)
+WARNING 2026-07-09 14:57:35,433 middleware 17488 18172 Slow Response: POST /api/v1/auth/login/ processed in 693.62ms (Threshold: 500ms)
+WARNING 2026-07-09 14:57:37,560 middleware 17488 18172 Slow Response: POST /api/v1/auth/login/ processed in 699.89ms (Threshold: 500ms)
+WARNING 2026-07-09 14:57:39,698 middleware 17488 18172 Slow Response: POST /api/v1/auth/login/ processed in 706.51ms (Threshold: 500ms)
+WARNING 2026-07-09 14:57:41,850 middleware 17488 18172 Slow Response: POST /api/v1/auth/login/ processed in 716.78ms (Threshold: 500ms)
+WARNING 2026-07-09 14:57:43,979 middleware 17488 18172 Slow Response: POST /api/v1/auth/login/ processed in 709.79ms (Threshold: 500ms)
+WARNING 2026-07-09 14:58:11,362 middleware 13148 10944 Slow Response: POST /api/v1/auth/login/ processed in 837.50ms (Threshold: 500ms)
+WARNING 2026-07-09 14:58:14,050 middleware 13148 10944 Slow Response: POST /api/v1/auth/reset-password/ processed in 886.89ms (Threshold: 500ms)
+WARNING 2026-07-09 14:58:14,777 middleware 13148 10944 Slow Response: POST /api/v1/auth/login/ processed in 725.25ms (Threshold: 500ms)
+WARNING 2026-07-09 14:58:16,939 middleware 13148 10944 Slow Response: POST /api/v1/auth/login/ processed in 690.27ms (Threshold: 500ms)
+WARNING 2026-07-09 14:58:19,058 middleware 13148 10944 Slow Response: POST /api/v1/auth/login/ processed in 703.11ms (Threshold: 500ms)
+WARNING 2026-07-09 14:58:21,153 middleware 13148 10944 Slow Response: POST /api/v1/auth/login/ processed in 692.73ms (Threshold: 500ms)
+WARNING 2026-07-09 14:58:23,261 middleware 13148 10944 Slow Response: POST /api/v1/auth/login/ processed in 700.96ms (Threshold: 500ms)
+WARNING 2026-07-09 14:58:25,384 middleware 13148 10944 Slow Response: POST /api/v1/auth/login/ processed in 697.69ms (Threshold: 500ms)
+INFO 2026-07-09 14:58:26,327 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:26,330 email_tasks 13148 10944 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:58:26,350 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:26,358 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:58:26,361 email_tasks 13148 10944 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:58:26,363 signals 13148 10944 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:58:26,372 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:58:26,374 email_tasks 13148 10944 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:58:26,376 signals 13148 10944 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:58:27,135 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:27,137 email_tasks 13148 10944 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:58:27,140 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:27,147 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:58:27,149 email_tasks 13148 10944 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:58:27,152 signals 13148 10944 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:58:27,160 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:58:27,163 email_tasks 13148 10944 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:58:27,165 signals 13148 10944 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:58:27,884 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:27,886 email_tasks 13148 10944 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:58:27,889 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:27,896 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:58:27,899 email_tasks 13148 10944 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:58:27,901 signals 13148 10944 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:58:27,909 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:58:27,912 email_tasks 13148 10944 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:58:27,914 signals 13148 10944 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:58:28,638 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:28,641 email_tasks 13148 10944 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:58:28,643 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:28,651 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:58:28,654 email_tasks 13148 10944 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:58:28,656 signals 13148 10944 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:58:28,664 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:58:28,667 email_tasks 13148 10944 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:58:28,669 signals 13148 10944 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:58:29,394 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:29,396 email_tasks 13148 10944 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:58:29,399 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:29,407 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:58:29,409 email_tasks 13148 10944 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:58:29,411 signals 13148 10944 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:58:29,420 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:58:29,422 email_tasks 13148 10944 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:58:29,424 signals 13148 10944 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:58:29,445 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP010
+INFO 2026-07-09 14:58:29,447 email_tasks 13148 10944 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 14:58:29,450 signals 13148 10944 Queued welcome email for employee: EMP010
+INFO 2026-07-09 14:58:30,171 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:30,173 email_tasks 13148 10944 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:58:30,176 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:30,183 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:58:30,186 email_tasks 13148 10944 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:58:30,188 signals 13148 10944 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:58:30,196 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:58:30,199 email_tasks 13148 10944 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:58:30,201 signals 13148 10944 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:58:30,921 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:30,923 email_tasks 13148 10944 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 14:58:30,926 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:30,933 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 14:58:30,935 email_tasks 13148 10944 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:58:30,937 signals 13148 10944 Queued welcome email for employee: EMP002
+INFO 2026-07-09 14:58:30,945 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 14:58:30,948 email_tasks 13148 10944 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:58:30,950 signals 13148 10944 Queued welcome email for employee: EMP003
+INFO 2026-07-09 14:58:32,450 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:32,453 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:32,461 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:33,880 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:33,882 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:33,885 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:33,889 report_tasks 13148 10944 Generating attendance report for month 2026-06
+INFO 2026-07-09 14:58:33,901 report_tasks 13148 10944 Attendance report PDF generated successfully: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\attendance_report_2026-06_5d20b692-e6b9-4892-a1e5-0fad786d5c15.pdf
+INFO 2026-07-09 14:58:33,906 report_tasks 13148 10944 Generating department summary report
+INFO 2026-07-09 14:58:33,912 report_tasks 13148 10944 Department report PDF generated successfully: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\department_report_eaf246f9-3770-40d4-a215-084ac931a206.pdf
+INFO 2026-07-09 14:58:35,384 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:35,387 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:35,390 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:36,811 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:36,814 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:36,817 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:36,821 payroll_tasks 13148 10944 Starting bulk employee import task for file: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\temp\import_employees.csv
+INFO 2026-07-09 14:58:36,833 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-09 14:58:36,836 email_tasks 13148 10944 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 14:58:36,839 signals 13148 10944 Queued welcome email for employee: EMP501
+INFO 2026-07-09 14:58:37,550 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-09 14:58:37,553 email_tasks 13148 10944 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 14:58:37,566 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-09 14:58:37,568 email_tasks 13148 10944 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:58:37,571 signals 13148 10944 Queued welcome email for employee: EMP502
+INFO 2026-07-09 14:58:38,276 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-09 14:58:38,278 email_tasks 13148 10944 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 14:58:38,282 payroll_tasks 13148 10944 Bulk employee import finished. Report saved at C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\import_report_9ee53fb9-2261-4e27-98c3-caf88de4aa54.txt
+INFO 2026-07-09 14:58:38,282 notification_tasks 13148 10944 HR Notification triggered: BULK_IMPORT - Bulk employee import completed. Total: 2, Success: 2, Failed: 0. Report: import_report_9ee53fb9-2261-4e27-98c3-caf88de4aa54.txt
+INFO 2026-07-09 14:58:38,284 notification_tasks 13148 10944 HR Notification successfully sent to hr@company.local
+WARNING 2026-07-09 14:58:38,289 middleware 13148 10944 Slow Response: POST /api/v1/employees/import_bulk/ processed in 1470.38ms (Threshold: 500ms)
+INFO 2026-07-09 14:58:39,719 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:39,721 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:39,724 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:41,181 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:41,183 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:41,186 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:42,583 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:42,586 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:42,589 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:44,208 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:44,211 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:44,214 signals 13148 10944 Queued welcome email for employee: EMP001
+WARNING 2026-07-09 14:58:45,011 middleware 13148 10944 Slow Response: POST /api/v1/auth/login/ processed in 796.11ms (Threshold: 500ms)
+INFO 2026-07-09 14:58:46,678 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:46,681 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:46,684 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:48,312 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:48,314 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:48,332 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:48,347 payroll_tasks 13148 10944 Generating salary slip PDF for payroll ID: 1
+INFO 2026-07-09 14:58:48,360 payroll_tasks 13148 10944 Salary slip PDF generated successfully at C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-09 14:58:48,364 email_tasks 13148 10944 Sending salary email for employee ID: EMP001, payroll ID: 1
+INFO 2026-07-09 14:58:48,381 email_tasks 13148 10944 Attached generated PDF from C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-09 14:58:48,383 email_tasks 13148 10944 Salary email sent to emp@company.local for month 2026-07
+INFO 2026-07-09 14:58:50,035 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:50,038 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:50,040 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:51,529 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:51,531 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:51,534 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:53,150 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:53,153 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:53,155 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:53,168 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP102
+INFO 2026-07-09 14:58:53,170 email_tasks 13148 10944 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 14:58:53,173 signals 13148 10944 Queued welcome email for employee: EMP102
+INFO 2026-07-09 14:58:53,185 signals 13148 10944 Archived employee EMP102 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP102.json
+INFO 2026-07-09 14:58:54,656 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:54,659 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:54,661 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:56,170 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 14:58:56,177 email_tasks 13148 10944 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 14:58:56,179 signals 13148 10944 Queued welcome email for employee: EMP001
+INFO 2026-07-09 14:58:56,194 email_tasks 13148 10944 Starting welcome email task for employee ID: EMP888
+INFO 2026-07-09 14:58:56,197 email_tasks 13148 10944 Welcome email successfully sent to testwelcome@company.local
+INFO 2026-07-09 14:58:56,200 signals 13148 10944 Queued welcome email for employee: EMP888
+ERROR 2026-07-09 15:02:41,055 signals 17292 16760 Failed to queue welcome email: [WinError 10061] No connection could be made because the target machine actively refused it
+WARNING 2026-07-09 15:02:41,072 middleware 17292 16760 Slow Response: POST /accounts/register/ processed in 5030.69ms (Threshold: 500ms)
+WARNING 2026-07-09 15:02:51,849 middleware 17292 16760 Slow Response: POST /accounts/login/ processed in 775.57ms (Threshold: 500ms)
+WARNING 2026-07-09 15:02:57,640 middleware 17292 16760 Slow Response: POST /accounts/login/ processed in 848.53ms (Threshold: 500ms)
+WARNING 2026-07-09 15:05:28,316 middleware 17292 16760 Slow Response: POST /accounts/login/ processed in 920.82ms (Threshold: 500ms)
+WARNING 2026-07-09 15:05:47,610 middleware 17292 16760 Slow Response: POST /accounts/login/ processed in 785.25ms (Threshold: 500ms)
+WARNING 2026-07-09 15:06:26,336 middleware 17292 16760 Slow Response: POST /accounts/login/ processed in 760.76ms (Threshold: 500ms)
+WARNING 2026-07-09 15:06:35,456 middleware 17292 16760 Slow Response: POST /accounts/login/ processed in 730.10ms (Threshold: 500ms)
+WARNING 2026-07-09 15:06:42,146 middleware 17292 16760 Slow Response: POST /accounts/login/ processed in 835.05ms (Threshold: 500ms)
+WARNING 2026-07-09 15:08:37,932 middleware 17292 13648 Slow Response: POST /accounts/login/ processed in 728.80ms (Threshold: 500ms)
+WARNING 2026-07-09 15:08:55,301 middleware 17292 13648 Slow Response: POST /accounts/login/ processed in 768.86ms (Threshold: 500ms)
+INFO 2026-07-09 15:09:00,170 signals 17292 13648 Archived employee EMP204 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP204.json
+ERROR 2026-07-09 15:10:26,130 signals 17292 13648 Failed to queue welcome email: [WinError 10061] No connection could be made because the target machine actively refused it
+WARNING 2026-07-09 15:10:26,138 middleware 17292 13648 Slow Response: POST /accounts/register/ processed in 4938.07ms (Threshold: 500ms)
+WARNING 2026-07-09 15:12:21,862 middleware 17292 9308 Slow Response: POST /accounts/login/ processed in 772.11ms (Threshold: 500ms)
+WARNING 2026-07-09 15:13:16,635 middleware 17292 13648 Slow Response: POST /accounts/login/ processed in 727.28ms (Threshold: 500ms)
+WARNING 2026-07-09 15:13:22,271 middleware 17292 13648 Slow Response: POST /accounts/login/ processed in 765.39ms (Threshold: 500ms)
+INFO 2026-07-09 15:13:31,112 signals 17292 13648 Archived employee EMP00204 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP00204.json
+WARNING 2026-07-09 15:14:34,395 middleware 17292 13648 Slow Response: POST /accounts/login/ processed in 857.16ms (Threshold: 500ms)
+ERROR 2026-07-09 15:19:13,873 signals 17292 13648 Failed to queue welcome email: [WinError 10061] No connection could be made because the target machine actively refused it
+WARNING 2026-07-09 15:19:13,879 middleware 17292 13648 Slow Response: POST /accounts/register/ processed in 4921.87ms (Threshold: 500ms)
+WARNING 2026-07-09 15:19:42,435 middleware 17292 13648 Slow Response: POST /accounts/login/ processed in 798.42ms (Threshold: 500ms)
+WARNING 2026-07-09 15:25:27,156 middleware 16332 12632 Slow Response: POST /api/v1/auth/login/ processed in 801.49ms (Threshold: 500ms)
+WARNING 2026-07-09 15:25:29,340 middleware 16332 12632 Slow Response: POST /api/v1/auth/reset-password/ processed in 701.94ms (Threshold: 500ms)
+WARNING 2026-07-09 15:25:30,056 middleware 16332 12632 Slow Response: POST /api/v1/auth/login/ processed in 713.54ms (Threshold: 500ms)
+WARNING 2026-07-09 15:25:32,234 middleware 16332 12632 Slow Response: POST /api/v1/auth/login/ processed in 694.58ms (Threshold: 500ms)
+WARNING 2026-07-09 15:25:34,340 middleware 16332 12632 Slow Response: POST /api/v1/auth/login/ processed in 700.23ms (Threshold: 500ms)
+WARNING 2026-07-09 15:25:36,418 middleware 16332 12632 Slow Response: POST /api/v1/auth/login/ processed in 688.38ms (Threshold: 500ms)
+WARNING 2026-07-09 15:25:38,521 middleware 16332 12632 Slow Response: POST /api/v1/auth/login/ processed in 688.30ms (Threshold: 500ms)
+WARNING 2026-07-09 15:25:40,662 middleware 16332 12632 Slow Response: POST /api/v1/auth/login/ processed in 708.07ms (Threshold: 500ms)
+WARNING 2026-07-09 15:26:37,360 middleware 13200 9532 Slow Response: POST /api/v1/auth/login/ processed in 825.34ms (Threshold: 500ms)
+WARNING 2026-07-09 15:26:39,851 middleware 13200 9532 Slow Response: POST /api/v1/auth/reset-password/ processed in 914.97ms (Threshold: 500ms)
+WARNING 2026-07-09 15:26:40,589 middleware 13200 9532 Slow Response: POST /api/v1/auth/login/ processed in 735.97ms (Threshold: 500ms)
+WARNING 2026-07-09 15:26:42,747 middleware 13200 9532 Slow Response: POST /api/v1/auth/login/ processed in 692.22ms (Threshold: 500ms)
+WARNING 2026-07-09 15:26:44,873 middleware 13200 9532 Slow Response: POST /api/v1/auth/login/ processed in 709.76ms (Threshold: 500ms)
+WARNING 2026-07-09 15:26:46,994 middleware 13200 9532 Slow Response: POST /api/v1/auth/login/ processed in 692.92ms (Threshold: 500ms)
+WARNING 2026-07-09 15:26:49,086 middleware 13200 9532 Slow Response: POST /api/v1/auth/login/ processed in 691.28ms (Threshold: 500ms)
+WARNING 2026-07-09 15:26:51,173 middleware 13200 9532 Slow Response: POST /api/v1/auth/login/ processed in 698.34ms (Threshold: 500ms)
+INFO 2026-07-09 15:26:54,238 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:26:54,240 email_tasks 13200 9532 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 15:26:54,264 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:26:54,272 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 15:26:54,274 email_tasks 13200 9532 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 15:26:54,277 signals 13200 9532 Queued welcome email for employee: EMP002
+INFO 2026-07-09 15:26:54,284 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 15:26:54,287 email_tasks 13200 9532 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 15:26:54,289 signals 13200 9532 Queued welcome email for employee: EMP003
+INFO 2026-07-09 15:26:55,059 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:26:55,062 email_tasks 13200 9532 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 15:26:55,065 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:26:55,073 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 15:26:55,075 email_tasks 13200 9532 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 15:26:55,078 signals 13200 9532 Queued welcome email for employee: EMP002
+INFO 2026-07-09 15:26:55,087 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 15:26:55,090 email_tasks 13200 9532 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 15:26:55,092 signals 13200 9532 Queued welcome email for employee: EMP003
+INFO 2026-07-09 15:26:55,822 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:26:55,825 email_tasks 13200 9532 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 15:26:55,827 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:26:55,835 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 15:26:55,837 email_tasks 13200 9532 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 15:26:55,840 signals 13200 9532 Queued welcome email for employee: EMP002
+INFO 2026-07-09 15:26:55,848 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 15:26:55,851 email_tasks 13200 9532 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 15:26:55,853 signals 13200 9532 Queued welcome email for employee: EMP003
+INFO 2026-07-09 15:26:56,580 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:26:56,582 email_tasks 13200 9532 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 15:26:56,585 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:26:56,593 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 15:26:56,596 email_tasks 13200 9532 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 15:26:56,598 signals 13200 9532 Queued welcome email for employee: EMP002
+INFO 2026-07-09 15:26:56,607 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 15:26:56,609 email_tasks 13200 9532 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 15:26:56,612 signals 13200 9532 Queued welcome email for employee: EMP003
+INFO 2026-07-09 15:26:57,342 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:26:57,345 email_tasks 13200 9532 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 15:26:57,347 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:26:57,355 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 15:26:57,357 email_tasks 13200 9532 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 15:26:57,359 signals 13200 9532 Queued welcome email for employee: EMP002
+INFO 2026-07-09 15:26:57,367 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 15:26:57,369 email_tasks 13200 9532 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 15:26:57,372 signals 13200 9532 Queued welcome email for employee: EMP003
+INFO 2026-07-09 15:26:57,392 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP010
+INFO 2026-07-09 15:26:57,394 email_tasks 13200 9532 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 15:26:57,397 signals 13200 9532 Queued welcome email for employee: EMP010
+INFO 2026-07-09 15:26:58,123 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:26:58,126 email_tasks 13200 9532 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 15:26:58,128 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:26:58,136 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 15:26:58,139 email_tasks 13200 9532 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 15:26:58,141 signals 13200 9532 Queued welcome email for employee: EMP002
+INFO 2026-07-09 15:26:58,150 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 15:26:58,152 email_tasks 13200 9532 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 15:26:58,155 signals 13200 9532 Queued welcome email for employee: EMP003
+INFO 2026-07-09 15:26:58,872 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:26:58,874 email_tasks 13200 9532 Welcome email successfully sent to john@company.local
+INFO 2026-07-09 15:26:58,877 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:26:58,885 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP002
+INFO 2026-07-09 15:26:58,888 email_tasks 13200 9532 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 15:26:58,891 signals 13200 9532 Queued welcome email for employee: EMP002
+INFO 2026-07-09 15:26:58,900 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP003
+INFO 2026-07-09 15:26:58,903 email_tasks 13200 9532 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 15:26:58,906 signals 13200 9532 Queued welcome email for employee: EMP003
+INFO 2026-07-09 15:27:00,403 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:00,406 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:00,413 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:01,855 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:01,858 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:01,861 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:01,865 report_tasks 13200 9532 Generating attendance report for month 2026-06
+INFO 2026-07-09 15:27:01,876 report_tasks 13200 9532 Attendance report PDF generated successfully: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\attendance_report_2026-06_dde6b0bc-2c82-4f61-b46e-28c1ea4e3382.pdf
+INFO 2026-07-09 15:27:01,882 report_tasks 13200 9532 Generating department summary report
+INFO 2026-07-09 15:27:01,887 report_tasks 13200 9532 Department report PDF generated successfully: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\department_report_acdbdcac-2932-43b4-a094-2e51c1549a28.pdf
+INFO 2026-07-09 15:27:03,331 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:03,334 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:03,336 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:04,756 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:04,759 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:04,761 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:04,765 payroll_tasks 13200 9532 Starting bulk employee import task for file: C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\temp\import_employees.csv
+INFO 2026-07-09 15:27:04,778 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-09 15:27:04,781 email_tasks 13200 9532 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 15:27:04,783 signals 13200 9532 Queued welcome email for employee: EMP501
+INFO 2026-07-09 15:27:05,481 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP501
+INFO 2026-07-09 15:27:05,483 email_tasks 13200 9532 Welcome email successfully sent to alice@company.local
+INFO 2026-07-09 15:27:05,497 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-09 15:27:05,500 email_tasks 13200 9532 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 15:27:05,502 signals 13200 9532 Queued welcome email for employee: EMP502
+INFO 2026-07-09 15:27:06,379 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP502
+INFO 2026-07-09 15:27:06,381 email_tasks 13200 9532 Welcome email successfully sent to bob@company.local
+INFO 2026-07-09 15:27:06,384 payroll_tasks 13200 9532 Bulk employee import finished. Report saved at C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\reports\import_report_0255061a-287b-433c-a475-12ab21f9b335.txt
+INFO 2026-07-09 15:27:06,385 notification_tasks 13200 9532 HR Notification triggered: BULK_IMPORT - Bulk employee import completed. Total: 2, Success: 2, Failed: 0. Report: import_report_0255061a-287b-433c-a475-12ab21f9b335.txt
+INFO 2026-07-09 15:27:06,386 notification_tasks 13200 9532 HR Notification successfully sent to hr@company.local
+WARNING 2026-07-09 15:27:06,392 middleware 13200 9532 Slow Response: POST /api/v1/employees/import_bulk/ processed in 1629.00ms (Threshold: 500ms)
+INFO 2026-07-09 15:27:07,803 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:07,806 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:07,808 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:09,344 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:09,346 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:09,349 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:10,763 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:10,765 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:10,768 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:12,176 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:12,178 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:12,181 signals 13200 9532 Queued welcome email for employee: EMP001
+WARNING 2026-07-09 15:27:12,892 middleware 13200 9532 Slow Response: POST /api/v1/auth/login/ processed in 709.68ms (Threshold: 500ms)
+INFO 2026-07-09 15:27:14,305 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:14,308 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:14,310 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:15,747 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:15,749 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:15,753 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:15,762 payroll_tasks 13200 9532 Generating salary slip PDF for payroll ID: 1
+INFO 2026-07-09 15:27:15,771 payroll_tasks 13200 9532 Salary slip PDF generated successfully at C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-09 15:27:15,772 email_tasks 13200 9532 Sending salary email for employee ID: EMP001, payroll ID: 1
+INFO 2026-07-09 15:27:15,786 email_tasks 13200 9532 Attached generated PDF from C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\media\payrolls\salary_slip_EMP001_2026-07.pdf
+INFO 2026-07-09 15:27:15,788 email_tasks 13200 9532 Salary email sent to emp@company.local for month 2026-07
+INFO 2026-07-09 15:27:17,283 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:17,286 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:17,288 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:18,713 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:18,716 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:18,718 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:20,159 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:20,161 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:20,164 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:20,179 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP102
+INFO 2026-07-09 15:27:20,181 email_tasks 13200 9532 Welcome email successfully sent to jane@company.local
+INFO 2026-07-09 15:27:20,184 signals 13200 9532 Queued welcome email for employee: EMP102
+INFO 2026-07-09 15:27:20,196 signals 13200 9532 Archived employee EMP102 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP102.json
+INFO 2026-07-09 15:27:21,610 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:21,613 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:21,615 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:23,097 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP001
+INFO 2026-07-09 15:27:23,100 email_tasks 13200 9532 Welcome email successfully sent to emp@company.local
+INFO 2026-07-09 15:27:23,103 signals 13200 9532 Queued welcome email for employee: EMP001
+INFO 2026-07-09 15:27:23,115 email_tasks 13200 9532 Starting welcome email task for employee ID: EMP888
+INFO 2026-07-09 15:27:23,118 email_tasks 13200 9532 Welcome email successfully sent to testwelcome@company.local
+INFO 2026-07-09 15:27:23,120 signals 13200 9532 Queued welcome email for employee: EMP888
+WARNING 2026-07-09 15:28:04,508 middleware 14060 9900 Slow Response: POST /accounts/login/ processed in 880.19ms (Threshold: 500ms)
+INFO 2026-07-09 15:28:27,579 signals 14060 9900 Archived employee EMP00207 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP00207.json
+ERROR 2026-07-09 15:29:58,386 signals 14060 9900 Failed to queue welcome email: [WinError 10061] No connection could be made because the target machine actively refused it
+WARNING 2026-07-09 15:29:58,403 middleware 14060 9900 Slow Response: POST /accounts/register/ processed in 4943.33ms (Threshold: 500ms)
+WARNING 2026-07-09 15:30:25,290 middleware 14060 9900 Slow Response: POST /accounts/login/ processed in 785.10ms (Threshold: 500ms)
+WARNING 2026-07-09 15:35:59,226 middleware 6148 15020 Slow Response: POST /accounts/login/ processed in 950.87ms (Threshold: 500ms)
+WARNING 2026-07-09 15:36:10,335 middleware 6148 15020 Slow Response: POST /accounts/login/ processed in 867.02ms (Threshold: 500ms)
+INFO 2026-07-09 15:36:31,073 signals 6148 15020 Archived employee EMP00209 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP00209.json
+ERROR 2026-07-09 15:39:32,905 signals 6148 15020 Failed to queue welcome email: [WinError 10061] No connection could be made because the target machine actively refused it
+WARNING 2026-07-09 15:39:32,925 middleware 6148 15020 Slow Response: POST /accounts/register/ processed in 6068.23ms (Threshold: 500ms)
+WARNING 2026-07-09 15:40:32,341 middleware 6148 20300 Slow Response: POST /accounts/login/ processed in 926.22ms (Threshold: 500ms)
+WARNING 2026-07-09 15:41:17,411 middleware 6148 15020 Slow Response: POST /accounts/login/ processed in 836.85ms (Threshold: 500ms)
+ERROR 2026-07-09 16:02:25,399 signals 18068 11160 Failed to queue welcome email: [WinError 10061] No connection could be made because the target machine actively refused it
+WARNING 2026-07-09 16:02:25,415 middleware 18068 11160 Slow Response: POST /accounts/register/ processed in 5156.89ms (Threshold: 500ms)
+ERROR 2026-07-09 16:04:30,507 signals 18068 18736 Failed to queue welcome email: [WinError 10061] No connection could be made because the target machine actively refused it
+WARNING 2026-07-09 16:04:30,513 middleware 18068 18736 Slow Response: POST /accounts/register/ processed in 5048.63ms (Threshold: 500ms)
+WARNING 2026-07-09 16:06:07,484 middleware 14824 18536 Slow Response: POST /accounts/login/ processed in 982.83ms (Threshold: 500ms)
+INFO 2026-07-09 16:06:22,201 signals 14824 18536 Archived employee EMP26991 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP26991.json
+INFO 2026-07-09 16:06:25,172 signals 14824 18536 Archived employee EMP1209 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP1209.json
+INFO 2026-07-09 16:06:27,729 signals 14824 18536 Archived employee EMP09119 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP09119.json
+INFO 2026-07-09 16:06:32,065 signals 14824 18536 Archived employee EMP15000 data to C:\Users\DELL\Backend-training\comp_port_clone\python-backend-training\logs\archive\employee_EMP15000.json
+WARNING 2026-07-09 16:06:50,617 middleware 14824 18536 Slow Response: POST /accounts/login/ processed in 1006.47ms (Threshold: 500ms)
+ERROR 2026-07-09 16:08:55,940 signals 14824 18536 Failed to queue welcome email: [WinError 10061] No connection could be made because the target machine actively refused it
+WARNING 2026-07-09 16:08:55,950 middleware 14824 18536 Slow Response: POST /employees/create/ processed in 4387.91ms (Threshold: 500ms)
+WARNING 2026-07-09 16:55:30,574 middleware 10856 15800 Slow Response: POST /accounts/login/ processed in 929.47ms (Threshold: 500ms)
+WARNING 2026-07-09 16:55:41,724 middleware 10856 15800 Slow Response: POST /accounts/login/ processed in 989.16ms (Threshold: 500ms)
+WARNING 2026-07-10 09:47:03,164 middleware 596 15240 Slow Response: POST /accounts/login/ processed in 866.19ms (Threshold: 500ms)
+WARNING 2026-07-10 09:50:35,107 middleware 596 15240 Slow Response: POST /accounts/login/ processed in 815.97ms (Threshold: 500ms)
+WARNING 2026-07-10 09:50:42,794 middleware 596 15240 Slow Response: POST /accounts/login/ processed in 914.42ms (Threshold: 500ms)
+WARNING 2026-07-10 09:52:54,196 middleware 596 14412 Slow Response: POST /admin/accounts/user/add/ processed in 948.25ms (Threshold: 500ms)
+WARNING 2026-07-10 09:54:28,834 middleware 596 14412 Slow Response: POST /accounts/login/ processed in 902.51ms (Threshold: 500ms)
+WARNING 2026-07-10 09:55:13,323 middleware 596 14412 Slow Response: POST /accounts/login/ processed in 942.84ms (Threshold: 500ms)
+WARNING 2026-07-10 09:56:37,099 middleware 596 14412 Slow Response: POST /accounts/login/ processed in 990.91ms (Threshold: 500ms)
+ERROR 2026-07-10 10:01:56,208 signals 596 14412 Failed to queue welcome email: [WinError 10061] No connection could be made because the target machine actively refused it
+WARNING 2026-07-10 10:01:56,227 middleware 596 14412 Slow Response: POST /accounts/register/ processed in 5199.27ms (Threshold: 500ms)
+WARNING 2026-07-10 10:02:42,533 middleware 596 14412 Slow Response: POST /accounts/login/ processed in 999.29ms (Threshold: 500ms)
+WARNING 2026-07-10 10:03:54,920 middleware 20184 7756 Slow Response: POST /accounts/login/ processed in 979.55ms (Threshold: 500ms)
+WARNING 2026-07-10 10:03:55,339 middleware 20184 5408 Slow Response: POST /accounts/login/ processed in 1074.17ms (Threshold: 500ms)
+WARNING 2026-07-10 10:07:09,343 middleware 11596 1388 Slow Response: POST /accounts/login/ processed in 913.76ms (Threshold: 500ms)
+ERROR 2026-07-10 10:11:45,448 signals 5028 20072 Failed to queue welcome email: [WinError 10061] No connection could be made because the target machine actively refused it
+WARNING 2026-07-10 10:12:50,412 middleware 17568 4380 Slow Response: POST /accounts/login/ processed in 948.31ms (Threshold: 500ms)
+WARNING 2026-07-10 10:12:57,034 middleware 17568 4380 Slow Response: POST /accounts/login/ processed in 987.30ms (Threshold: 500ms)
+WARNING 2026-07-10 10:43:53,821 middleware 16324 8216 Slow Response: POST /api/v1/auth/login/ processed in 861.35ms (Threshold: 500ms)
+WARNING 2026-07-10 10:44:19,700 middleware 16324 1836 Slow Response: POST /api/v1/auth/login/ processed in 818.04ms (Threshold: 500ms)
+WARNING 2026-07-10 11:03:43,044 middleware 16324 6904 Slow Response: POST /accounts/login/ processed in 876.13ms (Threshold: 500ms)
+WARNING 2026-07-10 11:51:48,997 middleware 16324 9292 Slow Response: POST /api/v1/auth/login/ processed in 819.15ms (Threshold: 500ms)
+WARNING 2026-07-10 11:52:06,321 middleware 16324 1044 Slow Response: POST /accounts/login/?next=/accounts/profile/ processed in 784.17ms (Threshold: 500ms)
+WARNING 2026-07-10 11:52:14,878 middleware 16324 1044 Slow Response: POST /accounts/login/ processed in 929.39ms (Threshold: 500ms)
+WARNING 2026-07-10 11:52:36,944 middleware 16324 9292 Slow Response: POST /api/v1/auth/login/ processed in 815.94ms (Threshold: 500ms)
+WARNING 2026-07-10 12:01:21,392 middleware 16324 9780 Slow Response: POST /api/v1/auth/login/ processed in 904.19ms (Threshold: 500ms)
+WARNING 2026-07-10 12:06:31,058 middleware 8512 16692 Slow Response: POST /accounts/login/ processed in 1069.69ms (Threshold: 500ms)
+WARNING 2026-07-10 12:15:21,406 middleware 8512 3664 Slow Response: POST /api/v1/auth/login/ processed in 953.21ms (Threshold: 500ms)
+WARNING 2026-07-10 12:16:41,003 middleware 8512 2576 Slow Response: POST /api/v1/reports/ processed in 14383.72ms (Threshold: 500ms)
+WARNING 2026-07-10 12:44:15,793 middleware 8512 816 Slow Response: POST /api/v1/auth/login/ processed in 978.60ms (Threshold: 500ms)
+WARNING 2026-07-10 12:47:13,814 middleware 8512 18884 Slow Response: POST /api/v1/reports/ processed in 12507.93ms (Threshold: 500ms)

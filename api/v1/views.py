@@ -1,16 +1,16 @@
-from typing import cast
+from typing import cast, Any
 from rest_framework import viewsets, status, permissions, filters, serializers
 from rest_framework.views import APIView
 from rest_framework.decorators import action
 from rest_framework.response import Response
-from django_filters.rest_framework import DjangoFilterBackend
+from django_filters.rest_framework import DjangoFilterBackend  # type: ignore[import-untyped]
 from django.core.cache import cache
 from django.contrib.auth import get_user_model
 from django.contrib.auth.signals import user_logged_in, user_logged_out
 from django.db import transaction, connection
 from django.db.models import Avg
 
-from accounts.models import User
+from accounts.models import User as CustomUser
 from employees.models import Employee
 from audit_logs.models import AuditLog
 from departments.models import Department
@@ -113,7 +113,7 @@ class EmployeeViewSet(viewsets.ModelViewSet):
     permission_classes = [EmployeeRBACPermission]
     throttle_classes = [EmployeeThrottle]
     pagination_class = EmployeePagination
-    filter_backends = [DjangoFilterBackend, filters.SearchFilter, filters.OrderingFilter]
+    filter_backends = [DjangoFilterBackend, filters.SearchFilter, filters.OrderingFilter]  # type: ignore
     filterset_class = EmployeeFilter
     search_fields = ['employee_id', 'first_name', 'last_name', 'email', 'phone']
     ordering_fields = ['salary', 'joining_date', 'first_name', 'created_at']
@@ -127,7 +127,7 @@ class EmployeeViewSet(viewsets.ModelViewSet):
         if not user.is_authenticated:
             return self.service.repository.model.objects.none()
         
-        user = cast(User, user)
+        user = cast(CustomUser, user)
         # Admins and HR see all employees
         if user.role in ['ADMIN', 'HR']:
             return self.service.get_all_employees().order_by('employee_id')
@@ -136,7 +136,7 @@ class EmployeeViewSet(viewsets.ModelViewSet):
         return self.service.repository.model.objects.filter(employee_id=user.employee_id).order_by('employee_id')
 
     def list(self, request, *args, **kwargs):
-        user = cast(User, request.user)
+        user = cast(CustomUser, request.user)
         query_params = request.query_params.urlencode()
         cache_key = f"v1_employees_list_{user.id}_{user.role}_{query_params}"
 
@@ -189,9 +189,140 @@ class EmployeeViewSet(viewsets.ModelViewSet):
         cache.clear()
         return SuccessResponse(message="Employee Deleted Successfully")
 
+    @action(detail=False, methods=['post'], url_path='import')
+    def import_excel(self, request):
+        user = cast(CustomUser, request.user)
+        if user.role not in ['ADMIN', 'HR']:
+            return Response({"success": False, "message": "Permission Denied"}, status=403)
+            
+        file_obj = request.FILES.get('file')
+        if not file_obj:
+            return Response({"success": False, "message": "No file uploaded"}, status=400)
+            
+        if not file_obj.name.lower().endswith(('.xlsx', '.xls')):
+            return Response({"success": False, "message": "Invalid file format. Upload an Excel file."}, status=400)
+            
+        from reports.excel_export import import_employees_excel
+        result = import_employees_excel(file_obj)
+        return Response(result, status=status.HTTP_200_OK)
+
+    @action(detail=False, methods=['get'], url_path='export')
+    def export_excel(self, request):
+        user = cast(CustomUser, request.user)
+        if user.role not in ['ADMIN', 'HR']:
+            return Response({"success": False, "message": "Permission Denied"}, status=403)
+            
+        from reports.excel_export import export_employees_to_excel
+        wb = export_employees_to_excel(self.get_queryset())
+        
+        import io
+        from django.http import HttpResponse
+        output = io.BytesIO()
+        wb.save(output)
+        output.seek(0)
+        
+        response = HttpResponse(
+            output.read(),
+            content_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        )
+        response['Content-Disposition'] = 'attachment; filename="Employee_List.xlsx"'
+        return response
+
+    @action(detail=False, methods=['post'], url_path='import-csv')
+    def import_csv(self, request):
+        user = cast(CustomUser, request.user)
+        if user.role not in ['ADMIN', 'HR']:
+            return Response({"success": False, "message": "Permission Denied"}, status=403)
+            
+        file_obj = request.FILES.get('file')
+        if not file_obj:
+            return Response({"success": False, "message": "No file uploaded"}, status=400)
+            
+        if not file_obj.name.lower().endswith('.csv'):
+            return Response({"success": False, "message": "Invalid file format. Upload a CSV file."}, status=400)
+            
+        from reports.csv_handler import import_employees_csv
+        result = import_employees_csv(file_obj)
+        if "error" in result:
+            return Response({"success": False, "message": result["error"]}, status=400)
+        return Response(result, status=status.HTTP_200_OK)
+
+    @action(detail=False, methods=['get'], url_path='export-csv')
+    def export_csv(self, request):
+        user = cast(CustomUser, request.user)
+        if user.role not in ['ADMIN', 'HR']:
+            return Response({"success": False, "message": "Permission Denied"}, status=403)
+            
+        from reports.csv_handler import export_to_csv
+        headers = ["Employee ID", "First Name", "Last Name", "Email", "Phone", "Department", "Designation", "Salary", "Joining Date"]
+        def extract(emp):
+            return [
+                emp.employee_id, emp.first_name, emp.last_name, emp.email, emp.phone,
+                emp.department.name, emp.designation, float(emp.salary), emp.joining_date
+            ]
+        return export_to_csv(self.get_queryset(), headers, "Employee_List.csv", extract)
+
+    @action(detail=True, methods=['get'], url_path='profile-pdf')
+    def profile_pdf(self, request, pk=None):
+        employee = self.get_object()
+        
+        import tempfile
+        from django.http import FileResponse
+        
+        with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
+            from reports.pdf_generator import generate_profile_pdf
+            generate_profile_pdf(employee, tmp.name)
+            tmp_name = tmp.name
+            
+        response = FileResponse(open(tmp_name, 'rb'), content_type='application/pdf')
+        response['Content-Disposition'] = f'attachment; filename="{employee.employee_id}_Profile.pdf"'
+        return response
+
+    @action(detail=True, methods=['get'], url_path='salary-slip-pdf')
+    def salary_slip_pdf(self, request, pk=None):
+        employee = self.get_object()
+        month = request.query_params.get('month', 'June_2026')
+        
+        import tempfile
+        from django.http import FileResponse
+        
+        with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
+            from reports.pdf_generator import generate_salary_slip_pdf
+            generate_salary_slip_pdf(employee, month, tmp.name)
+            tmp_name = tmp.name
+            
+        response = FileResponse(open(tmp_name, 'rb'), content_type='application/pdf')
+        response['Content-Disposition'] = f'attachment; filename="SalarySlip_{month.replace(" ", "_")}.pdf"'
+        return response
+
+    @action(detail=True, methods=['get'], url_path='id-card-pdf')
+    def id_card_pdf(self, request, pk=None):
+        employee = self.get_object()
+        
+        from reports.qr_generator import generate_employee_verification_qr
+        verify_url = request.build_absolute_uri(f"/api/v1/employees/{employee.employee_id}/verify/")
+        qr_bytes = generate_employee_verification_qr(
+            employee.employee_id,
+            f"{employee.first_name} {employee.last_name}",
+            employee.department.name,
+            verify_url
+        )
+        
+        import tempfile
+        from django.http import FileResponse
+        
+        with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
+            from reports.pdf_generator import generate_id_card_pdf
+            generate_id_card_pdf(employee, qr_bytes, tmp.name)
+            tmp_name = tmp.name
+            
+        response = FileResponse(open(tmp_name, 'rb'), content_type='application/pdf')
+        response['Content-Disposition'] = f'attachment; filename="ID_{employee.employee_id}.pdf"'
+        return response
+
     @action(detail=False, methods=['post'], url_path='import_bulk')
     def import_bulk(self, request):
-        user = cast(User, request.user)
+        user = cast(CustomUser, request.user)
         if user.role not in ['ADMIN', 'HR']:
             return Response({"success": False, "message": "Permission Denied"}, status=403)
             
@@ -231,7 +362,7 @@ class EmployeeViewSet(viewsets.ModelViewSet):
             return ErrorResponse(message="Expected a list of employee records.")
         
         serializers_list = []
-        errors_list = []
+        errors_list: list[Any] = []
         has_errors = False
 
         for index, item in enumerate(data):
@@ -263,7 +394,7 @@ class EmployeeViewSet(viewsets.ModelViewSet):
         if not isinstance(data, list):
             return ErrorResponse(message="Expected a list of employee records to update.")
         
-        errors_list = []
+        errors_list: list[Any] = []
         has_errors = False
         updates_to_make = []
 
@@ -350,7 +481,7 @@ class EmployeeViewSet(viewsets.ModelViewSet):
             else:
                 failed_count += 1
                 err_msgs = []
-                for field, val in serializer.errors.items():
+                for field, val in cast(dict, serializer.errors).items():
                     msg = val[0] if isinstance(val, list) else str(val)
                     err_msgs.append(f"{field}: {msg}")
                 reason = "; ".join(err_msgs)
@@ -447,7 +578,7 @@ class DepartmentViewSet(viewsets.ModelViewSet):
 class AuditLogSerializer(serializers.ModelSerializer):
     user_email = serializers.CharField(source='user.email', read_only=True)
 
-    class Meta:
+    class Meta:  # type: ignore
         model = AuditLog
         fields = ['id', 'user', 'user_email', 'action', 'module', 'timestamp', 'ip_address', 'details']
 
@@ -488,7 +619,7 @@ class UserViewSet(viewsets.ModelViewSet):
         self.service = UserService()
 
     def get_queryset(self):
-        user = self.request.user
+        user = cast(CustomUser, self.request.user)
         if not user.is_authenticated:
             return self.service.repository.model.objects.none()
             
@@ -533,7 +664,7 @@ class UserViewSet(viewsets.ModelViewSet):
         self.service.delete_user(instance.id)
         return SuccessResponse(message="User deleted successfully")
 
-    @action(detail=False, methods=['get', 'put', 'patch'], permission_classes=[permissions.IsAuthenticated])
+    @action(detail=False, methods=['get', 'put', 'patch'], permission_classes=[permissions.IsAuthenticated])  # type: ignore
     def profile(self, request):
         user = request.user
         if request.method == 'GET':
@@ -564,7 +695,7 @@ class PayrollViewSet(viewsets.ModelViewSet):
         if not user.is_authenticated:
             return self.service.repository.model.objects.none()
 
-        user = cast(User, user)
+        user = cast(CustomUser, user)
         if user.role in ['ADMIN', 'HR']:
             return self.service.get_all_payrolls().order_by('-month')
 
@@ -573,7 +704,7 @@ class PayrollViewSet(viewsets.ModelViewSet):
         ).order_by('-month')
 
     def list(self, request, *args, **kwargs):
-        user = cast(User, request.user)
+        user = cast(CustomUser, request.user)
         query_params = request.query_params.urlencode()
         cache_key = f"v1_payroll_list_{user.id}_{user.role}_{query_params}"
 
@@ -641,7 +772,7 @@ class AttendanceViewSet(viewsets.ModelViewSet):
         self.service = AttendanceService()
 
     def get_queryset(self):
-        user = self.request.user
+        user = cast(CustomUser, self.request.user)
         if not user.is_authenticated:
             return self.service.repository.model.objects.none()
 
@@ -653,7 +784,7 @@ class AttendanceViewSet(viewsets.ModelViewSet):
         ).order_by('-date')
 
     def list(self, request, *args, **kwargs):
-        user = request.user
+        user = cast(CustomUser, request.user)
         query_params = request.query_params.urlencode()
         cache_key = f"v1_attendance_list_{user.id}_{user.role}_{query_params}"
 
@@ -826,7 +957,6 @@ class DashboardStatsView(APIView):
     permission_classes = [IsAdmin | IsHR | IsManager]
 
     def get(self, request):
-            
         stats = DashboardService.get_admin_dashboard_data()
         avg_salary = Employee.objects.filter(status='active').aggregate(avg_salary=Avg('salary'))['avg_salary'] or 0.0
         
@@ -837,4 +967,122 @@ class DashboardStatsView(APIView):
             "new_joiners": stats.get("joined_this_month", 0),
             "average_salary": float(avg_salary)
         }
+        
+        fmt = request.query_params.get('format')
+        if fmt == 'excel':
+            import openpyxl  # type: ignore[import-untyped]
+            from openpyxl.styles import Font, Alignment, PatternFill  # type: ignore[import-untyped]
+            from openpyxl.worksheet.worksheet import Worksheet  # type: ignore[import-untyped]
+            wb = openpyxl.Workbook()
+            ws = cast(Worksheet, wb.active)
+            ws.title = "Dashboard Statistics"
+            
+            ws.merge_cells("A1:B1")
+            ws['A1'] = "HRMS Dashboard Summary"
+            ws['A1'].font = Font(name='Segoe UI', size=16, bold=True, color='FFFFFF')
+            ws['A1'].fill = PatternFill(start_color='1F4E78', end_color='1F4E78', fill_type='solid')
+            ws['A1'].alignment = Alignment(horizontal='center', vertical='center')
+            ws.row_dimensions[1].height = 40
+            
+            ws.cell(row=2, column=1, value="Metric").font = Font(name='Segoe UI', size=11, bold=True)
+            ws.cell(row=2, column=2, value="Value").font = Font(name='Segoe UI', size=11, bold=True)
+            
+            metrics = [
+                ("Total Employees", data["total_employees"]),
+                ("Active Employees", data["active_employees"]),
+                ("Total Departments", data["department_count"]),
+                ("New Joiners (This Month)", data["new_joiners"]),
+                ("Average Salary ($)", f"${data['average_salary']:,.2f}")
+            ]
+            for idx, (m, val) in enumerate(metrics, 3):
+                ws.cell(row=idx, column=1, value=m).font = Font(name='Segoe UI', size=10)
+                ws.cell(row=idx, column=2, value=val).font = Font(name='Segoe UI', size=10)
+                ws.row_dimensions[idx].height = 20
+                
+            ws.column_dimensions['A'].width = 25
+            ws.column_dimensions['B'].width = 20
+            
+            import io
+            from django.http import HttpResponse
+            output = io.BytesIO()
+            wb.save(output)
+            output.seek(0)
+            response = HttpResponse(output.read(), content_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
+            response['Content-Disposition'] = 'attachment; filename="Dashboard_Stats.xlsx"'
+            return response
+            
+        elif fmt == 'pdf':
+            import tempfile
+            from django.http import FileResponse
+            from reportlab.lib.pagesizes import letter  # type: ignore[import-untyped]
+            from reportlab.lib import colors  # type: ignore[import-untyped]
+            from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle  # type: ignore[import-untyped]
+            from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle  # type: ignore[import-untyped]
+            from reportlab.lib.units import inch  # type: ignore[import-untyped]
+            
+            with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
+                doc = SimpleDocTemplate(tmp.name, pagesize=letter, rightMargin=54, leftMargin=54, topMargin=54, bottomMargin=54)
+                story: list[Any] = []
+                styles = getSampleStyleSheet()
+                
+                title_style = ParagraphStyle(
+                    'DashTitle',
+                    parent=styles['Heading1'],
+                    fontName='Helvetica-Bold',
+                    fontSize=22,
+                    textColor=colors.HexColor('#1F4E78'),
+                    spaceAfter=20
+                )
+                label_style = ParagraphStyle('DashLabel', parent=styles['Normal'], fontName='Helvetica-Bold', fontSize=10)
+                val_style = ParagraphStyle('DashVal', parent=styles['Normal'], fontSize=10)
+                
+                story.append(Paragraph("HRMS DASHBOARD METRICS SUMMARY", title_style))
+                story.append(Spacer(1, 10))
+                
+                tbl_data = [
+                    [Paragraph("<b>Metric Name</b>", label_style), Paragraph("<b>Value</b>", label_style)],
+                    [Paragraph("Total Employees", val_style), Paragraph(str(data["total_employees"]), val_style)],
+                    [Paragraph("Active Employees", val_style), Paragraph(str(data["active_employees"]), val_style)],
+                    [Paragraph("Total Departments", val_style), Paragraph(str(data["department_count"]), val_style)],
+                    [Paragraph("New Joiners (This Month)", val_style), Paragraph(str(data["new_joiners"]), val_style)],
+                    [Paragraph("Average Salary", val_style), Paragraph(f"${data['average_salary']:,.2f}", val_style)]
+                ]
+                t = Table(tbl_data, colWidths=[3.0*inch, 2.0*inch])
+                t.setStyle(TableStyle([
+                    ('BACKGROUND', (0,0), (-1,0), colors.HexColor('#2C3E50')),
+                    ('TEXTCOLOR', (0,0), (-1,0), colors.white),
+                    ('ALIGN', (0,0), (-1,-1), 'LEFT'),
+                    ('GRID', (0,0), (-1,-1), 0.5, colors.HexColor('#BDC3C7')),
+                    ('TOPPADDING', (0,0), (-1,-1), 8),
+                    ('BOTTOMPADDING', (0,0), (-1,-1), 8),
+                ]))
+                story.append(t)
+                doc.build(story)
+                tmp_name = tmp.name
+                
+            response = FileResponse(open(tmp_name, 'rb'), content_type='application/pdf')
+            response['Content-Disposition'] = 'attachment; filename="Dashboard_Stats.pdf"'
+            return response
+            
         return SuccessResponse(data=data, message="Dashboard statistics retrieved successfully")
+
+
+class EmployeeVerificationView(APIView):
+    permission_classes = [permissions.AllowAny]
+
+    def get(self, request, employee_id):
+        try:
+            employee = Employee.objects.get(employee_id=employee_id)
+            return Response({
+                "verified": True,
+                "employee_id": employee.employee_id,
+                "name": f"{employee.first_name} {employee.last_name}",
+                "department": employee.department.name,
+                "designation": employee.designation,
+                "status": employee.status
+            }, status=200)
+        except Employee.DoesNotExist:
+            return Response({
+                "verified": False,
+                "message": "Invalid Employee ID"
+            }, status=404)

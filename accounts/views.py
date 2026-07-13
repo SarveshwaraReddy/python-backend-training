@@ -31,9 +31,9 @@ def register_view(request):
     if request.method == 'POST':
         form = UserRegistrationForm(request.POST, request.FILES)
         if form.is_valid():
-            # Create user but do not activate yet (pending email verification)
+            # DEV MODE: Activate user immediately (no email verification required)
             user = form.save(commit=False)
-            user.is_active = False
+            user.is_active = True
             user.set_password(form.cleaned_data['password'])
             user.save()
             
@@ -56,7 +56,7 @@ def register_view(request):
                     'joining_date': date.today(),
                     'designation': user.role,
                     'department': default_dept,
-                    'status': 'inactive', # Sync with user is_active status
+                    'status': 'active',  # Sync with user is_active status
                     'profile_image': user.profile_image
                 }
             )
@@ -67,27 +67,14 @@ def register_view(request):
                 employee.phone = user.phone or employee.phone
                 if user.profile_image:
                     employee.profile_image = user.profile_image
-                employee.status = 'inactive'
+                employee.status = 'active'
                 employee.save()
-                
-            # 2. Email verification link generation
-            current_site = get_current_site(request)
-            uid = urlsafe_base64_encode(force_bytes(user.pk))
-            token = default_token_generator.make_token(user)
-            verification_link = f"http://{current_site.domain}/accounts/verify-email/{uid}/{token}/"
-            
-            subject = "Activate Your Acme Corporation Account"
-            message = f"Hello {user.first_name},\n\nThank you for registering. Please click the link below to verify your email address and activate your account:\n{verification_link}\n\nRegards,\nAcme Corporation HR Team"
-            
-            send_mail(
-                subject,
-                message,
-                'noreply@acme.com',
-                [user.email],
-                fail_silently=False,
-            )
-            
-            return render(request, 'accounts/verify_email_sent.html', {'email': user.email})
+
+            # DEV MODE: Log user in directly after registration
+            login(request, user)
+            setup_user_session(request, user)
+            messages.success(request, f"Welcome, {user.first_name or user.email}! Your account has been created and activated.")
+            return redirect('accounts:dashboard')
     else:
         form = UserRegistrationForm()
         
@@ -101,22 +88,27 @@ def verify_email_view(request, uidb64, token):
     except (TypeError, ValueError, OverflowError, User.DoesNotExist):
         user = None
 
-    if user is not None and default_token_generator.check_token(user, token):
-        user.is_active = True
-        user.save()
-        
-        # Sync Employee record status
-        employee = Employee.objects.filter(employee_id=user.employee_id).first()
-        if employee:
-            employee.status = 'active'
-            employee.save()
+    if user is not None:
+        if user.is_active:
+            messages.info(request, "Your email is already verified. Please log in.")
+            return redirect('accounts:login')
+
+        if default_token_generator.check_token(user, token):
+            user.is_active = True
+            user.save()
             
-        login(request, user)
-        setup_user_session(request, user)
-        messages.success(request, "Your account has been successfully verified and logged in!")
-        return redirect('accounts:dashboard')
-    else:
-        return render(request, 'accounts/verify_email_invalid.html')
+            # Sync Employee record status
+            employee = Employee.objects.filter(employee_id=user.employee_id).first()
+            if employee:
+                employee.status = 'active'
+                employee.save()
+                
+            login(request, user)
+            setup_user_session(request, user)
+            messages.success(request, "Your account has been successfully verified and logged in!")
+            return redirect('accounts:dashboard')
+
+    return render(request, 'accounts/verify_email_invalid.html')
 
 
 def setup_user_session(request, user):

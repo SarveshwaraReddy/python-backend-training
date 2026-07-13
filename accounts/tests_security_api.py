@@ -227,3 +227,64 @@ class HRMSSecurityAPITests(APITestCase):
         )
         self.assertEqual(response_valid.status_code, status.HTTP_200_OK)
         self.assertIsNotNone(response_valid.data["data"]["profile_image"])
+
+    def test_django_form_profile_upload_success(self):
+        # Create a valid PNG image in memory using PIL
+        valid_img_file = tempfile.NamedTemporaryFile(suffix=".png", delete=False)
+        img = Image.new("RGB", (100, 100), color="blue")
+        img.save(valid_img_file, format="PNG")
+        valid_img_file.seek(0)
+        
+        valid_upload = SimpleUploadedFile(
+            name="avatar.png",
+            content=valid_img_file.read(),
+            content_type="image/png"
+        )
+        
+        # Log in using standard Django test client session
+        login_success = self.client.login(email="employee@company.local", password="SecurePassword123!")
+        self.assertTrue(login_success)
+        
+        # Hit the Django profile view with POST data
+        url_profile = reverse('accounts:profile')
+        response = self.client.post(url_profile, {
+            "first_name": "EmployeeNew",
+            "last_name": "UserNew",
+            "phone": "9876543210",
+            "profile_image": valid_upload
+        })
+        self.assertEqual(response.status_code, status.HTTP_302_FOUND)  # Should redirect on success
+        
+        # Verify the user profile_image was updated
+        self.employee_user.refresh_from_db()
+        self.assertTrue(self.employee_user.profile_image.name.startswith("profile_images/avatar"))
+
+    def test_verify_email_flow(self):
+        from django.contrib.auth.tokens import default_token_generator
+        from django.utils.http import urlsafe_base64_encode
+        from django.utils.encoding import force_bytes
+        
+        # Create an inactive user
+        user = User.objects.create_user(
+            email="verify_test@company.local",
+            password="SecurePassword123!",
+            employee_id="EMP99881",
+            is_active=False
+        )
+        
+        uid = urlsafe_base64_encode(force_bytes(user.pk))
+        token = default_token_generator.make_token(user)
+        url = reverse('accounts:verify_email', kwargs={'uidb64': uid, 'token': token})
+        
+        # 1. First click: Valid activation
+        response = self.client.get(url)
+        self.assertEqual(response.status_code, 302)  # redirects to dashboard
+        user.refresh_from_db()
+        self.assertTrue(user.is_active)
+        
+        # 2. Second click: already verified (redirects to login with info message)
+        response_second = self.client.get(url)
+        self.assertEqual(response_second.status_code, 302)
+        self.assertIn(reverse('accounts:login'), response_second.url)
+
+
