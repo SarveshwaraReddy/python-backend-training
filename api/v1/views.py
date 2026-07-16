@@ -992,7 +992,7 @@ class DashboardStatsView(APIView):
                 ("Active Employees", data["active_employees"]),
                 ("Total Departments", data["department_count"]),
                 ("New Joiners (This Month)", data["new_joiners"]),
-                ("Average Salary ($)", f"${data['average_salary']:,.2f}")
+                ("Average Salary (INR)", f"INR {data['average_salary']:,.2f}")
             ]
             for idx, (m, val) in enumerate(metrics, 3):
                 ws.cell(row=idx, column=1, value=m).font = Font(name='Segoe UI', size=10)
@@ -1045,7 +1045,7 @@ class DashboardStatsView(APIView):
                     [Paragraph("Active Employees", val_style), Paragraph(str(data["active_employees"]), val_style)],
                     [Paragraph("Total Departments", val_style), Paragraph(str(data["department_count"]), val_style)],
                     [Paragraph("New Joiners (This Month)", val_style), Paragraph(str(data["new_joiners"]), val_style)],
-                    [Paragraph("Average Salary", val_style), Paragraph(f"${data['average_salary']:,.2f}", val_style)]
+                    [Paragraph("Average Salary", val_style), Paragraph(f"INR {data['average_salary']:,.2f}", val_style)]
                 ]
                 t = Table(tbl_data, colWidths=[3.0*inch, 2.0*inch])
                 t.setStyle(TableStyle([

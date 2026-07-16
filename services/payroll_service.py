@@ -48,3 +48,14 @@ class SalaryProcessingService:
             )
 
             return payroll_record
+
+
+class ExternalPayrollClient:
+    @staticmethod
+    def send_payroll_data(employee_id, month, net_salary):
+        """
+        Simulated client for external third-party payroll provider APIs (e.g. ADP, Workday).
+        Raises NotImplementedError if run without mocks.
+        """
+        raise NotImplementedError("Real connection to external API is disabled. Must be mocked in tests.")
+

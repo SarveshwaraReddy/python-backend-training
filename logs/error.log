@@ -298,3 +298,36 @@ Traceback (most recent call last):
     if file.content_type not in allowed_content_types:
        ^^^^^^^^^^^^^^^^^
 AttributeError: 'ImageFieldFile' object has no attribute 'content_type'
+ERROR 2026-07-15 15:47:50,361 log 11072 6980 Internal Server Error: /api/v1/employees/49/
+ERROR 2026-07-15 15:48:22,759 log 11072 6980 Internal Server Error: /api/v1/profile/
+ERROR 2026-07-15 16:06:36,276 log 17972 13164 Internal Server Error: /api/v1/employees/1001
+Traceback (most recent call last):
+  File "C:\Users\DELL\Backend-training\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\DELL\Backend-training\.venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+  File "C:\Users\DELL\Backend-training\.venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\DELL\Backend-training\.venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+    ...<9 lines>...
+    )
+RuntimeError: You called this URL via DELETE, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining DELETE data. Change your form to point to 127.0.0.1:8000/api/v1/employees/1001/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-07-15 16:06:36,281 log 17972 13164 "DELETE /api/v1/employees/1001 HTTP/1.1" 500 80357
+ERROR 2026-07-15 16:06:55,534 log 17972 15368 Internal Server Error: /api/v1/employees/1001
+Traceback (most recent call last):
+  File "C:\Users\DELL\Backend-training\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\DELL\Backend-training\.venv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+  File "C:\Users\DELL\Backend-training\.venv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\DELL\Backend-training\.venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+    ...<9 lines>...
+    )
+RuntimeError: You called this URL via DELETE, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining DELETE data. Change your form to point to 127.0.0.1:8000/api/v1/employees/1001/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+ERROR 2026-07-15 16:06:55,538 log 17972 15368 "DELETE /api/v1/employees/1001 HTTP/1.1" 500 80357
+ERROR 2026-07-16 09:51:15,138 log 800 15108 Internal Server Error: /api/v1/reports/

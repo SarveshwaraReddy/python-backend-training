@@ -158,7 +158,7 @@ def generate_department_report(self):
             table_data.append([
                 Paragraph(res['department_name'], normal_style),
                 Paragraph(str(res['total_employees']), normal_style),
-                Paragraph(f"${float(res['average_salary']):.2f}", normal_style)
+                Paragraph(f"INR {float(res['average_salary']):,.2f}", normal_style)
             ])
             
         t = Table(table_data, colWidths=[240, 140, 140])

@@ -61,7 +61,7 @@ def generate_profile_pdf(employee, output_path):
         [Paragraph("Department", label_style), Paragraph(employee.department.name, value_style)],
         [Paragraph("Designation", label_style), Paragraph(employee.designation, value_style)],
         [Paragraph("Current Status", label_style), Paragraph(employee.get_status_display(), value_style)],
-        [Paragraph("Salary (Annual)", label_style), Paragraph(f"${employee.salary:,.2f}", value_style)],
+        [Paragraph("Salary (Annual)", label_style), Paragraph(f"INR {employee.salary:,.2f}", value_style)],
         [Paragraph("Date of Joining", label_style), Paragraph(employee.joining_date.strftime('%B %d, %Y') if employee.joining_date else "N/A", value_style)],
     ]
     
@@ -165,8 +165,8 @@ def generate_salary_slip_pdf(employee, month_year, output_path):
 
     # Breakdown Table
     breakdown_data = [
-        [Paragraph("<b>Earnings / Allowances</b>", label_style), Paragraph("<b>Amount ($)</b>", label_style),
-         Paragraph("<b>Deductions</b>", label_style), Paragraph("<b>Amount ($)</b>", label_style)],
+        [Paragraph("<b>Earnings / Allowances</b>", label_style), Paragraph("<b>Amount (INR)</b>", label_style),
+         Paragraph("<b>Deductions</b>", label_style), Paragraph("<b>Amount (INR)</b>", label_style)],
         [Paragraph("Basic Salary (60%)", value_style), Paragraph(f"{basic:,.2f}", value_style),
          Paragraph("Provident Fund (12%)", value_style), Paragraph(f"{pf:,.2f}", value_style)],
         [Paragraph("House Rent Allowance (HRA)", value_style), Paragraph(f"{hra:,.2f}", value_style),
@@ -349,27 +349,27 @@ def generate_employee_report_pdf(employees_qs, output_path):
             emp.email,
             emp.department.name,
             emp.designation,
-            f"${emp.salary:,.2f}",
+            f"INR {emp.salary:,.2f}",
             emp.get_status_display()
         ]
     build_report_pdf("HR Employee Directory Report", headers, employees_qs, extract, output_path)
 
 
 def generate_department_report_pdf(departments_data, output_path):
-    headers = ["Department ID", "Department Name", "Total Employees", "Average Salary ($)"]
+    headers = ["Department ID", "Department Name", "Total Employees", "Average Salary (INR)"]
     def extract(dept):
         if isinstance(dept, dict):
             return [
                 dept.get('id', ''),
                 dept.get('name', ''),
                 dept.get('total_employees', 0),
-                f"${float(dept.get('average_salary', 0.0)):,.2f}"
+                f"INR {float(dept.get('average_salary', 0.0)):,.2f}"
             ]
         return [
             dept.id,
             dept.name,
             getattr(dept, 'total_employees', 0),
-            f"${float(getattr(dept, 'average_salary', 0.0)):,.2f}"
+            f"INR {float(getattr(dept, 'average_salary', 0.0)):,.2f}"
         ]
     build_report_pdf("Department Breakdown & Salary Metrics", headers, departments_data, extract, output_path)
 
@@ -382,23 +382,24 @@ def generate_salary_report_pdf(payrolls_data, output_path):
                 p.get('employee__employee_id', ''),
                 f"{p.get('employee__first_name', '')} {p.get('employee__last_name', '')}",
                 p.get('month', ''),
-                f"${float(p.get('basic_salary', 0.0)):,.2f}",
-                f"${float(p.get('allowances', 0.0)):,.2f}",
-                f"${float(p.get('deductions', 0.0)):,.2f}",
-                f"${float(p.get('net_salary', 0.0)):,.2f}"
+                f"INR {float(p.get('basic_salary', 0.0)):,.2f}",
+                f"INR {float(p.get('allowances', 0.0)):,.2f}",
+                f"INR {float(p.get('deductions', 0.0)):,.2f}",
+                f"INR {float(p.get('net_salary', 0.0)):,.2f}"
             ]
-        basic = float(p.salary) * 0.6 if hasattr(p, 'salary') else float(p.basic_salary)
-        allowances = float(p.salary) * 0.4 if hasattr(p, 'salary') else float(p.allowances)
-        deductions = basic * 0.22 if hasattr(p, 'salary') else float(p.deductions)
-        net_salary = float(p.salary) - deductions if hasattr(p, 'salary') else float(p.net_salary)
+        salary_val = float(p.salary) if hasattr(p, 'salary') else float(p.net_salary)
+        basic = salary_val * 0.6
+        allowances = salary_val * 0.4
+        deductions = basic * 0.22
+        net_salary = salary_val - deductions if hasattr(p, 'salary') else float(p.net_salary)
         return [
             p.employee.employee_id,
             f"{p.employee.first_name} {p.employee.last_name}",
             getattr(p, 'month', 'June 2026'),
-            f"${basic:,.2f}",
-            f"${allowances:,.2f}",
-            f"${deductions:,.2f}",
-            f"${net_salary:,.2f}"
+            f"INR {basic:,.2f}",
+            f"INR {allowances:,.2f}",
+            f"INR {deductions:,.2f}",
+            f"INR {net_salary:,.2f}"
         ]
     build_report_pdf("Payroll Remuneration Summary", headers, payrolls_data, extract, output_path)
 

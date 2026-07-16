@@ -86,7 +86,7 @@ def export_departments_to_excel(departments_data):
     departments_data expects a list/queryset with keys/attributes:
     id, name, total_employees, average_salary
     """
-    headers = ["Department ID", "Department Name", "Total Employees", "Average Salary ($)"]
+    headers = ["Department ID", "Department Name", "Total Employees", "Average Salary (INR)"]
     def extract(dept):
         if isinstance(dept, dict):
             return [
@@ -121,11 +121,11 @@ def export_salary_report_to_excel(payrolls_data):
                 float(p.get('deductions', 0.0)),
                 float(p.get('net_salary', 0.0))
             ]
-        # Allow computed allowances/deductions for active payroll list
-        basic = float(p.salary) * 0.6 if hasattr(p, 'salary') else float(p.basic_salary)
-        allowances = float(p.salary) * 0.4 if hasattr(p, 'salary') else float(p.allowances)
-        deductions = basic * 0.22 if hasattr(p, 'salary') else float(p.deductions)
-        net_salary = float(p.salary) - deductions if hasattr(p, 'salary') else float(p.net_salary)
+        salary_val = float(p.salary) if hasattr(p, 'salary') else float(p.net_salary)
+        basic = salary_val * 0.6
+        allowances = salary_val * 0.4
+        deductions = basic * 0.22
+        net_salary = salary_val - deductions if hasattr(p, 'salary') else float(p.net_salary)
         
         return [
             p.id,
@@ -163,7 +163,10 @@ def import_employees_excel(file_obj):
     from employees.models import Employee
     from departments.models import Department
 
-    wb = openpyxl.load_workbook(file_obj)
+    try:
+        wb = openpyxl.load_workbook(file_obj)
+    except Exception as e:
+        return {"error": f"Invalid Excel file: {str(e)}"}
     ws = wb.active
     
     total_rows = 0
@@ -234,8 +237,8 @@ def import_employees_excel(file_obj):
                 row_errors['salary'] = "Salary is required."
             else:
                 salary_val = float(salary)
-                if salary_val < 10000:
-                    row_errors['salary'] = "Salary must be at least 10000."
+                if salary_val < 400000:
+                    row_errors['salary'] = "Salary must be at least INR 400,000."
         except ValueError:
             row_errors['salary'] = "Invalid salary amount."
 

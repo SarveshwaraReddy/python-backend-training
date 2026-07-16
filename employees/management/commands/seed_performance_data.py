@@ -82,7 +82,7 @@ class Command(BaseCommand):
                 last_name=last,
                 email=email,
                 phone=f"+15551{i:05d}",
-                salary=random.randint(25000, 140000),
+                salary=random.randint(1000000, 5600000),
                 joining_date=date.today() - timedelta(days=random.randint(0, 1000)),
                 designation=random.choice(designations),
                 department=random.choice(depts),
