@@ -299,6 +299,12 @@ LOGGING = {
             'filename': BASE_DIR / 'logs/error.log',
             'formatter': 'verbose',
         },
+        'test_file': {
+            'level': 'DEBUG',
+            'class': 'logging.FileHandler',
+            'filename': BASE_DIR / 'logs/test.log',
+            'formatter': 'verbose',
+        },
         'security_file': {
             'level': 'WARNING',
             'class': 'logging.FileHandler',
@@ -343,6 +349,16 @@ LOGGING = {
             'handlers': ['error_file', 'console'],
             'level': 'ERROR',
             'propagate': True,
+        },
+        'django.test': {
+            'handlers': ['test_file'],
+            'level': 'DEBUG',
+            'propagate': False,
+        },
+        'django.db.backends': {
+            'handlers': ['test_file'],
+            'level': 'DEBUG',
+            'propagate': False,
         },
     },
 }

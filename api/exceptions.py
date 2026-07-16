@@ -3,7 +3,8 @@ from rest_framework.views import exception_handler
 from rest_framework import status
 from api.responses import ErrorResponse
 
-logger = logging.getLogger(__name__)
+logger = logging.getLogger('company_portal')
+security_logger = logging.getLogger('security')
 
 def custom_exception_handler(exc, context):
     # Call DRF's default exception handler first to get the standard error response.
@@ -28,8 +29,10 @@ def custom_exception_handler(exc, context):
                 errors = formatted_errors
             elif isinstance(errors, list):
                 errors = {"non_field_errors": errors[0] if errors else ""}
+            logger.warning(f"Validation Error: {errors}")
         elif response.status_code == status.HTTP_401_UNAUTHORIZED:
             message = "Authentication Failed"
+            security_logger.warning(f"Authentication Failure: {errors}")
         elif response.status_code == status.HTTP_403_FORBIDDEN:
             message = "Permission Denied"
         elif response.status_code == status.HTTP_404_NOT_FOUND:

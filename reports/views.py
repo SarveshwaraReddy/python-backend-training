@@ -109,7 +109,7 @@ class GeneratedReportViewSet(viewsets.ModelViewSet):
                         for emp in dataset:
                             writer.writerow([emp.employee_id, emp.first_name, emp.last_name, emp.email, emp.phone, emp.department.name, emp.designation, float(emp.salary), emp.joining_date])
                     elif report_type == 'department':
-                        headers = ["Department ID", "Department Name", "Total Employees", "Average Salary ($)"]
+                        headers = ["Department ID", "Department Name", "Total Employees", "Average Salary (INR)"]
                         writer = csv_writer = csv_write_helper(f, headers)
                         for dept in dataset:
                             writer.writerow([dept.id, dept.name, getattr(dept, 'total_employees', 0), float(getattr(dept, 'average_salary', 0.0))])
@@ -117,10 +117,11 @@ class GeneratedReportViewSet(viewsets.ModelViewSet):
                         headers = ["Employee ID", "Name", "Month", "Basic", "Allowances", "Deductions", "Net Salary"]
                         writer = csv_writer = csv_write_helper(f, headers)
                         for p in dataset:
-                            basic = float(p.salary) * 0.6 if hasattr(p, 'salary') else float(p.basic_salary)
-                            allowances = float(p.salary) * 0.4 if hasattr(p, 'salary') else float(p.allowances)
-                            deductions = basic * 0.22 if hasattr(p, 'salary') else float(p.deductions)
-                            net_salary = float(p.salary) - deductions if hasattr(p, 'salary') else float(p.net_salary)
+                            salary_val = float(p.salary) if hasattr(p, 'salary') else float(p.net_salary)
+                            basic = salary_val * 0.6
+                            allowances = salary_val * 0.4
+                            deductions = basic * 0.22
+                            net_salary = salary_val - deductions if hasattr(p, 'salary') else float(p.net_salary)
                             name = f"{p.employee.first_name} {p.employee.last_name}" if hasattr(p, 'employee') else f"{p.first_name} {p.last_name}"
                             emp_id = p.employee.employee_id if hasattr(p, 'employee') else p.employee_id
                             writer.writerow([emp_id, name, getattr(p, 'month', 'June 2026'), basic, allowances, deductions, net_salary])

@@ -28,7 +28,7 @@ class EmployeeQuerySet(models.QuerySet):
         return self.filter(department__name='Engineering')
 
     def high_salary(self) -> 'EmployeeQuerySet':
-        return self.filter(salary__gt=50000)
+        return self.filter(salary__gt=2000000)
 
 
 class EmployeeManager(models.Manager):
@@ -103,8 +103,8 @@ class Employee(models.Model):
         from django.core.exceptions import ValidationError
         import datetime
         super().clean()
-        if self.salary is not None and self.salary < 10000:
-            raise ValidationError({'salary': 'Salary must be at least 10000.'})
+        if self.salary is not None and self.salary < 400000:
+            raise ValidationError({'salary': 'Salary must be at least INR 400,000.'})
         if self.joining_date and self.joining_date > datetime.date.today():
             raise ValidationError({'joining_date': 'Joining date cannot be in the future.'})
         if self.pk:
@@ -122,7 +122,7 @@ class Employee(models.Model):
     class Meta:
         constraints = [
             models.CheckConstraint(
-                condition=models.Q(salary__gte=10000),
+                condition=models.Q(salary__gte=400000),
                 name='salary_check'
             )
         ]

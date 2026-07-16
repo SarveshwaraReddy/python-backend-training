@@ -22,9 +22,9 @@ class DashboardService:
             inactive=Count('id', filter=Q(status='inactive')),
             joined_today=Count('id', filter=Q(joining_date=today)),
             joined_this_month=Count('id', filter=Q(joining_date__year=today.year, joining_date__month=today.month)),
-            salary_low=Count('id', filter=Q(salary__lt=30000)),
-            salary_medium=Count('id', filter=Q(salary__gte=30000, salary__lte=70000)),
-            salary_high=Count('id', filter=Q(salary__gt=70000))
+            salary_low=Count('id', filter=Q(salary__lt=1200000)),
+            salary_medium=Count('id', filter=Q(salary__gte=1200000, salary__lte=2800000)),
+            salary_high=Count('id', filter=Q(salary__gt=2800000))
         )
 
         # Query 2: Department Salary distribution & Headcount Averages (1 query)

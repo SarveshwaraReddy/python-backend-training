@@ -59,7 +59,7 @@ def generate_salary_pdf(payroll_id):
              Paragraph("<b>Designation:</b>", normal_style), Paragraph(employee.designation, normal_style)],
             [Paragraph("<b>Department:</b>", normal_style), Paragraph(employee.department.name, normal_style),
              Paragraph("<b>Joining Date:</b>", normal_style), Paragraph(str(employee.joining_date), normal_style)],
-            [Paragraph("<b>Basic/Net Salary:</b>", normal_style), Paragraph(f"${payroll.net_salary}", normal_style),
+            [Paragraph("<b>Basic/Net Salary:</b>", normal_style), Paragraph(f"INR {payroll.net_salary:,.2f}", normal_style),
              Paragraph("<b>Payment Status:</b>", normal_style), Paragraph("Paid", normal_style)],
         ]
         

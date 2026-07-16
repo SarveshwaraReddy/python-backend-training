@@ -43,7 +43,7 @@
                 <div style="display: flex; flex-direction: column; gap: 1rem;">
                     <div>
                         <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 0.25rem;">
-                            <span style="color: #94A3B8;">Low Salary (&lt; $30k)</span>
+                            <span style="color: #94A3B8;">Low Salary (&lt; INR 12,00,000)</span>
                             <span style="font-weight: 600; color: #F8FAFC;">{{ salary_low }} employees</span>
                         </div>
                         <div style="height: 6px; background: #334155; border-radius: 3px;">
@@ -52,7 +52,7 @@
                     </div>
                     <div>
                         <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 0.25rem;">
-                            <span style="color: #94A3B8;">Medium Salary ($30k - $70k)</span>
+                            <span style="color: #94A3B8;">Medium Salary (INR 12,00,000 - INR 28,00,000)</span>
                             <span style="font-weight: 600; color: #F8FAFC;">{{ salary_medium }} employees</span>
                         </div>
                         <div style="height: 6px; background: #334155; border-radius: 3px;">
@@ -61,7 +61,7 @@
                     </div>
                     <div>
                         <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 0.25rem;">
-                            <span style="color: #94A3B8;">High Salary (&gt; $70k)</span>
+                            <span style="color: #94A3B8;">High Salary (&gt; INR 28,00,000)</span>
                             <span style="font-weight: 600; color: #F8FAFC;">{{ salary_high }} employees</span>
                         </div>
                         <div style="height: 6px; background: #334155; border-radius: 3px;">
@@ -87,8 +87,8 @@
                             {% for d_sal in dept_salaries %}
                                 <tr style="border-bottom: 1px solid rgba(255,255,255,0.03); color: #E2E8F0;">
                                     <td style="padding: 0.75rem; font-weight: 500;">{{ d_sal.department__name|default:"Unassigned" }}</td>
-                                    <td style="padding: 0.75rem; color: #34D399; font-weight: 600;">${{ d_sal.avg_salary|floatformat:2 }}</td>
-                                    <td style="padding: 0.75rem; text-align: right; color: #94A3B8;">${{ d_sal.total_salary|floatformat:2 }}</td>
+                                    <td style="padding: 0.75rem; color: #34D399; font-weight: 600;">INR {{ d_sal.avg_salary|floatformat:2 }}</td>
+                                    <td style="padding: 0.75rem; text-align: right; color: #94A3B8;">INR {{ d_sal.total_salary|floatformat:2 }}</td>
                                 </tr>
                             {% empty %}
                                 <tr>
@@ -342,7 +342,7 @@
 
                         <div class="detail-item">
                             <div class="detail-label">Salary Grade</div>
-                            <div class="detail-value">${{ employee.salary }} / yr</div>
+                            <div class="detail-value">INR {{ employee.salary|floatformat:2 }} / yr</div>
                         </div>
 
                         <div class="detail-item">

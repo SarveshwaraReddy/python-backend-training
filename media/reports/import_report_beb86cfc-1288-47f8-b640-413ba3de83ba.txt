@@ -1,7 +1,0 @@
-BULK EMPLOYEE IMPORT REPORT
-===========================
-Task ID: beb86cfc-1288-47f8-b640-413ba3de83ba
-Total Rows: 2
-Successfully Imported: 2
-Failed Rows: 0
-

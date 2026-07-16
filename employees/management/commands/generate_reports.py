@@ -59,10 +59,10 @@ Inactive Employees:     {inactive_employees}
         report_content += f"""
 3. SALARY SUMMARY
 --------------------------------------------------
-Total Salary Budget:    ${total_salary:,.2f}
-Average Salary:         ${avg_salary:,.2f}
-Minimum Salary:         ${min_salary:,.2f}
-Maximum Salary:         ${max_salary:,.2f}
+Total Salary Budget:    INR {total_salary:,.2f}
+Average Salary:         INR {avg_salary:,.2f}
+Minimum Salary:         INR {min_salary:,.2f}
+Maximum Salary:         INR {max_salary:,.2f}
 ==================================================
 """
 

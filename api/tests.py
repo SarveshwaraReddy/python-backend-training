@@ -43,7 +43,7 @@ class HRMSPlatformTests(APITestCase):
             last_name="Doe",
             email="emp@company.local",
             phone="9123456789",
-            salary=50000.00,
+            salary=2000000.00,
             joining_date="2026-01-01",
             designation="Developer",
             department=self.dept,
@@ -111,7 +111,7 @@ class HRMSPlatformTests(APITestCase):
             "last_name": "Smith",
             "email": "jane@company.local",
             "phone": "9876543210",
-            "salary": 60000.00,
+            "salary": 2400000.00,
             "joining_date": "2026-01-15",
             "designation": "Manager",
             "department": self.dept.id,
@@ -152,7 +152,7 @@ class HRMSPlatformTests(APITestCase):
             last_name="Paid",
             email="short@company.local",
             phone="9111111111",
-            salary=5000.00,  # Invalid salary
+            salary=200000.00,  # Invalid salary (below 400000)
             joining_date="2026-01-01",
             designation="Intern",
             department=self.dept,
@@ -175,7 +175,7 @@ class HRMSPlatformTests(APITestCase):
             last_name="Hire",
             email="future@company.local",
             phone="9222222222",
-            salary=15000.00,
+            salary=600000.00,
             joining_date=future_date,
             designation="Developer",
             department=self.dept,
@@ -196,16 +196,16 @@ class HRMSPlatformTests(APITestCase):
         old_salary = self.employee.salary
         month = "2026-06"
         
-        payroll_rec = SalaryProcessingService.process_salary(self.employee.employee_id, month, 55000.00)
+        payroll_rec = SalaryProcessingService.process_salary(self.employee.employee_id, month, 2200000.00)
         self.assertIsNotNone(payroll_rec)
         self.employee.refresh_from_db()
-        self.assertEqual(self.employee.salary, 55000.00)
+        self.assertEqual(self.employee.salary, 2200000.00)
         
         with self.assertRaises(IntegrityError):
-            SalaryProcessingService.process_salary(self.employee.employee_id, month, 60000.00)
+            SalaryProcessingService.process_salary(self.employee.employee_id, month, 2400000.00)
             
         self.employee.refresh_from_db()
-        self.assertEqual(self.employee.salary, 55000.00)
+        self.assertEqual(self.employee.salary, 2200000.00)
         self.assertEqual(Payroll.objects.filter(employee=self.employee, month=month).count(), 1)
 
     def test_orm_optimization_query_count(self):
@@ -236,7 +236,7 @@ class HRMSPlatformTests(APITestCase):
             "last_name": "User",
             "email": "testwelcome@company.local",
             "phone": "9998887776",
-            "salary": 35000.00,
+            "salary": 1400000.00,
             "joining_date": "2026-06-01",
             "designation": "QA Engineer",
             "department": self.dept.id,
@@ -259,7 +259,7 @@ class HRMSPlatformTests(APITestCase):
         data = {
             "employee": self.employee.id,
             "month": "2026-07",
-            "net_salary": 52000.00
+            "net_salary": 2080000.00
         }
         response = self.client.post(url, data, format='json')
         self.assertEqual(response.status_code, status.HTTP_201_CREATED)
@@ -289,8 +289,8 @@ class HRMSPlatformTests(APITestCase):
         
         csv_content = (
             "employee_id,first_name,last_name,email,phone,salary,joining_date,designation,department_name\n"
-            "EMP501,Alice,Smith,alice@company.local,9876543210,45000.00,2026-02-01,Developer,Engineering\n"
-            "EMP502,Bob,Jones,bob@company.local,9876543211,48000.00,2026-02-15,Designer,Marketing\n"
+            "EMP501,Alice,Smith,alice@company.local,9876543210,1800000.00,2026-02-01,Developer,Engineering\n"
+            "EMP502,Bob,Jones,bob@company.local,9876543211,1920000.00,2026-02-15,Designer,Marketing\n"
         )
         
         uploaded_file = SimpleUploadedFile(
@@ -345,7 +345,7 @@ class DjangoORMAndHRAnalyticsTests(APITestCase):
             last_name="Doe",
             email="john@company.local",
             phone="9123456789",
-            salary=50000.00,
+            salary=2000000.00,
             joining_date="2026-06-01",
             designation="Developer",
             department=self.dept,
@@ -359,7 +359,7 @@ class DjangoORMAndHRAnalyticsTests(APITestCase):
             email="jane@company.local",
             phone="9123456780",
             joining_date="2026-07-01",
-            salary=70000.00,
+            salary=2800000.00,
             designation="Manager",
             department=self.dept,
             status="active"
@@ -372,7 +372,7 @@ class DjangoORMAndHRAnalyticsTests(APITestCase):
             email="bob@company.local",
             phone="9123456781",
             joining_date="2026-05-15",
-            salary=30000.00,
+            salary=1200000.00,
             designation="Intern",
             department=self.dept_sales,
             status="inactive"
@@ -390,7 +390,7 @@ class DjangoORMAndHRAnalyticsTests(APITestCase):
             "last_name": "Green",
             "email": "alice@company.local",
             "phone": "9876543210",
-            "salary": 65000.00,
+            "salary": 2600000.00,
             "joining_date": "2026-07-01",
             "designation": "Developer",
             "department_id": self.dept.id,
@@ -435,7 +435,7 @@ class DjangoORMAndHRAnalyticsTests(APITestCase):
         self.assertEqual(response.status_code, status.HTTP_200_OK)
         
         self.employee1.refresh_from_db()
-        self.assertEqual(float(self.employee1.salary), 55000.00)
+        self.assertEqual(float(self.employee1.salary), 2200000.00)
 
     def test_dashboard_stats_aggregation(self):
         self.client.force_authenticate(user=self.admin_user)
@@ -443,10 +443,10 @@ class DjangoORMAndHRAnalyticsTests(APITestCase):
         response = self.client.get(url)
         self.assertEqual(response.status_code, status.HTTP_200_OK)
         self.assertEqual(response.data['data']['total_employees'], 3)
-        self.assertEqual(float(response.data['data']['total_salary']), 150000.00)
-        self.assertEqual(float(response.data['data']['average_salary']), 50000.00)
-        self.assertEqual(float(response.data['data']['max_salary']), 70000.00)
-        self.assertEqual(float(response.data['data']['min_salary']), 30000.00)
+        self.assertEqual(float(response.data['data']['total_salary']), 6000000.00)
+        self.assertEqual(float(response.data['data']['average_salary']), 2000000.00)
+        self.assertEqual(float(response.data['data']['max_salary']), 2800000.00)
+        self.assertEqual(float(response.data['data']['min_salary']), 1200000.00)
 
     def test_department_dashboard_annotation(self):
         self.client.force_authenticate(user=self.admin_user)
@@ -456,9 +456,9 @@ class DjangoORMAndHRAnalyticsTests(APITestCase):
         
         eng_data = [d for d in response.data['data']['results'] if d['name'] == 'Engineering'][0]
         self.assertEqual(eng_data['employee_count'], 2)
-        self.assertEqual(eng_data['average_salary'], 60000.00)
-        self.assertEqual(eng_data['highest_salary'], 70000.00)
-        self.assertEqual(eng_data['lowest_salary'], 50000.00)
+        self.assertEqual(eng_data['average_salary'], 2400000.00)
+        self.assertEqual(eng_data['highest_salary'], 2800000.00)
+        self.assertEqual(eng_data['lowest_salary'], 2000000.00)
 
     def test_v2_reports_orm(self):
         self.client.force_authenticate(user=self.admin_user)
@@ -484,7 +484,7 @@ class DjangoORMAndHRAnalyticsTests(APITestCase):
         self.client.force_authenticate(user=self.admin_user)
         url = reverse('employee-v2-list')
         
-        response = self.client.get(url, {'department_name': 'Engineering', 'min_salary': 60000})
+        response = self.client.get(url, {'department_name': 'Engineering', 'min_salary': 2400000})
         self.assertEqual(response.status_code, status.HTTP_200_OK)
         self.assertEqual(response.data['data']['count'], 1)
         self.assertEqual(response.data['data']['results'][0]['employee_id'], "EMP002")

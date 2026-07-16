@@ -11,7 +11,7 @@ class CustomPagination(PageNumberPagination):
             "next": self.get_next_link(),
             "previous": self.get_previous_link(),
             "page": self.page.number,
-            "page_size": self.page.paginator.per_page,
+            "per_page": self.page.paginator.per_page,
             "results": data
         })
 
